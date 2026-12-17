@@ -2,242 +2,170 @@
   "id": "day-5-shahada-liberation",
   "slug": "day-5-shahada-liberation",
   "day": 5,
+  "theme": "gentle",
+  "illustration": "kite",
   "title": {
-    "arabic": "أصنام القرن الـ 21.. أنت بتعبد إيه؟",
-    "english": "21st Century Idols... What Are You Worshipping?"
+    "arabic": "إيه اللي ماسك قلبك؟",
+    "english": "What Holds Your Heart?",
+    "ur": "آپ کے دل کو کس نے تھام رکھا ہے؟",
+    "fr": "Qu'est-ce qui tient ton cœur ?",
+    "es": "¿Qué sostiene tu corazón?"
   },
   "subtitle": {
-    "arabic": "لا إله إلا الله - زرار التحرر النفسي",
-    "english": "La ilaha illa Allah - The Psychological Liberation Button"
+    "arabic": "لا إله إلا الله: وعد بالحرية",
+    "english": "La ilaha illa Allah: a promise of freedom",
+    "ur": "لا الٰہ الا اللہ: آزادی کا وعدہ",
+    "fr": "La ilaha illa Allah : une promesse de liberté",
+    "es": "La ilaha illa Allah: una promesa de libertad"
   },
   "metadata": {
     "day": 5,
     "type": "concept",
-    "readTime": 9,
+    "readTime": 6,
     "tags": [
-      { "arabic": "الشهادة", "english": "shahada" },
-      { "arabic": "الحرية", "english": "freedom" },
-      { "arabic": "الأصنام", "english": "idols" },
-      { "arabic": "العبادة", "english": "worship" },
-      { "arabic": "التحرر", "english": "liberation" },
-      { "arabic": "المناعة", "english": "immunity" }
+      {
+        "arabic": "الحرية",
+        "english": "freedom",
+        "ur": "آزادی",
+        "fr": "liberté",
+        "es": "libertad"
+      },
+      {
+        "arabic": "الشهادة",
+        "english": "shahada",
+        "ur": "شہادت",
+        "fr": "chahada",
+        "es": "shahada"
+      },
+      {
+        "arabic": "السلام",
+        "english": "peace",
+        "ur": "سکون",
+        "fr": "paix",
+        "es": "paz"
+      }
     ]
   },
   "hook": {
-    "arabic": "زمان، وإحنا بنقرأ قصص التاريخ، كنا بنستغرب جداً ونقول: 'إزاي الناس دي كانت بتعبد أصنام من عجوة وحجارة؟ إزاي كانوا بالسذاجة دي؟'. وبنحس بانتصار داخلي إن إحنا جيل واعي، ومستحيل نعمل كدة.",
-    "english": "In the past, when we read history stories, we were very surprised and said: 'How did these people worship idols made of dates and stones? How were they that naive?' And we felt an internal victory that we're an aware generation, and it's impossible we'd do that."
+    "arabic": "فكّر إيه أكتر حاجة بتأثر على مزاجك. كلام الناس عنك؟ اللايكات والتعليقات؟ القلق على الفلوس؟ رأي مديرك؟",
+    "english": "Think about what affects your mood the most. What people say about you? Likes and comments? Worry about money? What your boss thinks?",
+    "ur": "سوچیں کہ آپ کے مزاج پر سب سے زیادہ اثر کس چیز کا ہوتا ہے۔ لوگ آپ کے بارے میں کیا کہتے ہیں؟ لائکس اور تبصرے؟ پیسوں کی فکر؟ باس کیا سوچتا ہے؟",
+    "fr": "Pense à ce qui influence le plus ton humeur. Ce que les gens disent de toi ? Les likes et les commentaires ? L'inquiétude pour l'argent ? L'avis de ton patron ?",
+    "es": "Piensa en lo que más afecta a tu ánimo. ¿Lo que dice la gente de ti? ¿Los likes y los comentarios? ¿La preocupación por el dinero? ¿Lo que piensa tu jefe?"
   },
   "mainConcept": {
-    "arabic": "بس الحقيقة الصادمة.. إننا لسه بنعبد أصنام، بس 'أصنام مودرن'. أصنام القرن الـ 21 مش مصنوعة من حجارة، دي أصنام 'خفية' جوه دماغنا: صنم 'كلام الناس'، صنم 'التريند والسوشيال ميديا'، صنم 'الفلوس والخوف من بكرة'، صنم 'المدير أو المنصب'.",
-    "english": "But the shocking truth... is that we're still worshipping idols, but 'modern idols'. 21st century idols are not made of stones, they're 'hidden' idols inside our minds: the idol of 'people's opinions', the idol of 'trends and social media', the idol of 'money and fear of tomorrow', the idol of 'the boss or position'."
+    "arabic": "كلنا عندنا حاجات ماسكة قلوبنا من غير ما ندري. ده طبيعي مش عيب. والشهادة معناها إن قلبك يتحرر منها.",
+    "english": "All of us have things that quietly hold our hearts. That is human, not shameful. The Shahada is about letting your heart go free of them.",
+    "ur": "ہم سب کے پاس کچھ ایسی چیزیں ہوتی ہیں جو خاموشی سے ہمارے دل کو تھامے رکھتی ہیں۔ یہ انسانی بات ہے، شرم کی نہیں۔ شہادت کا مقصد یہ ہے کہ آپ کا دل ان سے آزاد ہو جائے۔",
+    "fr": "Nous avons tous des choses qui tiennent discrètement notre cœur. C'est humain, pas honteux. La Chahada sert à libérer ton cœur de tout cela.",
+    "es": "Todos tenemos cosas que sostienen en silencio nuestro corazón. Es humano, no vergonzoso. La Shahada trata de dejar que tu corazón se libere de ellas."
   },
   "sections": [
     {
-      "id": "modern-idols",
+      "id": "quiet-strings",
       "title": {
-        "arabic": "أصنام القرن الـ 21",
-        "english": "21st Century Idols"
+        "arabic": "خيوط هادية",
+        "english": "Quiet Strings",
+        "ur": "خاموش ڈوریں",
+        "fr": "Des fils discrets",
+        "es": "Hilos silenciosos"
       },
       "content": {
-        "arabic": "أصنام القرن الـ 21 مش مصنوعة من حجارة، دي أصنام 'خفية' جوه دماغنا:\n\n• صنم 'كلام الناس' (البرستيج، وإزاي أبان ناجح قدامهم).\n\n• صنم 'التريند والسوشيال ميديا' (اللهاث ورا اللايكات والقبول).\n\n• صنم 'الفلوس والخوف من بكرة' (اللي مخليك مش بتنام بالليل من القلق).\n\n• صنم 'المدير أو المنصب' (اللي ممكن تتنازل عن مبادئك عشان ترضيه).",
-        "english": "21st century idols are not made of stones, they're 'hidden' idols inside our minds:\n\n• The idol of 'people's opinions' (prestige, and how to appear successful before them).\n\n• The idol of 'trends and social media' (chasing after likes and validation).\n\n• The idol of 'money and fear of tomorrow' (that keeps you awake at night from anxiety).\n\n• The idol of 'the boss or position' (that you might compromise your principles to please)."
+        "arabic": "كلام الناس. السوشيال ميديا. القلق على الفلوس. الحاجة إنك ترضي مديرك. لما مزاجك بيطلع وينزل معاها، يبقى هي ماسكة خيوط قلبك.",
+        "english": "People's opinions. Social media. Money worries. The need to please a boss. When your mood rises and falls with them, they are holding strings on your heart.",
+        "ur": "لوگوں کی رائے۔ سوشل میڈیا۔ پیسوں کی فکر۔ باس کو خوش رکھنے کی ضرورت۔ جب آپ کا مزاج ان کے ساتھ اوپر نیچے ہوتا ہے تو وہ آپ کے دل کی ڈوریں تھامے ہوئے ہیں۔",
+        "fr": "L'opinion des gens. Les réseaux sociaux. Les soucis d'argent. Le besoin de plaire à un chef. Quand ton humeur monte et descend avec eux, ils tiennent des fils de ton cœur.",
+        "es": "La opinión de la gente. Las redes sociales. Las preocupaciones por el dinero. La necesidad de agradar a un jefe. Cuando tu ánimo sube y baja con ellos, están tirando de los hilos de tu corazón."
       }
     },
     {
       "id": "what-is-god",
       "title": {
-        "arabic": "يعني إيه 'إله'؟",
-        "english": "What Does 'God' Mean?"
+        "arabic": "يعني إيه 'إله' هنا؟",
+        "english": "What Does 'God' Mean Here?",
+        "ur": "یہاں 'الٰہ' کا کیا مطلب ہے؟",
+        "fr": "Que veut dire « dieu » ici ?",
+        "es": "¿Qué significa «dios» aquí?"
       },
       "content": {
-        "arabic": "في لغة 'الكتالوج'، الإله مش بس اللي بتسجد له.\n\nالإله هو 'الحاجة اللي بتسيطر على تفكيرك، بتتحكم في قراراتك، بتعلق قلبك بيها، وبترتعب من فكرة خسارتها'.\n\nلو مزاجك وقيمتك كإنسان مربوطين برقم في البنك، يبقى الرقم ده هو 'إلهك' الخفي!",
-        "english": "In 'The Catalog' language, a god is not just what you prostrate to.\n\nA god is 'the thing that controls your thinking, controls your decisions, your heart is attached to it, and you're terrified of the idea of losing it'.\n\nIf your mood and value as a human are tied to a number in the bank, then that number is your 'hidden god'!"
+        "arabic": "'الإله' هنا هو أي حاجة قلبك بيخضع لها: اللي بتوجّه قراراتك، واللي خايف تخسرها. لو قيمتك مربوطة برقم في البنك، يبقى الرقم ده ماسك فيك.",
+        "english": "Here, a 'god' is whatever your heart bows to: what steers your choices, and what you are afraid to lose. If your worth depends on a number in the bank, that number has a hold on you.",
+        "ur": "یہاں 'الٰہ' وہ ہے جس کے آگے آپ کا دل جھک جاتا ہے: جو آپ کے فیصلوں کو چلاتا ہے اور جسے کھونے سے آپ ڈرتے ہیں۔ اگر آپ کی قدر بینک کے ایک نمبر پر ٹکی ہو تو وہ نمبر آپ پر قابض ہے۔",
+        "fr": "Ici, un « dieu » est ce devant quoi ton cœur s'incline : ce qui guide tes choix et ce que tu as peur de perdre. Si ta valeur dépend d'un chiffre en banque, ce chiffre a prise sur toi.",
+        "es": "Aquí, un «dios» es aquello ante lo que tu corazón se inclina: lo que dirige tus decisiones y lo que temes perder. Si tu valor depende de una cifra en el banco, esa cifra tiene poder sobre ti."
       }
     },
     {
-      "id": "format-button",
+      "id": "two-steps",
       "title": {
-        "arabic": "شفرة 'لا إله إلا الله' - زرار الفورمات",
-        "english": "The Code of 'La ilaha illa Allah' - The Format Button"
+        "arabic": "لا إله إلا الله: خطوتين للحرية",
+        "english": "La Ilaha Illa Allah: Two Steps to Freedom",
+        "ur": "لا الٰہ الا اللہ: آزادی کے دو قدم",
+        "fr": "La ilaha illa Allah : deux pas vers la liberté",
+        "es": "La ilaha illa Allah: dos pasos hacia la libertad"
       },
       "content": {
-        "arabic": "الكلمة دي مش مجرد باسوورد بنقوله عشان ندخل الإسلام، دي 'أعظم إعلان حرية' عرفته البشرية.\n\nدي عملية فورمات كاملة لعقلك بتتم على خطوتين:\n\n1. (لا إله) - الحذف: أنت بتبدأ بـ 'النفي'. بتكنس قلبك وتطرد كل السادة المزيفين. أنا مش عبد لمديري، أنا مش عبد لنظرة المجتمع، أنا مش عبد لشهوتي، أنا مش عبد للفلوس. أنا بتحرر من كل القيود دي.\n\n2. (إلا الله) - التثبيت: بعد ما نضفت قلبك، بتنزل 'نظام التشغيل' الوحيد الصح. أنا بسلم أمري للي خلقني، للي مالك الكون كله، للي رزقي وحياتي وموتي في إيده هو بس.",
-        "english": "This word is not just a password we say to enter Islam, it's 'the greatest declaration of freedom' humanity has known.\n\nIt's a complete format operation for your mind that happens in two steps:\n\n1. (There is no god) - Uninstall: You start with 'negation'. You sweep your heart and expel all false masters. I'm not a slave to my boss, I'm not a slave to society's view, I'm not a slave to my desires, I'm not a slave to money. I'm freeing myself from all these chains.\n\n2. (Except Allah) - Install: After you've cleaned your heart, you install the only correct 'operating system'. I submit my affairs to the One who created me, who owns the entire universe, whose hand alone holds my provision, my life, and my death."
+        "arabic": "الخطوة الأولى 'لا إله': بتسيب الخيوط. أنا مش ملك لكلام الناس ولا للترند ولا للفلوس ولا للخوف.\n\nالخطوة التانية 'إلا الله': بتحط قلبك عند اللي خلقك، واللي في إيده حياتك ورزقك.\n\nمش كلمة سر عشان تدخل. دي وعد بالحرية.",
+        "english": "Step one, 'there is no god': you let go of the strings. I am not owned by opinions, trends, money or fear.\n\nStep two, 'except Allah': you place your heart with the One who made you, who holds your life and your provision.\n\nIt is not a password to enter. It is a promise of freedom.",
+        "ur": "پہلا قدم 'لا الٰہ': آپ ڈوریں چھوڑ دیتے ہیں۔ میں نہ لوگوں کی رائے کا ہوں، نہ رجحانات کا، نہ پیسے کا، نہ خوف کا۔\n\nدوسرا قدم 'الا اللہ': آپ اپنا دل اس کے پاس رکھتے ہیں جس نے آپ کو بنایا، اور جس کے ہاتھ میں آپ کی زندگی اور رزق ہے۔\n\nیہ داخلے کا کوئی پاس ورڈ نہیں ہے۔ یہ آزادی کا وعدہ ہے۔",
+        "fr": "Premier pas, « il n'y a pas de dieu » : tu lâches les fils. Je ne suis pas à l'opinion des autres, ni aux tendances, ni à l'argent, ni à la peur.\n\nDeuxième pas, « sauf Allah » : tu confies ton cœur à Celui qui t'a créé, dans la main de qui sont ta vie et ta subsistance.\n\nCe n'est pas un mot de passe pour entrer. C'est une promesse de liberté.",
+        "es": "Primer paso, «no hay dios»: sueltas los hilos. No pertenezco a las opiniones, ni a las modas, ni al dinero, ni al miedo.\n\nSegundo paso, «excepto Allah»: pones tu corazón en Quien te creó, en cuya mano están tu vida y tu sustento.\n\nNo es una contraseña para entrar. Es una promesa de libertad."
       }
     },
     {
-      "id": "psychological-immunity",
+      "id": "lighter-heart",
       "title": {
-        "arabic": "المناعة النفسية",
-        "english": "Psychological Immunity"
+        "arabic": "قلب أخف",
+        "english": "A Lighter Heart",
+        "ur": "ہلکا دل",
+        "fr": "Un cœur plus léger",
+        "es": "Un corazón más ligero"
       },
       "content": {
-        "arabic": "لما بتقول 'لا إله إلا الله' وتفهمها بجد، بيحصلك حالة من 'السلام النفسي' المرعب.\n\nفي علم النفس، أكتر حاجة بتدمر الإنسان هي محاولة إرضاء الجميع.\n\nالشهادة بتعالج المرض ده من جذوره. أنت بتختصر كل الدوشة دي في جهة واحدة بس بترضيها.. (الله).\n\n• لما الاقتصاد يقع.. أنت بتسعى وتشتغل، بس قلبك هادي لأنك عارف إن الرزاق هو 'الله' مش السوق.\n\n• لما حد يظلمك.. مابتتكسرش، لأنك عارف إن الحكم العدل هو 'الله' مش البشر.\n\n'لا إله إلا الله' بتديك حصانة.. بتخليك تمشي على الأرض 'خفيف'، مش خايف من حد، ومش طمعان في حاجة في إيد حد، لأنك متوصل بـ 'المالك' مباشرة.",
-        "english": "When you say 'La ilaha illa Allah' and truly understand it, you experience a state of terrifying 'psychological peace'.\n\nIn psychology, the thing that destroys humans most is trying to please everyone.\n\nThe Shahada treats this disease from its roots. You summarize all this noise into one party you please.. (Allah).\n\n• When the economy falls.. you strive and work, but your heart is calm because you know the Provider is 'Allah' not the market.\n\n• When someone wrongs you.. you don't break, because you know the Just Judge is 'Allah' not humans.\n\n'La ilaha illa Allah' gives you immunity.. makes you walk on earth 'light', not afraid of anyone, not greedy for anything in anyone's hand, because you're connected to 'The Owner' directly."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "hidden-idols",
-      "title": {
-        "arabic": "الأصنام الخفية",
-        "english": "Hidden Idols"
-      },
-      "description": {
-        "arabic": "أصنام القرن الـ 21 مش مصنوعة من حجارة، دي أصنام 'خفية' جوه دماغنا.",
-        "english": "21st century idols are not made of stones, they're 'hidden' idols inside our minds."
-      },
-      "example": {
-        "arabic": "لو مزاجك وقيمتك كإنسان مربوطين برقم في البنك، يبقى الرقم ده هو 'إلهك' الخفي!",
-        "english": "If your mood and value as a human are tied to a number in the bank, then that number is your 'hidden god'!"
-      }
-    },
-    {
-      "id": "format-button",
-      "title": {
-        "arabic": "زرار الفورمات",
-        "english": "The Format Button"
-      },
-      "description": {
-        "arabic": "'لا إله إلا الله' هي عملية فورمات كاملة لعقلك بتتم على خطوتين: حذف وتثبيت.",
-        "english": "'La ilaha illa Allah' is a complete format operation for your mind that happens in two steps: uninstall and install."
-      },
-      "example": {
-        "arabic": "(لا إله) بتحذف كل السادة المزيفين. (إلا الله) بتثبت نظام التشغيل الصح.",
-        "english": "(There is no god) uninstalls all false masters. (Except Allah) installs the correct operating system."
-      }
-    },
-    {
-      "id": "people-pleasing",
-      "title": {
-        "arabic": "إرضاء الجميع",
-        "english": "People Pleasing"
-      },
-      "description": {
-        "arabic": "في علم النفس، أكتر حاجة بتدمر الإنسان هي محاولة إرضاء الجميع.",
-        "english": "In psychology, the thing that destroys humans most is trying to please everyone."
-      },
-      "example": {
-        "arabic": "الشهادة بتعالج المرض ده من جذوره. أنت بتختصر كل الدوشة دي في جهة واحدة بس بترضيها.. (الله).",
-        "english": "The Shahada treats this disease from its roots. You summarize all this noise into one party you please.. (Allah)."
-      }
-    },
-    {
-      "id": "walking-light",
-      "title": {
-        "arabic": "المشي خفيف",
-        "english": "Walking Light"
-      },
-      "description": {
-        "arabic": "'لا إله إلا الله' بتديك حصانة.. بتخليك تمشي على الأرض 'خفيف'.",
-        "english": "'La ilaha illa Allah' gives you immunity.. makes you walk on earth 'light'."
-      },
-      "example": {
-        "arabic": "مش خايف من حد، ومش طمعان في حاجة في إيد حد، لأنك متوصل بـ 'المالك' مباشرة.",
-        "english": "Not afraid of anyone, not greedy for anything in anyone's hand, because you're connected to 'The Owner' directly."
+        "arabic": "إنك تحاول ترضي الكل بيتعب. الشهادة بتحوّل كل الدوشة دي لجهة واحدة: ربنا.\n\nلما الفلوس تضيق، بتفضل تشتغل بجد، بس قلبك هادي، لأن الرزاق هو ربنا مش السوق.\n\nولما حد يظلمك، مش بتنكسر، لأن الحكم هو ربنا مش الناس.\n\nوبتمشي أخف.",
+        "english": "Trying to please everyone is exhausting. The Shahada brings all that noise down to one: Allah.\n\nWhen money is tight, you still work hard, but your heart stays calm, because the One who provides is Allah, not the market.\n\nWhen someone treats you unfairly, you do not break, because the One who judges is Allah, not people.\n\nYou walk lighter.",
+        "ur": "سب کو خوش رکھنے کی کوشش تھکا دیتی ہے۔ شہادت اس سارے شور کو ایک ہی طرف لے آتی ہے: اللہ۔\n\nجب پیسوں کی تنگی ہو تو آپ پھر بھی محنت کرتے ہیں، مگر دل پرسکون رہتا ہے، کیونکہ رزق دینے والا اللہ ہے، بازار نہیں۔\n\nجب کوئی ناانصافی کرے تو آپ ٹوٹتے نہیں، کیونکہ فیصلہ کرنے والا اللہ ہے، لوگ نہیں۔\n\nآپ ہلکے ہو کر چلتے ہیں۔",
+        "fr": "Vouloir plaire à tout le monde est épuisant. La Chahada ramène tout ce bruit à un seul : Allah.\n\nQuand l'argent manque, tu travailles quand même dur, mais ton cœur reste calme, car Celui qui pourvoit, c'est Allah, pas le marché.\n\nQuand quelqu'un est injuste avec toi, tu ne t'effondres pas, car Celui qui juge, c'est Allah, pas les gens.\n\nTu avances plus légèrement.",
+        "es": "Intentar agradar a todos agota. La Shahada reduce todo ese ruido a una sola voz: Allah.\n\nCuando el dinero escasea, sigues trabajando duro, pero tu corazón está en calma, porque Quien provee es Allah, no el mercado.\n\nCuando alguien te trata injustamente, no te quiebras, porque Quien juzga es Allah, no la gente.\n\nCaminas con más ligereza."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "إحنا لسه بنعبد أصنام، بس أصنام مودرن خفية: كلام الناس، السوشيال ميديا، الفلوس، المنصب",
-      "english": "We're still worshipping idols, but modern hidden idols: people's opinions, social media, money, position"
+      "arabic": "حاجات كتير ماسكة قلوبنا بهدوء",
+      "english": "Many things quietly hold our hearts",
+      "ur": "بہت سی چیزیں خاموشی سے ہمارے دل کو تھامے رکھتی ہیں",
+      "fr": "Beaucoup de choses tiennent discrètement notre cœur",
+      "es": "Muchas cosas sostienen en silencio nuestro corazón"
     },
     {
-      "arabic": "الإله هو الحاجة اللي بتسيطر على تفكيرك وقراراتك وبترتعب من خسارتها",
-      "english": "A god is the thing that controls your thinking and decisions and you're terrified of losing it"
+      "arabic": "الشهادة بتسيبها وبتحط القلب عند ربنا",
+      "english": "The Shahada lets go of them and places the heart with Allah",
+      "ur": "شہادت انہیں چھوڑ کر دل کو اللہ کے پاس رکھ دیتی ہے",
+      "fr": "La Chahada les lâche et confie le cœur à Allah",
+      "es": "La Shahada las suelta y pone el corazón en Allah"
     },
     {
-      "arabic": "'لا إله إلا الله' عملية فورمات كاملة: حذف السادة المزيفين وتثبيت نظام التشغيل الصح",
-      "english": "'La ilaha illa Allah' is complete format: uninstall false masters and install the correct operating system"
-    },
-    {
-      "arabic": "الشهادة تعالج مرض إرضاء الجميع - تختصر كل الدوشة في جهة واحدة (الله)",
-      "english": "Shahada treats people-pleasing disease - summarizes all noise into one party (Allah)"
-    },
-    {
-      "arabic": "المناعة النفسية: لما الاقتصاد يقع قلبك هادي لأن الرزاق هو الله مش السوق",
-      "english": "Psychological immunity: when economy falls your heart is calm because the Provider is Allah not the market"
-    },
-    {
-      "arabic": "'لا إله إلا الله' بتخليك تمشي خفيف - مش خايف من حد ومش طمعان في إيد حد",
-      "english": "'La ilaha illa Allah' makes you walk light - not afraid of anyone and not greedy for anyone's hand"
-    },
-    {
-      "arabic": "كل إنسان عبد لحاجة - إما للخالق (عزة) أو للمخلوقات (ذل)",
-      "english": "Every human is slave to something - either to Creator (dignity) or to creation (humiliation)"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "identify-idol",
-      "title": {
-        "arabic": "حدد صنمك",
-        "english": "Identify Your Idol"
-      },
-      "action": {
-        "arabic": "اسأل نفسك بصدق: إيه أكتر حاجة بتتحكم في قراراتي ومزاجي؟ خوف من فلان؟ قلق من الرزق؟ هوس برأي الناس؟",
-        "english": "Ask yourself honestly: What most controls my decisions and mood? Fear of someone? Anxiety about provision? Obsession with people's opinions?"
-      },
-      "benefit": {
-        "arabic": "تحديد الصنم الخفي أول خطوة للتحرر منه",
-        "english": "Identifying the hidden idol is the first step to freeing yourself from it"
-      }
-    },
-    {
-      "id": "declare-freedom",
-      "title": {
-        "arabic": "أعلن التحرر",
-        "english": "Declare Freedom"
-      },
-      "action": {
-        "arabic": "أول ما تحدد 'الصنم' بتاعك، خد نفس عميق وقول بقلبك: 'لا إله إلا الله.. يا رب أنا بتحرر من الخوف من (كذا)، وبسلم أمري ليك أنت وحدك.'",
-        "english": "Once you identify 'your idol', take a deep breath and say with your heart: 'La ilaha illa Allah.. O Lord I'm freeing myself from fear of (such and such), and submitting my affairs to You alone.'"
-      },
-      "benefit": {
-        "arabic": "الإعلان الواعي للتحرر يكسر سلطة الصنم على قلبك",
-        "english": "Conscious declaration of freedom breaks the idol's power over your heart"
-      }
-    },
-    {
-      "id": "test-immunity",
-      "title": {
-        "arabic": "اختبر المناعة",
-        "english": "Test Immunity"
-      },
-      "action": {
-        "arabic": "لما تواجه موقف صعب (اقتصاد، ظلم، رفض)، قول: 'الرزاق هو الله مش السوق، الحكم هو الله مش البشر'",
-        "english": "When you face a difficult situation (economy, injustice, rejection), say: 'The Provider is Allah not the market, The Judge is Allah not humans'"
-      },
-      "benefit": {
-        "arabic": "تطبيق الشهادة في المواقف الصعبة يبني المناعة النفسية",
-        "english": "Applying Shahada in difficult situations builds psychological immunity"
-      }
-    },
-    {
-      "id": "walk-light",
-      "title": {
-        "arabic": "امشي خفيف",
-        "english": "Walk Light"
-      },
-      "action": {
-        "arabic": "جرب تعيش يوم كامل وأنت مش خايف من رأي حد ومش طمعان في حاجة في إيد حد - متصل بالمالك مباشرة",
-        "english": "Try to live a full day not afraid of anyone's opinion and not greedy for anything in anyone's hand - connected to The Owner directly"
-      },
-      "benefit": {
-        "arabic": "المشي خفيف يحررك من ثقل إرضاء الناس والخوف من المخلوقات",
-        "english": "Walking light frees you from the weight of pleasing people and fearing creation"
-      }
+      "arabic": "القلب اللي ربنا ماسكه بيمشي أخف",
+      "english": "A heart held by Allah walks lighter",
+      "ur": "جس دل کو اللہ نے تھام رکھا ہو وہ ہلکا چلتا ہے",
+      "fr": "Un cœur tenu par Allah avance plus légèrement",
+      "es": "Un corazón sostenido por Allah camina con más ligereza"
     }
   ],
   "dailyAction": {
-    "arabic": "النهاردة هنعمل عملية 'فحص' سريع للفيروسات والأصنام الخفية.\n\nالتحدي: اسأل نفسك بصدق: إيه أكتر حاجة بتتحكم في قراراتي ومزاجي اليومين دول؟\n\n(خوف من فلان؟ قلق من الرزق؟ هوس برأي الناس في شكلي أو نجاحي؟).\n\nأول ما تحدد 'الصنم' بتاعك، خد نفس عميق وقول بقلبك:\n\n'لا إله إلا الله.. يا رب أنا بتحرر من الخوف من (كذا)، وبسلم أمري ليك أنت وحدك.'\n\nجرب الإحساس ده، وشوف جبل الهم اللي هينزل من على كتافك.",
-    "english": "Today we'll do a quick 'scan' for viruses and hidden idols.\n\nThe challenge: Ask yourself honestly: What most controls my decisions and mood these days?\n\n(Fear of someone? Anxiety about provision? Obsession with people's opinions about my appearance or success?).\n\nOnce you identify 'your idol', take a deep breath and say with your heart:\n\n'La ilaha illa Allah.. O Lord I'm freeing myself from fear of (such and such), and submitting my affairs to You alone.'\n\nTry this feeling, and see the mountain of worry that will lift from your shoulders."
+    "arabic": "النهاردة اسأل نفسك بلطف: إيه أكتر حاجة ماسكة مزاجي الفترة دي؟ من غير حكم. خد نفس بطيء وقول: 'لا إله إلا الله. أنا بحط ده في إيدك.' وشوف كتافك بترتاح ولا لأ.",
+    "english": "Today, ask yourself kindly: what has the biggest hold on my mood lately? No judgement. Take a slow breath and say: 'La ilaha illa Allah. I place this in Your hands.' Notice whether your shoulders relax.",
+    "ur": "آج خود سے نرمی سے پوچھیں: حال ہی میں میرے مزاج کو سب سے زیادہ کس چیز نے جکڑا ہے؟ کوئی فیصلہ نہیں۔ ایک آہستہ سانس لیں اور کہیں: 'لا الٰہ الا اللہ۔ اے اللہ، یہ بات تیرے سپرد ہے۔' اور دیکھیں کہ آپ کے کندھے ڈھیلے ہوتے ہیں یا نہیں۔",
+    "fr": "Aujourd'hui, demande-toi avec douceur : qu'est-ce qui a le plus de prise sur mon humeur ces temps-ci ? Sans jugement. Respire lentement et dis : « La ilaha illa Allah. Je remets cela entre Tes mains. » Observe si tes épaules se détendent.",
+    "es": "Hoy pregúntate con amabilidad: ¿qué tiene más poder sobre mi ánimo últimamente? Sin juzgar. Respira despacio y di: «La ilaha illa Allah. Pongo esto en Tus manos». Fíjate si se relajan tus hombros."
   },
   "conclusion": {
-    "arabic": "الخلاصة: كل إنسان على وجه الأرض 'عبد' لحاجة. لو رفضت تكون عبد للخالق، غصب عنك هتكون عبد للمخلوقات ولأهوائك. الشهادة هي اللي بتنقلك من عبودية الأشياء المذلة، لحرية العبودية لله اللي بتديك قمة العزة.",
-    "english": "Conclusion: Every human on earth is a 'slave' to something. If you refuse to be a slave to the Creator, you'll inevitably be a slave to creation and your desires. The Shahada is what transfers you from slavery to humiliating things, to the freedom of slavery to Allah which gives you the peak of dignity."
+    "arabic": "كل قلب ماسكه حاجة. الشهادة بتدعو قلبك إن اللي يمسكه يكون اللي بيحبه، عشان يمشي حر.",
+    "english": "Every heart is held by something. The Shahada invites yours to be held by the One who loves it, so it can walk free.",
+    "ur": "ہر دل کو کوئی نہ کوئی چیز تھامے ہوئے ہے۔ شہادت آپ کے دل کو دعوت دیتی ہے کہ اسے وہ تھامے جو اس سے محبت کرتا ہے، تاکہ وہ آزاد چل سکے۔",
+    "fr": "Chaque cœur est tenu par quelque chose. La Chahada invite le tien à être tenu par Celui qui l'aime, pour qu'il avance librement.",
+    "es": "Cada corazón está sostenido por algo. La Shahada invita al tuyo a ser sostenido por Quien lo ama, para que pueda caminar libre."
   },
   "prevEntry": "day-4-five-pillars-ecosystem",
   "nextEntry": "day-6-prophet-role-model"
