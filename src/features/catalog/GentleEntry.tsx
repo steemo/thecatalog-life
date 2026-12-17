@@ -5,7 +5,7 @@
  *
  * Description:
  *     Warm, story-style layout for catalog entries marked theme "gentle"
- *     (the introduction and Day 1). One idea per card, large readable type,
+ *     (the introduction and the days listed with that theme). One idea per card, large readable type,
  *     a reading-progress bar and hand-built SVG illustrations, so a first-time
  *     reader is drawn in rather than faced with a wall of text.
  *     Other entries keep the standard layout.
@@ -29,6 +29,7 @@ import { useAppStore, useDirection } from '@/lib/store';
 import type { BilingualText, CatalogEntry } from '@/types/catalog';
 import WelcomeIllustration from './illustrations/WelcomeIllustration';
 import SeedIllustration from './illustrations/SeedIllustration';
+import RootsIllustration from './illustrations/RootsIllustration';
 import MoonIllustration from './illustrations/MoonIllustration';
 
 type Lang = 'ar' | 'en' | 'ur' | 'fr' | 'es';
@@ -53,7 +54,7 @@ const LABELS = {
   minutes: { ar: 'دقائق قراءة', en: 'min read', ur: 'منٹ کا مطالعہ' },
   takeaways: { ar: 'خلّي في بالك', en: 'Keep in mind', ur: 'یاد رکھیں' },
   firstStep: { ar: 'خطوتك الأولى', en: 'Your first step', ur: 'آپ کا پہلا قدم' },
-  oneMinute: { ar: 'دقيقة واحدة بس', en: 'Just one minute', ur: 'بس ایک منٹ' },
+  oneMinute: { ar: 'جرّب النهاردة', en: 'Try this today', ur: 'آج آزمائیں' },
   next: { ar: 'التالي', en: 'Next', ur: 'اگلا' },
   previous: { ar: 'السابق', en: 'Previous', ur: 'پچھلا' },
   startDay1: { ar: 'ابدأ اليوم الأول', en: 'Start Day 1', ur: 'پہلا دن شروع کریں' },
@@ -120,8 +121,12 @@ export default function GentleEntry({ entry }: { entry: CatalogEntry }) {
       ? pickLabel(LABELS.welcome, lang)
       : (lang === 'ar' ? LABELS.day.ar : lang === 'ur' ? LABELS.day.ur : LABELS.day.en)(entry.day);
 
-  const Illustration =
-    entry.illustration === 'seed' ? SeedIllustration : WelcomeIllustration;
+  const ILLUSTRATIONS = {
+    welcome: WelcomeIllustration,
+    seed: SeedIllustration,
+    roots: RootsIllustration,
+  } as const;
+  const Illustration = ILLUSTRATIONS[entry.illustration ?? 'welcome'];
 
   const sections = entry.sections ?? [];
   const takeaways = entry.keyTakeaways ?? [];
