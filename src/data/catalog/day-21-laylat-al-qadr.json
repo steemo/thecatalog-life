@@ -1,113 +1,172 @@
 {
-  "id": "day-21",
-  "day": 21,
+  "id": "day-21-laylat-al-qadr",
   "slug": "day-21-laylat-al-qadr",
+  "day": 21,
+  "theme": "gentle",
+  "illustration": "nightsky",
   "title": {
-    "arabic": "ليلة القدر (القفزة الكوانتية)",
-    "english": "Laylat al-Qadr (The Quantum Leap)"
+    "arabic": "إيه هي ليلة القدر؟",
+    "english": "What Is Laylat al-Qadr?",
+    "ur": "لیلۃ القدر کیا ہے؟",
+    "fr": "Qu'est-ce que la Nuit du Destin ?",
+    "es": "¿Qué es Laylat al-Qadr?"
   },
   "subtitle": {
-    "arabic": "إزاي تختصر 83 سنة توهان في ليلة واحدة؟ (زرار التقديم السريع)",
-    "english": "How to compress 83 years of wandering into one night? (The Fast Forward button)"
+    "arabic": "ليلة رحمة مفتوحة للجميع",
+    "english": "A night of mercy, open to everyone",
+    "ur": "رحمت کی ایک رات، سب کے لیے کھلی",
+    "fr": "Une nuit de miséricorde, ouverte à tous",
+    "es": "Una noche de misericordia, abierta a todos"
   },
   "metadata": {
     "day": 21,
-    "type": "pillar",
-    "pillar": "fasting",
-    "week": 3,
-    "readTime": 8,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "arabic": "ليلة القدر", "english": "laylat-al-qadr" },
-      { "arabic": "القفزة الكوانتية", "english": "quantum-leap" },
-      { "arabic": "نقطة التحول", "english": "turning-point" },
-      { "arabic": "العفو", "english": "pardon" },
-      { "arabic": "الأقدار", "english": "destiny" }
+      {
+        "arabic": "ليلة القدر",
+        "english": "Laylat al-Qadr",
+        "ur": "لیلۃ القدر",
+        "fr": "Laylat al-Qadr",
+        "es": "Laylat al-Qadr"
+      },
+      {
+        "arabic": "العفو",
+        "english": "pardon",
+        "ur": "معافی",
+        "fr": "pardon",
+        "es": "perdón"
+      },
+      {
+        "arabic": "الدعاء",
+        "english": "du'aa",
+        "ur": "دعا",
+        "fr": "du'aa",
+        "es": "du'a"
+      }
     ]
   },
   "hook": {
-    "arabic": "حتى لو ضيعت الـ 20 يوم اللي فاتوا.. ليلة واحدة قادرة تمسح كل اللي فات وتكتبلك أحسن سيناريو للي جاي",
-    "english": "Even if you wasted the past 20 days.. one night can erase everything past and write you the best scenario for what's coming"
+    "arabic": "تخيّل ليلة السما فيها مليانة رحمة وكل كلمة صادقة بتتسمع. دي ليلة القدر. مش لازم تكون كامل عشان تقابلها. حتى لو الأيام اللي قبلها مكانتش زي ما كنت عايز، الليلة دي لسه مفتوحة ليك.",
+    "english": "Imagine a night when the sky is full of mercy and every honest word is heard. That is Laylat al-Qadr. You do not have to be perfect to meet it. Even if the days before were not what you hoped, this night is still open to you.",
+    "ur": "ایک ایسی رات کا تصور کریں جب آسمان رحمت سے بھرا ہو اور ہر سچی بات سنی جائے۔ یہ لیلۃ القدر ہے۔ اس سے ملنے کے لیے آپ کا کامل ہونا ضروری نہیں۔ اگر پچھلے دن ویسے نہیں گزرے جیسی آپ کو امید تھی، تب بھی یہ رات آپ کے لیے کھلی ہے۔",
+    "fr": "Imagine une nuit où le ciel est plein de miséricorde et où chaque parole sincère est entendue. C'est la Nuit du Destin. Il n'est pas nécessaire d'être sans défaut pour la rencontrer. Même si les jours d'avant n'ont pas été comme tu l'espérais, cette nuit reste ouverte pour toi.",
+    "es": "Imagina una noche en que el cielo está lleno de misericordia y cada palabra sincera es escuchada. Es Laylat al-Qadr. No hace falta hacerlo todo bien para encontrarla. Aunque los días anteriores no fueran como esperabas, esta noche sigue abierta para ti."
   },
   "mainConcept": {
-    "arabic": "ليلة القدر هي نقطة التحول - القفزة الكوانتية اللي بتختصرلك 83 سنة من المحاولات البطيئة في لحظة واحدة. ليلة بتعمل مسح كامل للتاريخ وبتسمحلك تتدخل في كتابة أقدار سنتك الجاية.",
-    "english": "Laylat al-Qadr is the turning point - the quantum leap that compresses 83 years of slow attempts into one moment. A night that does a complete Clear History and allows you to intervene in writing your coming year's destinies."
-  },
-  "introduction": {
-    "arabic": "في كل فيلم عظيم، أو قصة نجاح ملهمة، دايماً بيكون فيه نقطة اسمها نقطة التحول. اللحظة اللي البطل بياخد فيها قرار مصيري، أو بيقابله حدث بيقلب حياته 180 درجة. اللحظة دي بتبقى فاصلة بين نسختين من البطل: نسخة قديمة ضعيفة وتايهة، ونسخة جديدة قوية وعارفة طريقها.",
-    "english": "In every great film or inspiring success story, there's always a point called the Turning Point. The moment when the hero makes a fateful decision, or encounters an event that flips their life 180 degrees. This moment separates two versions of the hero: an old weak lost version, and a new strong version that knows its way."
+    "arabic": "ليلة القدر هي ليلة القدر والتقدير، في العشر الأواخر من رمضان. القرآن بيقول إنها خير من ألف شهر. ليلتها بالظبط مخفية، فإحنا بنطلبها بأمل، خصوصاً في الليالي الوترية.",
+    "english": "Laylat al-Qadr is the Night of Decree, in the last ten nights of Ramadan. The Quran says it is better than a thousand months. Its exact night is hidden, so we look for it with hope, especially on the odd nights.",
+    "ur": "لیلۃ القدر قدر کی رات ہے، رمضان کی آخری دس راتوں میں۔ قرآن کہتا ہے کہ یہ ہزار مہینوں سے بہتر ہے۔ اس کی ٹھیک رات پوشیدہ ہے، اس لیے ہم اسے امید کے ساتھ تلاش کرتے ہیں، خاص طور پر طاق راتوں میں۔",
+    "fr": "La Nuit du Destin (Laylat al-Qadr) se trouve dans les dix dernières nuits du Ramadan. Le Coran dit qu'elle vaut mieux que mille mois. La nuit exacte est cachée, donc nous la cherchons avec espoir, surtout les nuits impaires.",
+    "es": "Laylat al-Qadr, la Noche del Decreto, está en las últimas diez noches de Ramadán. El Corán dice que es mejor que mil meses. La noche exacta está oculta, así que la buscamos con esperanza, sobre todo en las noches impares."
   },
   "sections": [
     {
-      "id": "quantum-leap-concept",
+      "id": "thousand-months",
       "title": {
-        "arabic": "القفزة الكوانتية",
-        "english": "The Quantum Leap"
+        "arabic": "خير من ألف شهر",
+        "english": "Better Than a Thousand Months",
+        "ur": "ہزار مہینوں سے بہتر",
+        "fr": "Meilleure que mille mois",
+        "es": "Mejor que mil meses"
       },
       "content": {
-        "arabic": "في فيزياء الكم، بيسموا الظاهرة دي القفزة الكوانتية.. إن الشيء يتنقل من مستوى طاقة منخفض لمستوى طاقة عالي جداً في 'لحظة' وبدون مقدمات منطقية.\n\nولله المثل الأعلى.. 'المصمم' العظيم عارف إن عمرنا قصير، وطاقتنا بتخلص بسرعة، وممكن نقعد سنين طويلة 'بنلف في دواير' مش عارفين نتغير أو نكسر عاداتنا السيئة. عشان كدة، حط في 'الكتالوج' ليلة واحدة في السنة.. ليلة بتعملك 'قفزة كوانتية' تختصرلك 83 سنة (ألف شهر) من المحاولات البطيئة: ليلة القدر.",
-        "english": "In Quantum Physics, they call this phenomenon the Quantum Leap.. when something transitions from a low energy level to a very high energy level in a 'moment' without logical preliminaries.\n\nAnd to Allah belongs the highest example.. The Great 'Designer' knows our life is short, our energy depletes quickly, and we might spend long years 'going in circles' unable to change or break our bad habits. That's why He placed in 'The Catalogue' one night per year.. a night that creates a 'quantum leap' compressing 83 years (a thousand months) of slow attempts: Laylat al-Qadr."
-      }
-    }
-,
-    {
-      "id": "reprogramming-not-calculation",
-      "title": {
-        "arabic": "حسبة بنكية ولا إعادة برمجة؟",
-        "english": "Banking calculation or reprogramming?"
-      },
-      "content": {
-        "arabic": "أغلبنا بيبص لجملة 'خير من ألف شهر' على إنها حسبة (حسنات). أصلي ركعتين يتضربوا في 83 سنة. وده حق وفضل عظيم من ربنا.\n\nلكن المعنى الأعمق: إن إدراكك، ووعيك، واتصالك بربنا في الليلة دي، ممكن يعمل في قلبك وحياتك 'أثر' كان محتاج منك 83 سنة من التجارب والخبط في الدنيا عشان توصل له!\n\nلحظة صدق واحدة، دمعة واحدة، دعوة واحدة طالعة من قاع قلبك في الليلة دي.. قادرة تعملك تقديم سريع وتنقلك لمكانة تانية خالص.",
-        "english": "Most of us view the phrase 'better than a thousand months' as a calculation (good deeds). Pray two units multiplied by 83 years. And this is true and a great favour from our Lord.\n\nBut the deeper meaning: your awareness, consciousness, and connection with your Lord on this night can create an 'effect' in your heart and life that would have required 83 years of experiences and worldly struggles to reach!\n\nOne moment of sincerity, one tear, one supplication rising from the depths of your heart on this night.. can Fast Forward you and transport you to a completely different status."
+        "arabic": "'إنا أنزلناه في ليلة القدر. وما أدراك ما ليلة القدر. ليلة القدر خير من ألف شهر. تنزل الملائكة والروح فيها بإذن ربهم من كل أمر. سلام هي حتى مطلع الفجر.' (القرآن ٩٧: ١-٥) ألف شهر يعني حوالي تلاتة وتمانين سنة. وده بيبيّن قد إيه الليلة دي كريمة.",
+        "english": "'We sent the Quran down on the Night of Decree. And what will make you realise what the Night of Decree is? The Night of Decree is better than a thousand months. The angels and the Spirit come down in it, by their Lord's permission, with every command. It is peace until the rise of dawn.' (Quran 97:1-5) A thousand months is about eighty-three years. This shows how generous the night is.",
+        "ur": "'ہم نے اس (قرآن) کو قدر کی رات میں اتارا۔ اور آپ کو کیا معلوم کہ قدر کی رات کیا ہے؟ قدر کی رات ہزار مہینوں سے بہتر ہے۔ اس میں فرشتے اور روح اپنے رب کی اجازت سے ہر کام کے لیے اترتے ہیں۔ وہ رات سراسر سلامتی ہے، فجر طلوع ہونے تک۔' (قرآن 97:1-5) ہزار مہینے تقریباً تراسی سال بنتے ہیں۔ اس سے پتا چلتا ہے کہ یہ رات کتنی سخی ہے۔",
+        "fr": "« Nous l'avons fait descendre pendant la Nuit du Destin. Et qui te dira ce qu'est la Nuit du Destin ? La Nuit du Destin vaut mieux que mille mois. Les anges et l'Esprit y descendent, avec la permission de leur Seigneur, pour tout ordre. Elle est paix jusqu'à l'apparition de l'aube. » (Coran 97:1-5) Mille mois, cela fait environ quatre-vingt-trois ans. Cela montre combien cette nuit est généreuse.",
+        "es": "«Lo hicimos descender en la Noche del Decreto. ¿Y qué te hará comprender qué es la Noche del Decreto? La Noche del Decreto es mejor que mil meses. En ella descienden los ángeles y el Espíritu, con permiso de su Señor, con todo mandato. Es paz hasta el despuntar del alba». (Corán 97:1-5) Mil meses son unos ochenta y tres años. Esto muestra lo generosa que es esa noche."
       }
     },
     {
-      "id": "budget-approval-night",
+      "id": "night-of-peace",
       "title": {
-        "arabic": "ليلة اعتماد الميزانية (تحديث الأقدار)",
-        "english": "Budget Approval Night (Destiny Update)"
+        "arabic": "ليلة سلام",
+        "english": "A Night of Peace",
+        "ur": "سلامتی کی رات",
+        "fr": "Une nuit de paix",
+        "es": "Una noche de paz"
       },
       "content": {
-        "arabic": "ليه اتسمت ليلة 'القدر'؟ لأن في الليلة دي، بتتنزل الخطة السنوية بتاعة الكون كله من اللوح المحفوظ للملايكة. مين هيعيش؟ مين هيموت؟ مين هيغتني؟ مين هيمرض؟ مين هيتجوز؟\n\nالكون كله في حالة 'اجتماع مغلق' لترتيب أقدار السنة اللي جاية.\n\nوالعبقرية هنا إن ربنا سامحلك 'تتدخل' في الاجتماع ده! النبي ﷺ قال: (لا يرد القضاء إلا الدعاء). دعوتك في الليلة دي قادرة إنها تعترض قدر كان نازلك وتغيره لأحسن سيناريو ممكن.\n\nأنت بتمسك القلم وتشارك في كتابة السيناريو بتاع سنتك الجاية.",
-        "english": "Why is it called the Night of 'Decree'? Because on this night, the Annual Plan for the entire universe descends from the Preserved Tablet to the angels. Who will live? Who will die? Who will become wealthy? Who will fall ill? Who will marry?\n\nThe entire universe is in a 'closed meeting' arranging the destinies of the coming year.\n\nThe genius here is that your Lord allows you to 'intervene' in this meeting! The Prophet ﷺ said: (Nothing repels divine decree except supplication). Your supplication on this night can intercept a destiny that was descending upon you and change it to the best possible scenario.\n\nYou're holding the pen and participating in writing the script of your coming year."
+        "arabic": "القرآن بيسميها سلام. مش ليلة خوف ولا اختبار. هي ليلة القلب فيها يرتاح ويتكلم بصدق. مش محتاج قايمة طويلة من الأعمال. كلمات قليلة صادقة كفاية.",
+        "english": "The Quran calls it peace. It is not a night of fear or a test. It is a night when the heart can rest and speak honestly. You do not need a long list of actions. A few sincere words are enough.",
+        "ur": "قرآن اسے سلامتی کہتا ہے۔ یہ خوف یا امتحان کی رات نہیں۔ یہ ایسی رات ہے جب دل آرام کر سکتا ہے اور سچ بول سکتا ہے۔ آپ کو بہت سے اعمال کی لمبی فہرست کی ضرورت نہیں۔ چند سچے الفاظ کافی ہیں۔",
+        "fr": "Le Coran l'appelle paix. Ce n'est pas une nuit de peur ni d'épreuve. C'est une nuit où le cœur peut se reposer et parler avec sincérité. Tu n'as pas besoin d'une longue liste d'actions. Quelques mots sincères suffisent.",
+        "es": "El Corán la llama paz. No es una noche de miedo ni de prueba. Es una noche en que el corazón puede descansar y hablar con sinceridad. No necesitas una lista larga de acciones. Unas pocas palabras sinceras bastan."
       }
     },
     {
-      "id": "psychological-secret-of-pardon",
+      "id": "aisha-dua",
       "title": {
-        "arabic": "السر النفسي في كلمة 'العفو'",
-        "english": "The psychological secret in the word 'Pardon'"
+        "arabic": "دعاء السيدة عائشة",
+        "english": "Aisha's Du'aa",
+        "ur": "حضرت عائشہ رضی اللہ عنہا کی دعا",
+        "fr": "La du'aa d'Aïcha",
+        "es": "La du'a de Aisha"
       },
       "content": {
-        "arabic": "لما السيدة عائشة سألت النبي ﷺ: 'لو وافقت ليلة القدر أقول إيه؟' متوقع إن الإجابة تكون دعاء طويل جداً. لكنه أداها كلمات من كام كلمة: 'اللهم إنك عَفُوٌّ تحب العفو، فاعفُ عني'.\n\nليه العفو مش المغفرة؟\n\nالمغفرة: إنك تغلط، وربنا يسامحك بس الغلطة لسه مكتوبة في السجل بتاعك.\n\nالعفو: هو مسح كامل للبيانات. كأنك معملتش الذنب أصلاً، لا في صحيفتك، ولا في ذاكرة الملايكة، ولا حتى في ذاكرتك أنت يوم القيامة!\n\nالعفو هو أعظم علاج نفسي لـ 'عقدة الذنب' اللي مكلبشة شباب كتير ومخلياهم حاسين إن ربنا غضبان عليهم دايماً.\n\nفي ليلة القدر، أنت بتعمل مسح كامل وبتبدأ من الصفر.",
-        "english": "When Lady Aisha asked the Prophet ﷺ: 'If I encounter Laylat al-Qadr, what should I say?' You'd expect the answer to be a very long supplication. But he gave her a Password of a few words: 'O Allah, You are Pardoning and love pardon, so pardon me.'\n\nWhy pardon not forgiveness?\n\nForgiveness: You err, and your Lord forgives you but the error is still written in the Log File or your record.\n\nPardon: Is Clear History. Complete data erasure. As if you never committed the sin at all, not in your record, not in the angels' memory, not even in your own memory on Judgement Day!\n\nPardon is the greatest psychological treatment for the 'Guilt Loop' that has handcuffed many youth and made them feel that their Lord is always angry with them.\n\nOn Laylat al-Qadr, you're doing a complete format and starting from zero (Zero Status)."
+        "arabic": "السيدة عائشة رضي الله عنها سألت النبي ﷺ: 'لو وافقت ليلة القدر، إيه أقول؟' قال: 'قولي: اللهم إنك عفو تحب العفو فاعف عني.' (الترمذي) دعاء قصير أي حد يقدر يتعلمه.",
+        "english": "Aisha (may Allah be pleased with her) asked the Prophet ﷺ: 'If I find Laylat al-Qadr, what should I say?' He said: 'Say: O Allah, You are Pardoning and You love to pardon, so pardon me.' (Tirmidhi) It is a short du'aa that anyone can learn.",
+        "ur": "حضرت عائشہ رضی اللہ عنہا نے نبی ﷺ سے پوچھا: 'اگر مجھے لیلۃ القدر مل جائے تو میں کیا کہوں؟' آپ ﷺ نے فرمایا: 'کہو: اے اللہ، تو معاف کرنے والا ہے اور معافی کو پسند کرتا ہے، پس مجھے معاف کر دے۔' (ترمذی) یہ ایک مختصر دعا ہے جو ہر کوئی سیکھ سکتا ہے۔",
+        "fr": "Aïcha (qu'Allah l'agrée) a demandé au Prophète ﷺ : « Si je tombe sur la Nuit du Destin, que dois-je dire ? » Il a répondu : « Dis : Ô Allah, Tu es Celui qui pardonne et Tu aimes le pardon, alors pardonne-moi. » (At-Tirmidhi) C'est une courte du'aa que chacun peut apprendre.",
+        "es": "Aisha (que Allah esté complacido con ella) preguntó al Profeta ﷺ: «Si coincido con Laylat al-Qadr, ¿qué debo decir?». Él respondió: «Di: Oh Allah, Tú eres Quien perdona y amas el perdón, así que perdóname». (At-Tirmidhi) Es una du'a corta que cualquiera puede aprender."
+      }
+    },
+    {
+      "id": "fresh-start",
+      "title": {
+        "arabic": "البداية الجديدة دايماً مفتوحة",
+        "english": "A Fresh Start Is Always Open",
+        "ur": "نئی شروعات ہمیشہ کھلی ہے",
+        "fr": "Un nouveau départ est toujours possible",
+        "es": "Un nuevo comienzo siempre está abierto"
+      },
+      "content": {
+        "arabic": "حتى لو الأيام اللي فاتت مكانتش زي ما كنت عايز، الباب مفتوح. عفو ربنا أكبر من أخطائنا. تعالى زي ما إنت. قول الدعاء، واطلب اللي بتتمناه، وثق في رحمته.",
+        "english": "Even if the days before were not what you hoped, the door is open. Allah's pardon is bigger than our mistakes. Come as you are. Say the du'aa, ask for what you hope for, and trust in His mercy.",
+        "ur": "اگر پچھلے دن ویسے نہیں گزرے جیسی آپ کو امید تھی، تب بھی دروازہ کھلا ہے۔ اللہ کی معافی ہماری غلطیوں سے بڑی ہے۔ جیسے ہیں ویسے آئیں۔ دعا پڑھیں، جس کی امید ہے اس کے لیے مانگیں، اور اس کی رحمت پر بھروسا رکھیں۔",
+        "fr": "Même si les jours d'avant n'ont pas été comme tu l'espérais, la porte est ouverte. Le pardon d'Allah est plus grand que nos erreurs. Viens comme tu es. Dis la du'aa, demande ce que tu espères, et fais confiance à Sa miséricorde.",
+        "es": "Aunque los días anteriores no fueran como esperabas, la puerta está abierta. El perdón de Allah es más grande que nuestros errores. Ven como eres. Di la du'a, pide lo que esperas y confía en Su misericordia."
       }
     }
   ],
-  "conclusion": {
-    "arabic": "حتى لو ضيعت الـ 20 يوم اللي فاتوا.. الكتالوج بيقولك 'النظام لسه شغال'. ليلة واحدة قادرة تمسح كل اللي فات، وتكتبلك أحسن سيناريو للي جاي. العبرة مش بالبدايات البطيئة، العبرة بالقفزة الأخيرة.",
-    "english": "Even if you wasted the past 20 days.. The Catalogue tells you 'the system is still running'. One night can erase everything past, and write you the best scenario for what's coming. What matters isn't slow beginnings, what matters is the final leap."
-  },
-  "challenge": {
-    "title": {
-      "arabic": "تحدي اليوم (Action Plan)",
-      "english": "Today's Challenge (Action Plan)"
+  "keyTakeaways": [
+    {
+      "arabic": "ليلة القدر ليلة رحمة وسلام",
+      "english": "Laylat al-Qadr is a night of mercy and peace",
+      "ur": "لیلۃ القدر رحمت اور سلامتی کی رات ہے",
+      "fr": "La Nuit du Destin est une nuit de miséricorde et de paix",
+      "es": "Laylat al-Qadr es una noche de misericordia y paz"
     },
-    "description": {
-      "arabic": "الليالي الوترية بدأت، وإحنا مش هندخلها بشكل عشوائي، إحنا هندخلها بخطة.",
-      "english": "The odd nights have begun, and we won't enter them randomly, we'll enter them with a plan."
+    {
+      "arabic": "ليلتها مخفية فبنطلبها بأمل",
+      "english": "Its exact night is hidden, so we look for it with hope",
+      "ur": "اس کی ٹھیک رات پوشیدہ ہے، اس لیے ہم اسے امید سے تلاش کرتے ہیں",
+      "fr": "La nuit exacte est cachée, alors nous la cherchons avec espoir",
+      "es": "La noche exacta está oculta, así que la buscamos con esperanza"
     },
-    "action": {
-      "arabic": "النهاردة، هات ورقة وقلم واكتب 'قائمة المستحيلات الـ 3'. اكتب أكتر 3 حاجات أنت شايفهم 'مستحيل' أو صعب جداً يتحققوا بالمنطق بتاعك (شفاء مرض، سداد دين ضخم، هداية شخص، شغلانة أحلامك، أو التخلص من إدمان معين).\n\nجهز الـ 3 دعوات دول، وخليهم هما 'التركيز الأساسي' بتاعك في كل سجدة في الليالي اللي جاية.\n\nماتدعيش بدعاء عام وأنت سرحان.. ادعي وأنت مستحضر إنك بتطلب من 'المدبّر' في ليلة توزيع الأقدار. اطلب المستحيل، لأنك بتكلم اللي الكلمة منه بـ (كُن فيكون).",
-      "english": "Today, get paper and pen and write 'The 3 Impossibilities List'. Write the 3 things you see as 'impossible' or very difficult to achieve by your logic (healing an illness, paying off huge debt, guiding someone, your dream job, or overcoming an addiction).\n\nPrepare these 3 supplications, and make them your 'primary focus' in every prostration in the coming nights.\n\nDon't supplicate with a general supplication whilst distracted.. supplicate whilst conscious that you're asking from 'The Arranger' on the night of destiny distribution. Ask for the impossible, because you're speaking to the One whose word is (Be, and it is)."
+    {
+      "arabic": "دعاء قصير صادق كفاية",
+      "english": "A short sincere du'aa is enough",
+      "ur": "ایک مختصر سچی دعا کافی ہے",
+      "fr": "Une courte du'aa sincère suffit",
+      "es": "Una du'a corta y sincera basta"
     }
+  ],
+  "dailyAction": {
+    "arabic": "الليلة أو في الليلة الوترية الجاية من العشر الأواخر، خد ورقة واكتب ٣ حاجات بتتمناها. قولها لربنا في دعاء بكلامك، وزوّد: 'اللهم إنك عفو تحب العفو فاعف عني.' خليها بسيطة ولطيفة مع نفسك.",
+    "english": "Tonight or on the next odd night of the last ten, take a piece of paper and write three things you hope for. Say them to Allah as du'aa, in your own words, and add: 'O Allah, You are Pardoning and You love to pardon, so pardon me.' Keep it simple and kind to yourself.",
+    "ur": "آج رات یا آخری دس راتوں کی اگلی طاق رات میں ایک کاغذ لیں اور تین باتیں لکھیں جن کی آپ کو امید ہے۔ انہیں اپنے الفاظ میں دعا کی صورت میں اللہ سے کہیں، اور یہ بھی کہیں: 'اے اللہ، تو معاف کرنے والا ہے اور معافی کو پسند کرتا ہے، پس مجھے معاف کر دے۔' اسے سادہ رکھیں اور اپنے ساتھ نرم رہیں۔",
+    "fr": "Ce soir ou la prochaine nuit impaire des dix dernières, prends une feuille et note trois choses que tu espères. Dis-les à Allah en du'aa, avec tes mots, et ajoute : « Ô Allah, Tu es Celui qui pardonne et Tu aimes le pardon, alors pardonne-moi. » Reste simple et douce envers toi-même.",
+    "es": "Esta noche o la próxima noche impar de las últimas diez, toma un papel y escribe tres cosas que esperas. Díselas a Allah en una du'a, con tus propias palabras, y añade: «Oh Allah, Tú eres Quien perdona y amas el perdón, así que perdóname». Mantenlo sencillo y amable contigo."
   },
-  "hashtags": [
-    "#الكتالوج",
-    "#اليوم_الحادي_والعشرون",
-    "#ليلة_القدر",
-    "#القفزة_الكوانتية",
-    "#Turning_Point",
-    "#Clear_History",
-    "#اللهم_إنك_عفو"
-  ]
+  "conclusion": {
+    "arabic": "عمره ما بيفوت الأوان إنك ترجع لربنا. ليلة صادقة واحدة كفاية عشان تبدأ من جديد.",
+    "english": "It is never too late to turn to Allah. One honest night is enough to begin again.",
+    "ur": "اللہ کی طرف لوٹنے میں کبھی دیر نہیں ہوتی۔ ایک سچی رات نئے سرے سے شروع کرنے کے لیے کافی ہے۔",
+    "fr": "Il n'est jamais trop tard pour se tourner vers Allah. Une seule nuit sincère suffit pour recommencer.",
+    "es": "Nunca es tarde para volverse hacia Allah. Una sola noche sincera basta para empezar de nuevo."
+  },
+  "prevEntry": "day-20-support-network",
+  "nextEntry": "day-22-hajj-comfort-zone"
 }
