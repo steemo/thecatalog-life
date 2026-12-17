@@ -2,242 +2,170 @@
   "id": "day-11-body-language-sujood",
   "slug": "day-11-body-language-sujood",
   "day": 11,
+  "theme": "gentle",
+  "illustration": "rug",
   "title": {
     "arabic": "ليه بنحط جبهتنا على الأرض؟",
-    "english": "Why Do We Put Our Foreheads on the Ground?"
+    "english": "Why Do We Place Our Foreheads on the Ground?",
+    "ur": "ہم پیشانی زمین پر کیوں رکھتے ہیں؟",
+    "fr": "Pourquoi posons-nous le front par terre ?",
+    "es": "¿Por qué apoyamos la frente en el suelo?"
   },
   "subtitle": {
-    "arabic": "لغة الجسد - سر الركوع والسجود",
-    "english": "Body Language - Secret of Bowing and Prostration"
+    "arabic": "أقل مكان هو أقرب مكان",
+    "english": "The lowest place is the closest place",
+    "ur": "سب سے نچلی جگہ سب سے قریب کی جگہ ہے",
+    "fr": "La place la plus basse est la plus proche",
+    "es": "El lugar más bajo es el más cercano"
   },
   "metadata": {
     "day": 11,
     "type": "concept",
-    "readTime": 10,
+    "readTime": 5,
     "tags": [
-      { "arabic": "لغة-الجسد", "english": "body-language" },
-      { "arabic": "السجود", "english": "sujood" },
-      { "arabic": "الركوع", "english": "rukoo" },
-      { "arabic": "الأنا", "english": "ego" },
-      { "arabic": "التواضع", "english": "humility" },
-      { "arabic": "حركات-الصلاة", "english": "prayer-movements" }
+      {
+        "arabic": "السجود",
+        "english": "sujood",
+        "ur": "سجدہ",
+        "fr": "sujûd",
+        "es": "sujud"
+      },
+      {
+        "arabic": "التواضع",
+        "english": "humility",
+        "ur": "عاجزی",
+        "fr": "humilité",
+        "es": "humildad"
+      },
+      {
+        "arabic": "القرب",
+        "english": "closeness",
+        "ur": "قرب",
+        "fr": "proximité",
+        "es": "cercanía"
+      }
     ]
   },
   "hook": {
-    "arabic": "في علم النفس والتواصل، بيقولوا إن 55% من رسالتك بتوصل للناس عن طريق 'لغة جسدك'، مش كلامك! يعني لو أنا قلتلك: 'أنا بحترمك جداً'، بس وأنا بقولها كنت باصص في الموبايل وحاطط رجل على رجل.. عقلك الباطن هيكدب كلامي فوراً ويصدق لغة جسدي.",
-    "english": "In psychology and communication, they say 55% of your message reaches people through your 'body language', not your words! So if I told you: 'I respect you greatly', but while saying it I was looking at my phone with legs crossed... your subconscious would immediately disbelieve my words and believe my body language."
+    "arabic": "فكّر إزاي جسمك بيتكلم. لما حد يقولك 'أنا سامعك' وهو لسه بيبص في موبايله، مش بتصدقه. الجسم بيقول الحقيقة اللي الكلام ساعات بيخبيها.",
+    "english": "Think about how your body speaks. When someone says 'I am listening' but keeps looking at their phone, you do not believe them. The body tells the truth that words sometimes hide.",
+    "ur": "سوچیں کہ آپ کا جسم کیسے بولتا ہے۔ جب کوئی کہے 'میں سن رہا ہوں' اور فون دیکھتا رہے تو آپ یقین نہیں کرتے۔ جسم وہ سچ بتاتا ہے جو الفاظ کبھی چھپا لیتے ہیں۔",
+    "fr": "Pense à la façon dont ton corps parle. Quand quelqu'un dit « je t'écoute » mais continue de regarder son téléphone, tu ne le crois pas. Le corps dit la vérité que les mots cachent parfois.",
+    "es": "Piensa en cómo habla tu cuerpo. Cuando alguien dice «te escucho» pero sigue mirando su teléfono, no le crees. El cuerpo dice la verdad que las palabras a veces esconden."
   },
   "mainConcept": {
-    "arabic": "'المصمم' العظيم عارف إن الإنسان كائن مادي بيتأثر بحركته. لو كانت العبادة مجرد 'تأمل ذهني' وإحنا قاعدين، كان زمان دماغنا سرحت في مشاكل الدنيا 100% من الوقت. عشان كدة الكتالوج نزل بـ 'لغة جسد' محددة، بتجبر جسمك يترجم معاني الخضوع والسكينة، عشان قلبك يحس بيها.",
-    "english": "The great 'Designer' knows that humans are physical creatures affected by their movement. If worship was just 'mental meditation' while sitting, our brains would have wandered into worldly problems 100% of the time. That's why the catalog came with specific 'body language', forcing your body to translate meanings of submission and tranquility, so your heart feels them."
+    "arabic": "الصلاة بتشرك الجسم عن قصد. لما الجسم يقف ساكن وينحني ويتواضع، القلب غالباً بيتبع. الجسم بيساعد القلب إنه يقصد اللي بيقوله.",
+    "english": "Prayer includes the body on purpose. When the body stands still, bows and lowers itself, the heart often follows. The body helps the heart to mean what it says.",
+    "ur": "نماز میں جسم کو جان بوجھ کر شامل کیا گیا ہے۔ جب جسم ساکن کھڑا ہوتا ہے، جھکتا ہے اور خود کو نیچا کرتا ہے تو دل اکثر ساتھ چلتا ہے۔ جسم دل کی مدد کرتا ہے کہ وہ جو کہتا ہے دل سے کہے۔",
+    "fr": "La prière engage le corps à dessein. Quand le corps se tient immobile, s'incline et s'abaisse, le cœur suit souvent. Le corps aide le cœur à penser ce qu'il dit.",
+    "es": "La oración incluye al cuerpo a propósito. Cuando el cuerpo se queda quieto, se inclina y se humilla, el corazón suele seguirlo. El cuerpo ayuda al corazón a sentir lo que dice."
   },
   "sections": [
     {
-      "id": "qiyam-readiness",
+      "id": "body-speaks",
       "title": {
-        "arabic": "1. القيام - وضعية الاستعداد",
-        "english": "1. Standing - Readiness Position"
+        "arabic": "جسمك بيتكلم كمان",
+        "english": "Your Body Speaks Too",
+        "ur": "آپ کا جسم بھی بولتا ہے",
+        "fr": "Ton corps parle aussi",
+        "es": "Tu cuerpo también habla"
       },
       "content": {
-        "arabic": "أنت بتقف ظهرك مفرود، باصص لمكان سجودك، وإيديك الاتنين مقفولين على صدرك.\n\nدي لغة جسد بتصرخ وتقول: 'أنا حاضر، أنا جاهز، أنا متواضع، وسايب كل حاجة في إيدي عشان أركز معاك يا رب'.",
-        "english": "You stand with straight back, looking at your prostration spot, both hands folded on your chest.\n\nThis is body language that screams: 'I'm present, I'm ready, I'm humble, and I've left everything in my hands to focus with You, my Lord'."
+        "arabic": "لما تقف في الصلاة، ساكن، عينك لتحت، وإيديك متشابكة، جسمك بيقول: أنا هنا. سيبت كل حاجة تانية عشان أكون معاك.\n\nأسهل تحس إنك حاضر لما يكون جسمك حاضر.",
+        "english": "When you stand in prayer, still, eyes lowered, hands folded, your body says: I am here. I have put everything else down to be with You.\n\nIt is easier to feel present when your body is present.",
+        "ur": "جب آپ نماز میں کھڑے ہوتے ہیں، ساکن، نظریں جھکی ہوئی، ہاتھ بندھے ہوئے، تو آپ کا جسم کہتا ہے: میں یہاں ہوں۔ میں نے باقی سب کچھ رکھ دیا ہے تاکہ تیرے ساتھ رہوں۔\n\nحاضر محسوس کرنا آسان ہوتا ہے جب آپ کا جسم حاضر ہو۔",
+        "fr": "Quand tu te tiens en prière, immobile, les yeux baissés, les mains croisées, ton corps dit : je suis là. J'ai tout posé pour être avec Toi.\n\nIl est plus facile de se sentir présent quand le corps est présent.",
+        "es": "Cuando te pones de pie en la oración, quieto, con la mirada baja y las manos cruzadas, tu cuerpo dice: aquí estoy. He dejado todo lo demás para estar contigo.\n\nEs más fácil sentirse presente cuando el cuerpo está presente."
       }
     },
     {
-      "id": "rukoo-sujood-medical",
+      "id": "lowest-closest",
       "title": {
-        "arabic": "2. الركوع والسجود - الفائدة الطبية",
-        "english": "2. Bowing and Prostration - Medical Bonus"
+        "arabic": "أقل مكان، أقرب مكان",
+        "english": "The Lowest Place, the Closest Place",
+        "ur": "سب سے نچلی جگہ، سب سے قریب کی جگہ",
+        "fr": "La place la plus basse, la plus proche",
+        "es": "El lugar más bajo, el lugar más cercano"
       },
       "content": {
-        "arabic": "من الناحية البيولوجية والطبية، حركات الصلاة دي عبارة عن تفريغ شحنات وتنشيط للدورة الدموية.\n\nأنت بتحرك مفاصل جسمك الأساسية 5 مرات في اليوم (زي تمارين الإطالة).\n\nفي السجود، مستوى راسك بيكون أقل من مستوى قلبك، وده بيضخ كمية دم وأكسجين هائلة للفص الجبهي في المخ، وده الجزء المسؤول عن اتخاذ القرارات والتحكم في الانفعالات.\n\nبس زي ما اتفقنا، دي 'الفوائد المجانية'.. الحكمة الحقيقية أعمق من كدة بكتير.",
-        "english": "From biological and medical perspective, prayer movements are discharge of charges and activation of blood circulation.\n\nYou move your body's main joints 5 times a day (like stretching exercises).\n\nIn prostration, your head level is lower than your heart level, which pumps massive amounts of blood and oxygen to the frontal lobe in the brain, the part responsible for decision-making and emotion control.\n\nBut as we agreed, these are 'free bonuses'... the real wisdom is much deeper than this."
+        "arabic": "بنحب نرفع راسنا. من الطبيعي نحب نبان أقوياء وما نحسش إننا صغيرين.\n\nفي السجود، بتحط أشرف حتة في جسمك، جبهتك، على الأرض، لله وحده. تذكير إنك جاي من الأرض، وإنك مش محتاج تثبت حاجة هنا.\n\nقال النبي ﷺ: 'أقرب ما يكون العبد من ربه وهو ساجد.' أقل مكان هو أقرب مكان. أنت صغير، وأنت محبوب جداً.",
+        "english": "We like to hold our heads high. It is natural to want to look strong and never feel small.\n\nIn sujood, you place the most honoured part of your body, your forehead, on the ground, for Allah alone. It is a reminder that you came from the earth, and that you do not have to prove anything here.\n\nThe Prophet ﷺ said: 'The closest a servant is to his Lord is when he is in prostration.' The lowest place is the closest place. You are small, and you are deeply loved.",
+        "ur": "ہم سر اونچا رکھنا پسند کرتے ہیں۔ مضبوط نظر آنا اور کبھی چھوٹا محسوس نہ کرنا فطری خواہش ہے۔\n\nسجدے میں آپ اپنے جسم کا سب سے معزز حصہ، اپنی پیشانی، صرف اللہ کے لیے زمین پر رکھتے ہیں۔ یہ یاد دہانی ہے کہ آپ زمین سے آئے ہیں، اور یہاں آپ کو کچھ ثابت نہیں کرنا۔\n\nنبی ﷺ نے فرمایا: 'بندہ اپنے رب کے سب سے زیادہ قریب اس وقت ہوتا ہے جب وہ سجدے میں ہوتا ہے۔' سب سے نچلی جگہ سب سے قریب کی جگہ ہے۔ آپ چھوٹے ہیں، اور آپ سے بے حد محبت کی جاتی ہے۔",
+        "fr": "Nous aimons garder la tête haute. Il est naturel de vouloir paraître fort et de ne jamais se sentir petit.\n\nEn sujûd, tu poses la partie la plus honorée de ton corps, ton front, sur le sol, pour Allah seul. C'est un rappel que tu viens de la terre, et que tu n'as rien à prouver ici.\n\nLe Prophète ﷺ a dit : « Le moment où le serviteur est le plus proche de son Seigneur, c'est quand il est en prosternation. » La place la plus basse est la plus proche. Ta petitesse n'enlève rien à l'amour profond qui t'entoure.",
+        "es": "Nos gusta mantener la cabeza alta. Es natural querer parecer fuerte y no sentirse nunca pequeño.\n\nEn el sujud, pones la parte más honrada de tu cuerpo, la frente, en el suelo, solo para Allah. Es un recordatorio de que vienes de la tierra y de que aquí no tienes nada que demostrar.\n\nEl Profeta ﷺ dijo: «El momento en que el siervo está más cerca de su Señor es cuando está en postración». El lugar más bajo es el más cercano. Ser pequeño no le quita nada al amor profundo que te rodea."
       }
     },
     {
-      "id": "sujood-ego-destruction",
+      "id": "bow-stand-tall",
       "title": {
-        "arabic": "3. السجود - تدمير الأنا",
-        "english": "3. Prostration - Ego Destruction"
+        "arabic": "تنحني لله وتقف مرفوع الراس",
+        "english": "Bowing Low, Standing Tall",
+        "ur": "اللہ کے آگے جھکنا، دنیا کے آگے سر بلند",
+        "fr": "S'incliner, se tenir debout",
+        "es": "Inclinarse para estar erguido"
       },
       "content": {
-        "arabic": "الإنسان بطبعه كائن مغرور، عنده 'أنا' عالية جداً. بنحب نرفع راسنا ونمشي بثقة، ونكره جداً الإحساس بالضعف أو الانكسار.\n\nبس الأنا ده هو سبب أغلب مشاكلنا النفسية (الغرور، العند، عدم الاعتراف بالغلط، الخوف على البرستيج).\n\nالسجود هو عملية مسح كامل للغرور ده.\n\nأنت بتاخد أكتر حتة مكرمة وغالية في جسمك (جبهتك ووشك.. مركز كرامتك)، وبتحطها على أكتر حاجة واطية في الكون (الأرض/التراب) بإرادتك الكاملة لملك الملوك.\n\nالحركة دي بتعمل صدمة إيجابية لعقلك الباطن: 'أنت أصلك من التراب ده، وهترجع للتراب ده.. فبتتكبر على إيه؟'",
-        "english": "Humans by nature are arrogant creatures, with very high 'ego'. We love to raise our heads and walk with confidence, and hate the feeling of weakness or brokenness.\n\nBut this ego is the cause of most of our psychological problems (arrogance, stubbornness, not admitting mistakes, fear for prestige).\n\nProstration is a complete wipe of this arrogance.\n\nYou take the most honoured and precious part of your body (your forehead and face... centre of your dignity), and place it on the lowest thing in the universe (the ground/dust) with your full will for the King of Kings.\n\nThis movement creates a positive shock to your subconscious: 'You originally came from this dust, and you'll return to this dust... so what are you being arrogant about?'"
+        "arabic": "اللي بينحني لله وحده مش محتاج ينحني لحاجة تانية: ولا لكلام الناس، ولا لرضا مدير، ولا للخوف.\n\nإنك تنحني قدام ربنا هو اللي بيخليك تقف مرفوع الراس قدام الدنيا.",
+        "english": "Someone who bows only to Allah does not need to bow to anything else: not to opinions, not to a boss's approval, not to fear.\n\nBowing before Allah is what lets you stand tall before the world.",
+        "ur": "جو صرف اللہ کے آگے جھکتا ہے اسے کسی اور چیز کے آگے جھکنے کی ضرورت نہیں: نہ لوگوں کی رائے کے، نہ باس کی منظوری کے، نہ خوف کے۔\n\nاللہ کے سامنے جھکنا ہی آپ کو دنیا کے سامنے سر بلند کھڑا ہونے دیتا ہے۔",
+        "fr": "Celui qui ne s'incline que devant Allah n'a pas besoin de s'incliner devant autre chose : ni les opinions, ni l'approbation d'un chef, ni la peur.\n\nS'incliner devant Allah est ce qui te permet de te tenir debout devant le monde.",
+        "es": "Quien se inclina solo ante Allah no necesita inclinarse ante nada más: ni las opiniones, ni la aprobación de un jefe, ni el miedo.\n\nInclinarte ante Allah es lo que te permite mantenerte erguido ante el mundo."
       }
     },
     {
-      "id": "paradox-of-bowing",
+      "id": "small-gift",
       "title": {
-        "arabic": "مفارقة الانحناء",
-        "english": "The Paradox of Bowing"
+        "arabic": "هدية صغيرة للجسم",
+        "english": "A Small Gift for the Body",
+        "ur": "جسم کے لیے ایک چھوٹا تحفہ",
+        "fr": "Un petit cadeau pour le corps",
+        "es": "Un pequeño regalo para el cuerpo"
       },
       "content": {
-        "arabic": "السر العبقري في الكتالوج إنك: لما تنحني لله، بتستقيم قدام الحياة.\n\nعمرك ما هتلاقي إنسان بيسجد لربنا بقلبه، وتلاقيه بيذل نفسه لمديره عشان ترقية، أو بيبيع كرامته عشان فلوس، أو بيموت من الرعب عشان رأي الناس فيه.\n\nسجودك لله بيكفيك ذل السجود لأي حاجة تانية.\n\nقمة ضعفك قدام ربنا، هي اللي بتديك قمة القوة قدام الدنيا.",
-        "english": "The genius secret in the catalog is: when you bow to Allah, you stand straight before life.\n\nYou'll never find a person who prostrates to Allah with his heart, and find him humiliating himself to his boss for a promotion, or selling his dignity for money, or dying of terror because of people's opinions.\n\nYour prostration to Allah saves you from the humiliation of prostrating to anything else.\n\nThe peak of your weakness before your Lord is what gives you the peak of strength before the world."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "body-language-55",
-      "title": {
-        "arabic": "55% لغة جسد",
-        "english": "55% Body Language"
-      },
-      "description": {
-        "arabic": "55% من رسالتك بتوصل عن طريق لغة جسدك مش كلامك.",
-        "english": "55% of your message reaches through body language not words."
-      },
-      "example": {
-        "arabic": "لو قلت 'بحترمك' وأنت باصص في الموبايل، عقلك الباطن هيكدب كلامك ويصدق لغة جسدك. الصلاة بتجبر جسمك يترجم الخضوع.",
-        "english": "If you said 'I respect you' while looking at phone, subconscious disbelieves words and believes body language. Prayer forces body to translate submission."
-      }
-    },
-    {
-      "id": "frontal-lobe-pump",
-      "title": {
-        "arabic": "ضخ الدم للمخ",
-        "english": "Blood Pump to Brain"
-      },
-      "description": {
-        "arabic": "في السجود، مستوى راسك أقل من قلبك، فبيضخ دم وأكسجين هائل للفص الجبهي المسؤول عن القرارات.",
-        "english": "In prostration, head level is lower than heart, pumping massive blood and oxygen to frontal lobe responsible for decisions."
-      },
-      "example": {
-        "arabic": "دي 'الفوائد المجانية'. الحكمة الحقيقية أعمق: تدمير الأنا والغرور.",
-        "english": "These are 'free bonuses'. Real wisdom is deeper: destroying ego and arrogance."
-      }
-    },
-    {
-      "id": "dignity-on-dust",
-      "title": {
-        "arabic": "الكرامة على التراب",
-        "english": "Dignity on Dust"
-      },
-      "description": {
-        "arabic": "أنت بتاخد أكتر حتة مكرمة في جسمك (جبهتك) وبتحطها على أكتر حاجة واطية (التراب) بإرادتك لملك الملوك.",
-        "english": "You take the most honoured part of your body (forehead) and place it on the lowest thing (dust) with your will for King of Kings."
-      },
-      "example": {
-        "arabic": "صدمة إيجابية لعقلك الباطن: 'أنت أصلك من التراب ده، وهترجع للتراب ده.. فبتتكبر على إيه؟'",
-        "english": "Positive shock to subconscious: 'You came from this dust, and you'll return to it... so what are you being arrogant about?'"
-      }
-    },
-    {
-      "id": "bowing-paradox",
-      "title": {
-        "arabic": "مفارقة الانحناء",
-        "english": "Bowing Paradox"
-      },
-      "description": {
-        "arabic": "لما تنحني لله، بتستقيم قدام الحياة. سجودك لله بيكفيك ذل السجود لأي حاجة تانية.",
-        "english": "When you bow to Allah, you stand straight before life. Prostration to Allah saves you from humiliation of prostrating to anything else."
-      },
-      "example": {
-        "arabic": "قمة ضعفك قدام ربنا، هي اللي بتديك قمة القوة قدام الدنيا.",
-        "english": "Peak of weakness before your Lord gives you peak of strength before the world."
+        "arabic": "الوقوف والركوع والسجود كمان بيحرّكوا الجسم برفق كذا مرة في اليوم. اعتبرها هدية صغيرة، لكن الغرض الحقيقي هو القرب.",
+        "english": "Standing, bowing and prostrating also move the body gently several times a day. Think of it as a small gift, though the real purpose is the closeness.",
+        "ur": "کھڑے ہونا، رکوع اور سجدہ دن میں کئی بار جسم کو نرمی سے حرکت بھی دیتے ہیں۔ اسے ایک چھوٹا تحفہ سمجھیں، حالانکہ اصل مقصد قرب ہے۔",
+        "fr": "Se tenir debout, s'incliner et se prosterner font aussi bouger doucement le corps plusieurs fois par jour. Vois-y un petit cadeau, même si le vrai but est la proximité.",
+        "es": "Estar de pie, inclinarse y postrarse también mueven el cuerpo con suavidad varias veces al día. Considéralo un pequeño regalo, aunque el verdadero propósito es la cercanía."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "55% من الرسالة بتوصل بلغة الجسد - الصلاة بتجبر جسمك يترجم الخضوع والسكينة",
-      "english": "55% of message reaches through body language - prayer forces body to translate submission and tranquility"
+      "arabic": "الجسم بيساعد القلب يكون حاضر",
+      "english": "The body helps the heart to be present",
+      "ur": "جسم دل کو حاضر رہنے میں مدد دیتا ہے",
+      "fr": "Le corps aide le cœur à être présent",
+      "es": "El cuerpo ayuda al corazón a estar presente"
     },
     {
-      "arabic": "لو العبادة كانت تأمل ذهني بس، دماغنا كانت سرحت في مشاكل الدنيا 100% من الوقت",
-      "english": "If worship was just mental meditation, our brains would wander into worldly problems 100% of the time"
+      "arabic": "في السجود أقل مكان هو أقرب مكان",
+      "english": "In sujood, the lowest place is the closest place",
+      "ur": "سجدے میں سب سے نچلی جگہ سب سے قریب کی جگہ ہے",
+      "fr": "En sujûd, la place la plus basse est la plus proche",
+      "es": "En el sujud, el lugar más bajo es el más cercano"
     },
     {
-      "arabic": "القيام = أنا حاضر وجاهز ومتواضع وسايب كل حاجة عشان أركز معاك يا رب",
-      "english": "Standing = I'm present, ready, humble, left everything to focus with You my Lord"
-    },
-    {
-      "arabic": "السجود بيضخ دم وأكسجين للفص الجبهي المسؤول عن القرارات والتحكم في الانفعالات",
-      "english": "Prostration pumps blood and oxygen to frontal lobe responsible for decisions and emotion control"
-    },
-    {
-      "arabic": "السجود = مسح كامل للغرور - جبهتك (مركز كرامتك) على التراب (أوطى حاجة) لملك الملوك",
-      "english": "Prostration = complete ego wipe - forehead (dignity centre) on dust (lowest thing) for King of Kings"
-    },
-    {
-      "arabic": "مفارقة الانحناء: لما تنحني لله بتستقيم قدام الحياة - سجودك لله يكفيك ذل السجود لغيره",
-      "english": "Bowing paradox: when you bow to Allah you stand straight before life - prostration to Allah saves you from prostrating to others"
-    },
-    {
-      "arabic": "قمة ضعفك قدام ربنا هي اللي بتديك قمة القوة قدام الدنيا",
-      "english": "Peak of weakness before your Lord gives you peak of strength before the world"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "long-sujood",
-      "title": {
-        "arabic": "سجدة طويلة",
-        "english": "Long Prostration"
-      },
-      "action": {
-        "arabic": "في ركعة الوتر النهاردة (أو في أي صلاة بتصليها لوحدك)، طول في آخر سجدة دقيقة واحدة بس زيادة عن المعتاد.",
-        "english": "In tonight's Witr prayer (or any prayer you pray alone), extend the last prostration by just one extra minute beyond usual."
-      },
-      "benefit": {
-        "arabic": "السجود الطويل يعمل تفريغ كامل للطاقة السلبية والضغط النفسي",
-        "english": "Long prostration creates complete discharge of negative energy and psychological pressure"
-      }
-    },
-    {
-      "id": "earthing-wire",
-      "title": {
-        "arabic": "سلك أرضي",
-        "english": "Earthing Wire"
-      },
-      "action": {
-        "arabic": "وأنت حاطط جبهتك على الأرض، تخيل إن كل الضغط النفسي، الخوف، التوتر، والتفكير الزائد بينزل من دماغك للأرض ويتسحب منك.",
-        "english": "While your forehead is on the ground, imagine all psychological pressure, fear, tension, and overthinking flowing down from your brain into the ground and being pulled from you."
-      },
-      "benefit": {
-        "arabic": "التخيل الواعي للتفريغ يحول السجود لتجربة تطهير نفسي عميقة",
-        "english": "Conscious visualization of discharge transforms prostration into deep psychological cleansing experience"
-      }
-    },
-    {
-      "id": "whisper-to-allah",
-      "title": {
-        "arabic": "اهمس لربنا",
-        "english": "Whisper to Allah"
-      },
-      "action": {
-        "arabic": "اهمس لربنا بأكتر حاجة وجعاك أو مخوفاك باللغة العامية بتاعتك جداً. (يا رب أنا خايف من كذا.. يا رب أنا تعبت من كذا).",
-        "english": "Whisper to your Lord about what hurts or scares you most in your very own colloquial language. (O Lord I'm afraid of such... O Lord I'm tired of such)."
-      },
-      "benefit": {
-        "arabic": "النبي ﷺ قال: 'أقرب ما يكون العبد من ربه وهو ساجد'. استغل قرب المسافة دي.",
-        "english": "The Prophet ﷺ said: 'The closest a servant is to his Lord is while prostrating'. Use this closeness."
-      }
-    },
-    {
-      "id": "leave-burden",
-      "title": {
-        "arabic": "سيب حملك على الأرض",
-        "english": "Leave Your Burden on the Ground"
-      },
-      "action": {
-        "arabic": "سيب حملك كله على الأرض قبل ما ترفع راسك. اطلع من السجدة وأنت خفيف.",
-        "english": "Leave all your burden on the ground before you raise your head. Come out of prostration light."
-      },
-      "benefit": {
-        "arabic": "الخروج من السجود بنية ترك الحمل يخلق إحساس حقيقي بالخفة والتحرر",
-        "english": "Coming out of prostration with intention of leaving burden creates real feeling of lightness and liberation"
-      }
+      "arabic": "الانحناء لله بيخليك مرفوع الراس قدام الدنيا",
+      "english": "Bowing to Allah lets you stand tall before the world",
+      "ur": "اللہ کے آگے جھکنا آپ کو دنیا کے سامنے سر بلند رکھتا ہے",
+      "fr": "S'incliner devant Allah te permet de te tenir debout devant le monde",
+      "es": "Inclinarte ante Allah te mantiene erguido ante el mundo"
     }
   ],
   "dailyAction": {
-    "arabic": "النهاردة هنستخدم السجود كـ 'سلك أرضي' لتفريغ كل الطاقة السلبية والقلق اللي جواك.\n\nالتحدي: في ركعة الوتر النهاردة (أو في أي صلاة بتصليها لوحدك)، طول في آخر سجدة دقيقة واحدة بس زيادة عن المعتاد.\n\n• وأنت حاطط جبهتك على الأرض، تخيل إن كل الضغط النفسي، الخوف، التوتر، والتفكير الزائد بينزل من دماغك للأرض ويتسحب منك.\n\n• واهمس لربنا بأكتر حاجة وجعاك أو مخوفاك باللغة العامية بتاعتك جداً. (يا رب أنا خايف من كذا.. يا رب أنا تعبت من كذا).\n\nالنبي ﷺ قال: 'أقرب ما يكون العبد من ربه وهو ساجد'. استغل قرب المسافة دي، وسيب حملك كله على الأرض قبل ما ترفع راسك.",
-    "english": "Today we'll use prostration as an 'earthing wire' to discharge all negative energy and anxiety inside you.\n\nThe challenge: In tonight's Witr prayer (or any prayer you pray alone), extend the last prostration by just one extra minute beyond usual.\n\n• While your forehead is on the ground, imagine all psychological pressure, fear, tension, and overthinking flowing down from your brain into the ground and being pulled from you.\n\n• Whisper to your Lord about what hurts or scares you most in your very own colloquial language. (O Lord I'm afraid of such... O Lord I'm tired of such).\n\nThe Prophet ﷺ said: 'The closest a servant is to his Lord is while prostrating'. Use this closeness, and leave all your burden on the ground before you raise your head."
+    "arabic": "في صلاة واحدة النهاردة، ابقى في السجود دقيقة زيادة عن العادة. وجبهتك على الأرض، قول لربنا بهدوء إيه اللي تقيل عليك، بكلامك وبلغتك. 'يا رب أنا خايف من ده. يا رب أنا تعبان من ده.' وبعدين سيبه هناك على الأرض قبل ما ترفع راسك.",
+    "english": "In one prayer today, stay in sujood one minute longer than usual. With your forehead on the ground, quietly tell Allah what feels heavy, in your own words and your own language. 'Allah, I am afraid of this. Allah, I am tired of that.' Then leave it there on the ground before you lift your head.",
+    "ur": "آج ایک نماز میں سجدے میں معمول سے ایک منٹ زیادہ رکیں۔ پیشانی زمین پر رکھے ہوئے، خاموشی سے اللہ کو بتائیں کہ آپ پر کیا بھاری ہے، اپنے الفاظ اور اپنی زبان میں۔ 'اے اللہ، مجھے اس سے ڈر لگتا ہے۔ اے اللہ، مجھے اس سے تھکن ہے۔' پھر سر اٹھانے سے پہلے اسے وہیں زمین پر چھوڑ دیں۔",
+    "fr": "Dans une prière aujourd'hui, reste une minute de plus en sujûd. Le front au sol, dis doucement à Allah ce qui te pèse, avec tes mots et dans ta langue. « Allah, j'ai peur de ceci. Allah, ceci m'épuise. » Puis laisse-le là, sur le sol, avant de relever la tête.",
+    "es": "En una oración de hoy, quédate un minuto más en sujud. Con la frente en el suelo, cuéntale en voz baja a Allah lo que te pesa, con tus palabras y en tu idioma. «Allah, esto me da miedo. Allah, esto me agota». Luego déjalo allí, en el suelo, antes de levantar la cabeza."
   },
   "conclusion": {
-    "arabic": "الخلاصة: حركات الصلاة مش رياضة سويدية.. دي برمجة عصبية حركية. بتفكرك كل كام ساعة بحجمك الحقيقي. أنت كبير جداً لأنك متصل بالخالق، وأنت صغير جداً لو اعتمدت على نفسك أو على منصبك.",
-    "english": "Conclusion: Prayer movements are not Swedish exercises... they're neuro-motor programming. They remind you every few hours of your real size. You're very big because you're connected to the Creator, and you're very small if you rely on yourself or your position."
+    "arabic": "في السجود أنت أصغر ما يكون، وأقرب ما يكون.",
+    "english": "In sujood you are as small as can be, and as close as can be.",
+    "ur": "سجدے میں آپ سب سے چھوٹے ہوتے ہیں، اور سب سے قریب۔",
+    "fr": "En sujûd, tu es au plus petit, et au plus proche.",
+    "es": "En el sujud eres lo más pequeño posible, y lo más cercano posible."
   },
   "prevEntry": "day-10-prayer-timing",
   "nextEntry": "day-12-fatiha-daily-covenant"

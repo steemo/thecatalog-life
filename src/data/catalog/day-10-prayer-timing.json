@@ -2,252 +2,153 @@
   "id": "day-10-prayer-timing",
   "slug": "day-10-prayer-timing",
   "day": 10,
+  "theme": "gentle",
+  "illustration": "sunpath",
   "title": {
-    "arabic": "ليه 5 مرات متفرقين؟",
-    "english": "Why 5 Times Spread Out?"
+    "arabic": "ليه خمس مرات موزعين على اليوم؟",
+    "english": "Why Five Times, Spread Out?",
+    "ur": "پانچ بار، دن بھر میں پھیلا ہوا کیوں؟",
+    "fr": "Pourquoi cinq fois, réparties dans la journée ?",
+    "es": "¿Por qué cinco veces, repartidas en el día?"
   },
   "subtitle": {
-    "arabic": "التوقيت - إدارة الطاقة والساعة البيولوجية",
-    "english": "Timing - Energy Management and Biological Clock"
+    "arabic": "شوية كل شوية بيدّوا يومك إيقاع",
+    "english": "A little, often, gives your day a rhythm",
+    "ur": "تھوڑا تھوڑا، بار بار، آپ کے دن کو ایک ترتیب دیتا ہے",
+    "fr": "Un peu, souvent : cela donne un rythme à ta journée",
+    "es": "Un poco, a menudo, da ritmo a tu día"
   },
   "metadata": {
     "day": 10,
     "type": "concept",
-    "readTime": 10,
+    "readTime": 5,
     "tags": [
-      { "arabic": "مواقيت-الصلاة", "english": "prayer-timing" },
-      { "arabic": "الإيقاع-اليومي", "english": "circadian-rhythm" },
-      { "arabic": "تقسيم-الوقت", "english": "time-blocking" },
-      { "arabic": "الطاقة", "english": "energy" },
-      { "arabic": "البيولوجيا", "english": "biology" }
+      {
+        "arabic": "الصلاة",
+        "english": "prayer",
+        "ur": "نماز",
+        "fr": "prière",
+        "es": "oración"
+      },
+      {
+        "arabic": "الإيقاع",
+        "english": "rhythm",
+        "ur": "ترتیب",
+        "fr": "rythme",
+        "es": "ritmo"
+      },
+      {
+        "arabic": "التوازن",
+        "english": "balance",
+        "ur": "توازن",
+        "fr": "équilibre",
+        "es": "equilibrio"
+      }
     ]
   },
   "hook": {
-    "arabic": "تخيل إنك رحت لدكتور وكتبلك مضاد حيوي تاخده 'كل 8 ساعات'. ينفع تقول للدكتور: 'بص يا دكتور، أنا يومي زحمة وبنسى، فممكن أبلع الـ 3 حبايات مع بعض بالليل قبل ما أنام وأخلص؟' الدكتور هيقولك إنت كده بتدمر جسمك! الفكرة مش إنك تبلع الدوا وخلاص، الفكرة إن 'المادة الفعالة' تفضل موجودة في دمك بنسبة معينة على مدار اليوم كله عشان تحارب البكتيريا.",
-    "english": "Imagine you went to a doctor and he prescribed an antibiotic to take 'every 8 hours'. Can you tell the doctor: 'Look doctor, my day is busy and I forget, so can I swallow all 3 pills together at night before I sleep and be done?' The doctor will tell you you're destroying your body! The idea isn't just to swallow the medicine, the idea is that the 'active ingredient' stays present in your blood at a certain level throughout the entire day to fight bacteria."
+    "arabic": "تخيل نبتة. لو بتسقيها شوية مية كل يوم، بتقوى. ولو نسيتها طول الأسبوع وسكبت عليها جردل كامل بالليل، مش هتقوى. هتتعب.",
+    "english": "Imagine a plant. If you give it a little water every day, it grows strong. If you forget all week and pour a whole bucket on it at night, it does not get stronger. It struggles.",
+    "ur": "ایک پودے کا تصور کریں۔ اگر آپ اسے روز تھوڑا پانی دیں تو وہ مضبوط ہوتا ہے۔ اگر پورا ہفتہ بھول جائیں اور رات کو پوری بالٹی ڈال دیں تو وہ مضبوط نہیں ہوتا۔ وہ مشکل میں پڑ جاتا ہے۔",
+    "fr": "Imagine une plante. Si tu lui donnes un peu d'eau chaque jour, elle devient forte. Si tu l'oublies toute la semaine et que tu verses un seau entier le soir, elle ne devient pas plus forte. Elle souffre.",
+    "es": "Imagina una planta. Si le das un poco de agua cada día, se fortalece. Si la olvidas toda la semana y le echas un cubo entero por la noche, no se hace más fuerte. Sufre."
   },
   "mainConcept": {
-    "arabic": "ولله المثل الأعلى.. الصلاة هي 'المضاد الحيوي' اللي بيحارب بكتيريا القلق، والتوتر، والذنوب. لو ربنا كان عايز الصلاة مجرد 'تاسك' بنخلصه، كان قالنا صلوا الـ 5 مرات ورا بعض أول ما تصحوا، أو قبل ما تناموا. لكن 'المصمم' فرّقهم على مدار اليوم عشان 'المادة الفعالة' (السكينة والاتصال بالله) تفضل ماشية في عروقك طول ما أنت صاحي.",
-    "english": "And to Allah belongs the highest example... Prayer is the 'antibiotic' that fights bacteria of anxiety, stress, and sins. If Allah wanted prayer to be just a 'task' we finish, He would have told us to pray all 5 times consecutively when we wake up, or before we sleep. But 'the Designer' spread them throughout the day so the 'active ingredient' (tranquility and connection with Allah) stays flowing in your veins as long as you're awake."
+    "arabic": "الصلاة بنفس الطريقة. ربنا وزّعها على اليوم، شوية شوية، عشان الهدوء والقرب يفضلوا معاك من الصبح لحد الليل.",
+    "english": "Prayer works the same way. Allah spread it through the day, a little at a time, so that calm and closeness stay with you from morning to night.",
+    "ur": "نماز بھی اسی طرح ہے۔ اللہ نے اسے دن بھر میں تھوڑا تھوڑا کر کے پھیلا دیا ہے تاکہ سکون اور قرب صبح سے رات تک آپ کے ساتھ رہے۔",
+    "fr": "La prière fonctionne de la même façon. Allah l'a répartie dans la journée, un peu à la fois, pour que le calme et la proximité t'accompagnent du matin au soir.",
+    "es": "La oración funciona igual. Allah la repartió a lo largo del día, poco a poco, para que la calma y la cercanía te acompañen de la mañana a la noche."
   },
   "sections": [
     {
-      "id": "fajr-startup",
+      "id": "little-and-often",
       "title": {
-        "arabic": "الفجر - زرار التشغيل",
-        "english": "Fajr - The Startup Button"
+        "arabic": "شوية كل شوية",
+        "english": "Little and Often",
+        "ur": "تھوڑا، بار بار",
+        "fr": "Un peu, souvent",
+        "es": "Poco y a menudo"
       },
       "content": {
-        "arabic": "في الوقت ده، هرمون النوم (الميلاتونين) بيبدأ يقل، وهرمون النشاط (الكورتيزول) بيبدأ يعلى.\n\nصحيانك في اللحظة دي بيعمل تزامن بين جسمك والكون.\n\nعشان كده أصحاب النجاحات الكبيرة (حتى اللي مش مسلمين) بيقدسوا الصحيان في الوقت ده بيسموه 'نادي الخامسة صباحاً'.",
-        "english": "At this time, sleep hormone (melatonin) starts decreasing, and activity hormone (cortisol) starts rising.\n\nWaking up at this moment creates a sync between your body and the universe.\n\nThat's why highly successful people (even non-Muslims) sanctify waking at this time, calling it 'The 5 AM Club'."
+        "arabic": "شوية مية كتير بتعمل أكتر من مية كتير مرة واحدة. خمس صلوات قصيرة بتفضّلك متصل طول اليوم، بدل زيارة واحدة طويلة ممكن تبقى تعبان جداً عشان تستمتع بيها.",
+        "english": "A little water often does more than a lot of water once. Five short prayers keep you connected through the whole day, instead of one long visit that you may be too tired to enjoy.",
+        "ur": "تھوڑا پانی بار بار ایک بار کے بہت سے پانی سے زیادہ کام کرتا ہے۔ پانچ مختصر نمازیں آپ کو پورے دن جڑا رکھتی ہیں، بجائے ایک لمبی حاضری کے جس سے لطف اٹھانے کے لیے آپ شاید بہت تھکے ہوں۔",
+        "fr": "Un peu d'eau souvent fait plus qu'un grand seau une seule fois. Cinq prières courtes te gardent relié tout au long de la journée, au lieu d'une longue visite pour laquelle tu aurais peut-être trop peu d'énergie.",
+        "es": "Un poco de agua a menudo hace más que un cubo entero una sola vez. Cinco oraciones cortas te mantienen en contacto durante todo el día, en lugar de una visita larga que quizá estés demasiado cansado para disfrutar."
       }
     },
     {
-      "id": "dhuhr-midday",
+      "id": "five-moments",
       "title": {
-        "arabic": "الظهر - انخفاض نص اليوم",
-        "english": "Dhuhr - The Midday Slump"
+        "arabic": "الخمس لحظات",
+        "english": "The Five Moments",
+        "ur": "پانچ لمحے",
+        "fr": "Les cinq moments",
+        "es": "Los cinco momentos"
       },
       "content": {
-        "arabic": "أنت شغال من الصبح، وفي نص اليوم مخك بيفصل وتركيزك بيقع.\n\nالصلاة هنا بتيجي كفاصل إجباري عشان تغسل وشك وتفصل دماغك وترجع تكمل بطاقة جديدة.",
-        "english": "You've been working since morning, and at midday your brain disconnects and focus drops.\n\nPrayer here comes as a mandatory break to wash your face, disconnect your brain, and return to continue with new energy."
+        "arabic": "الفجر بداية هادية، قبل ما دوشة اليوم تبدأ.\n\nالظهر وقفة في نص اليوم، لما طاقتك بتنزل.\n\nالعصر لحظة في عز الزحمة تثبت لنفسك إنك أنت اللي ماسك وقتك.\n\nالمغرب بييجي مع الغروب، وقت تهدّى وتشكر.\n\nالعشاء بتحط بيه اليوم قبل النوم، عشان تنام وقلبك أخف.",
+        "english": "Fajr is a quiet start, before the day's noise begins.\n\nDhuhr is a midday pause, when your energy often dips.\n\nAsr is a moment in the busy afternoon to show yourself that you are in charge of your time.\n\nMaghrib comes as the sun sets, a time to slow down and give thanks.\n\nIsha puts the day down before sleep, so you rest with a lighter heart.",
+        "ur": "فجر ایک پرسکون آغاز ہے، دن کے شور سے پہلے۔\n\nظہر دوپہر کا ٹھہراؤ ہے، جب آپ کی توانائی اکثر گر جاتی ہے۔\n\nعصر مصروف سہ پہر میں ایک لمحہ ہے کہ آپ خود کو دکھائیں کہ اپنے وقت کے مالک آپ ہیں۔\n\nمغرب سورج ڈوبنے پر آتی ہے، رفتار کم کرنے اور شکر ادا کرنے کا وقت۔\n\nعشاء نیند سے پہلے دن کو رکھ دینے کا موقع ہے، تاکہ آپ ہلکے دل کے ساتھ آرام کریں۔",
+        "fr": "Fajr est un début calme, avant que le bruit du jour ne commence.\n\nDhouhr est une pause de mi-journée, quand ton énergie baisse souvent.\n\nAsr est un instant, dans l'après-midi chargé, pour te montrer que tu restes maître de ton temps.\n\nMaghrib arrive au coucher du soleil, un moment pour ralentir et remercier.\n\nIsha permet de poser la journée avant de dormir, pour te reposer le cœur plus léger.",
+        "es": "Fajr es un comienzo tranquilo, antes de que empiece el ruido del día.\n\nDhuhr es una pausa al mediodía, cuando tu energía suele bajar.\n\nAsr es un momento en la tarde ajetreada para demostrarte que tú llevas las riendas de tu tiempo.\n\nMaghrib llega al ponerse el sol, un momento para bajar el ritmo y dar las gracias.\n\nIsha deja el día a un lado antes de dormir, para que descanses con el corazón más ligero."
       }
     },
     {
-      "id": "asr-peak",
+      "id": "build-around",
       "title": {
-        "arabic": "العصر - ساعة الذروة",
-        "english": "Asr - Peak Hour"
+        "arabic": "ابني يومك حواليها",
+        "english": "Build Your Day Around It",
+        "ur": "اپنا دن اس کے گرد بنائیں",
+        "fr": "Construire ta journée autour",
+        "es": "Construye tu día alrededor"
       },
       "content": {
-        "arabic": "ده أكتر وقت الإنسان بيكون فيه مطحون في زحمة الشغل أو زحمة الطريق.\n\nإنك تسيب كل ده وتقف تصلي، ده أكبر تدريب للإرادة.. أنت بتثبت لنفسك إنك 'سيد' وقتك مش عبد ليه.",
-        "english": "This is the time when a person is most ground down in work rush or traffic.\n\nLeaving all that and standing to pray is the greatest willpower training... you're proving to yourself that you're 'master' of your time not slave to it."
-      }
-    },
-    {
-      "id": "maghrib-isha-winddown",
-      "title": {
-        "arabic": "المغرب والعشاء - التهدئة",
-        "english": "Maghrib and Isha - Wind Down"
-      },
-      "content": {
-        "arabic": "الشمس غابت، واليوم خلص.\n\nدي صلوات 'التهدئة' وفصل الفيشة، عشان تستعد لنوم عميق وهادي وأنت مصفي حساباتك مع ربنا.",
-        "english": "The sun has set, and the day is done.\n\nThese are 'wind down' prayers and unplugging, to prepare for deep and peaceful sleep while you've settled your accounts with your Lord."
-      }
-    },
-    {
-      "id": "time-blocking",
-      "title": {
-        "arabic": "أعظم نظام لإدارة الوقت",
-        "english": "Greatest Time Management System"
-      },
-      "content": {
-        "arabic": "في الكورسات الغالية بتاعة إدارة الوقت، بيعلموك تكنيك اسمه تقسيم الوقت لبلوكات.. إنك تقسم يومك لـ 'بلوكات' واضحة عشان تنجز.\n\nالإسلام عملك ده من 1400 سنة!\n\nالمشكلة إننا بنقول: 'أنا هصلي لما أخلص شغل'.\n\nالكتالوج بيقولك العكس: 'أنا هشتغل بين الظهر والعصر'.\n\nخلي الصلاة هي 'العواميد' الثابتة، وابني حياتك وشغلك حواليها.. مش العكس.\n\nلما بتخلي مواعيد ربنا هي الأولوية، ربنا بيباركلك في الوقت اللي بين الصلوات بشكل لا يمكن حسابه بالمنطق. الوقت بيتمدد، والبركة بتنزل في تركيزك.",
-        "english": "In expensive time management courses, they teach you a technique called time blocking... dividing your day into clear 'blocks' to be productive.\n\nIslam did this for you 1400 years ago!\n\nThe problem is we say: 'I'll pray when I finish work'.\n\nThe catalog tells you the opposite: 'I'll work between Dhuhr and Asr'.\n\nMake prayer the fixed 'pillars', and build your life and work around them... not the other way around.\n\nWhen you make Allah's appointments the priority, Allah blesses the time between prayers in a way that cannot be calculated by logic. Time expands, and blessing descends on your focus."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "antibiotic-dosage",
-      "title": {
-        "arabic": "جرعة المضاد الحيوي",
-        "english": "Antibiotic Dosage"
-      },
-      "description": {
-        "arabic": "لو بلعت الـ 3 حبايات مع بعض بالليل، هتدمر جسمك. الفكرة إن 'المادة الفعالة' تفضل في دمك طول اليوم.",
-        "english": "If you swallowed all 3 pills together at night, you'd destroy your body. The idea is the 'active ingredient' stays in your blood all day."
-      },
-      "example": {
-        "arabic": "الصلاة هي 'المضاد الحيوي' اللي بيحارب بكتيريا القلق والتوتر. المصمم فرّقهم عشان 'المادة الفعالة' (السكينة) تفضل ماشية في عروقك.",
-        "english": "Prayer is the 'antibiotic' fighting anxiety and stress bacteria. The Designer spread them so the 'active ingredient' (tranquility) stays flowing in your veins."
-      }
-    },
-    {
-      "id": "circadian-sync",
-      "title": {
-        "arabic": "التزامن البيولوجي",
-        "english": "Biological Sync"
-      },
-      "description": {
-        "arabic": "مواقيت الصلاة مربوطة بحركة الشمس وبالساعة البيولوجية جوه جسمك.",
-        "english": "Prayer times are linked to sun movement and the biological clock inside your body."
-      },
-      "example": {
-        "arabic": "الفجر: هرمون النشاط بيعلى. الظهر: المخ بيفصل. العصر: ذروة الضغط. المغرب والعشاء: التهدئة والنوم.",
-        "english": "Fajr: activity hormone rises. Dhuhr: brain disconnects. Asr: peak pressure. Maghrib and Isha: wind down and sleep."
-      }
-    },
-    {
-      "id": "time-blocking-1400",
-      "title": {
-        "arabic": "تقسيم الوقت من 1400 سنة",
-        "english": "Time Blocking from 1400 Years"
-      },
-      "description": {
-        "arabic": "في كورسات إدارة الوقت الغالية بيعلموك تقسيم الوقت لبلوكات. الإسلام عملك ده من 1400 سنة!",
-        "english": "In expensive time management courses they teach time blocking. Islam did this for you 1400 years ago!"
-      },
-      "example": {
-        "arabic": "بدل 'هصلي لما أخلص شغل'، قول 'هشتغل بين الظهر والعصر'. خلي الصلاة هي العواميد الثابتة.",
-        "english": "Instead of 'I'll pray when I finish work', say 'I'll work between Dhuhr and Asr'. Make prayer the fixed pillars."
-      }
-    },
-    {
-      "id": "petrol-stations",
-      "title": {
-        "arabic": "محطات البنزين",
-        "english": "Petrol Stations"
-      },
-      "description": {
-        "arabic": "مواعيد الصلاة هي محطات بنزين متوزعة بحكمة على طريق سفرك.",
-        "english": "Prayer times are petrol stations wisely distributed on your travel road."
-      },
-      "example": {
-        "arabic": "عشان مفيش محطة تفوتك فتعطل في النص. الصلاة مش بتقطع يومك، دي بتنظمه وتنقذك من العشوائية.",
-        "english": "So no station passes you and you break down in the middle. Prayer doesn't cut your day, it organises it and saves you from chaos."
+        "arabic": "غالباً بنقول: هصلي لما أخلص شغل. جرّب تقلبها: هشتغل في الوقت اللي بين الصلوات.\n\nخلّي الصلوات هي النقط الثابتة، وظبّط باقي يومك حواليها. ناس كتير بتلاقي إن الوقت اللي بينهم بيبقى أهدى وأكتر بركة.",
+        "english": "We often say: I will pray when I finish work. Try turning it around: I will work in the time between prayers.\n\nLet the prayers be the fixed points, and fit the rest of your day around them. Many people find the time in between feels calmer and more fruitful.",
+        "ur": "ہم اکثر کہتے ہیں: کام ختم کر کے نماز پڑھوں گا۔ اسے الٹ کر دیکھیں: میں نمازوں کے درمیان کے وقت میں کام کروں گا۔\n\nنمازوں کو مقررہ نقطے بنا لیں اور باقی دن ان کے گرد ترتیب دیں۔ بہت سے لوگ پاتے ہیں کہ درمیان کا وقت زیادہ پرسکون اور بابرکت ہو جاتا ہے۔",
+        "fr": "On dit souvent : je prierai quand j'aurai fini de travailler. Essaie de renverser : je travaillerai entre les prières.\n\nFais des prières les points fixes, et organise le reste de ta journée autour. Beaucoup de gens trouvent que le temps entre elles devient plus calme et plus fécond.",
+        "es": "A menudo decimos: rezaré cuando termine de trabajar. Prueba a darle la vuelta: trabajaré en el tiempo entre oraciones.\n\nDeja que las oraciones sean los puntos fijos y organiza el resto del día a su alrededor. Mucha gente encuentra que el tiempo entre ellas se vuelve más tranquilo y fructífero."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "الصلاة مضاد حيوي - 'المادة الفعالة' (السكينة) لازم تفضل في دمك طول اليوم",
-      "english": "Prayer is antibiotic - 'active ingredient' (tranquility) must stay in your blood all day"
+      "arabic": "شوية كل شوية بيخليك متصل",
+      "english": "A little, often, keeps you connected",
+      "ur": "تھوڑا تھوڑا، بار بار، آپ کو جڑا رکھتا ہے",
+      "fr": "Un peu, souvent, te garde relié",
+      "es": "Un poco, a menudo, te mantiene en contacto"
     },
     {
-      "arabic": "لو جمعت الـ 5 صلوات مع بعض بتدمر السيستم - زي بلع 3 حبايات مرة واحدة",
-      "english": "If you combine all 5 prayers you destroy the system - like swallowing 3 pills at once"
+      "arabic": "كل صلاة ليها لحظتها في اليوم",
+      "english": "Each prayer has its own moment in the day",
+      "ur": "ہر نماز کا دن میں اپنا لمحہ ہے",
+      "fr": "Chaque prière a son moment dans la journée",
+      "es": "Cada oración tiene su momento en el día"
     },
     {
-      "arabic": "مواقيت الصلاة مربوطة بالساعة البيولوجية: الفجر تشغيل، الظهر فاصل، العصر إرادة، المغرب والعشاء تهدئة",
-      "english": "Prayer times linked to biological clock: Fajr startup, Dhuhr break, Asr willpower, Maghrib/Isha wind down"
-    },
-    {
-      "arabic": "الإسلام عملك نظام تقسيم الوقت من 1400 سنة قبل كورسات إدارة الوقت",
-      "english": "Islam gave you time blocking system 1400 years before time management courses"
-    },
-    {
-      "arabic": "بدل 'هصلي لما أخلص شغل' قول 'هشتغل بين الظهر والعصر' - الصلاة هي العواميد الثابتة",
-      "english": "Instead of 'pray when work finishes' say 'work between Dhuhr and Asr' - prayer is the fixed pillars"
-    },
-    {
-      "arabic": "لما مواعيد ربنا هي الأولوية، ربنا بيباركلك في الوقت - الوقت بيتمدد والبركة بتنزل",
-      "english": "When Allah's appointments are priority, Allah blesses your time - time expands and blessing descends"
-    },
-    {
-      "arabic": "مواعيد الصلاة محطات بنزين متوزعة بحكمة - عشان ما تعطلش في النص",
-      "english": "Prayer times are petrol stations wisely distributed - so you don't break down in the middle"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "on-time-prayer",
-      "title": {
-        "arabic": "صلاة في وقتها",
-        "english": "Prayer on Time"
-      },
-      "action": {
-        "arabic": "اختار 'صلاة واحدة بس' أنت عارف إنك دايماً بتأخرها (غالباً العصر أو العشاء). أول ما تسمع الأذان، سيب اللي في إيدك فوراً وصليها في وقتها.",
-        "english": "Choose 'just one prayer' you know you always delay (usually Asr or Isha). As soon as you hear the call, leave what's in your hand immediately and pray it on time."
-      },
-      "benefit": {
-        "arabic": "الصلاة في وقتها تحافظ على 'المادة الفعالة' في دمك وتمنع تراكم التوتر",
-        "english": "Prayer on time maintains 'active ingredient' in your blood and prevents stress accumulation"
-      }
-    },
-    {
-      "id": "provider-calling",
-      "title": {
-        "arabic": "الرزاق بينادي",
-        "english": "The Provider is Calling"
-      },
-      "action": {
-        "arabic": "مهما كان الشغل مهم، قول لنفسك: 'الرزاق بينادي عليا، مستحيل الشغل يكون أهم منه'.",
-        "english": "No matter how important work is, tell yourself: 'The Provider is calling me, work can't possibly be more important than Him'."
-      },
-      "benefit": {
-        "arabic": "تغيير المنظور يحول الصلاة من 'انقطاع' لـ 'أولوية' تجلب البركة",
-        "english": "Changing perspective transforms prayer from 'interruption' to 'priority' that brings blessing"
-      }
-    },
-    {
-      "id": "build-around-prayer",
-      "title": {
-        "arabic": "ابني يومك حوالين الصلاة",
-        "english": "Build Your Day Around Prayer"
-      },
-      "action": {
-        "arabic": "جرب النهاردة تخطط يومك بالعكس: حط مواعيد الصلاة الأول كـ 'عواميد ثابتة'، وبعدين وزع شغلك ومهامك في الفراغات بينهم.",
-        "english": "Try today to plan your day in reverse: put prayer times first as 'fixed pillars', then distribute your work and tasks in the gaps between them."
-      },
-      "benefit": {
-        "arabic": "بناء اليوم حوالين الصلاة يخلق نظام وبركة في الوقت",
-        "english": "Building day around prayer creates system and blessing in time"
-      }
-    },
-    {
-      "id": "victory-feeling",
-      "title": {
-        "arabic": "إحساس الانتصار",
-        "english": "Victory Feeling"
-      },
-      "action": {
-        "arabic": "جرب إحساس 'الانتصار' على كسلك وعلى زحمة يومك، وشوف كمية الإنجاز اللي هتعملها بعد الصلاة دي.",
-        "english": "Try the feeling of 'victory' over your laziness and your day's rush, and see the amount of achievement you'll make after this prayer."
-      },
-      "benefit": {
-        "arabic": "الانتصار على الكسل في الصلاة يبني عضلة الإرادة لباقي اليوم",
-        "english": "Victory over laziness in prayer builds willpower muscle for rest of day"
-      }
+      "arabic": "خلّي الصلوات هي النقط الثابتة في يومك",
+      "english": "Let prayers be the fixed points of your day",
+      "ur": "نمازوں کو اپنے دن کے مقررہ نقطے بنائیں",
+      "fr": "Fais des prières les points fixes de ta journée",
+      "es": "Que las oraciones sean los puntos fijos de tu día"
     }
   ],
   "dailyAction": {
-    "arabic": "كتير مننا بيعاني من فكرة 'تجميع الصلوات' بالليل لما يرجع البيت، وده بيخلينا نصلي وإحنا مرهقين وعايزين ننام، فبنفقد 'المادة الفعالة'.\n\nالتحدي: النهاردة، اختار 'صلاة واحدة بس' أنت عارف إنك دايماً بتأخرها (غالباً بتكون العصر أو العشاء).\n\nأول ما تسمع الأذان، سيب اللي في إيدك فوراً وصليها في وقتها.\n\nمهما كان الشغل مهم، قول لنفسك: 'الرزاق بينادي عليا، مستحيل الشغل يكون أهم منه'.\n\nجرب إحساس 'الانتصار' على كسلك وعلى زحمة يومك، وشوف كمية الإنجاز اللي هتعملها بعد الصلاة دي.",
-    "english": "Many of us suffer from the idea of 'combining prayers' at night when we get home, which makes us pray while exhausted and wanting to sleep, so we lose the 'active ingredient'.\n\nThe challenge: Today, choose 'just one prayer' you know you always delay (usually Asr or Isha).\n\nAs soon as you hear the call to prayer, leave what's in your hand immediately and pray it on time.\n\nNo matter how important work is, tell yourself: 'The Provider is calling me, work can't possibly be more important than Him'.\n\nTry the feeling of 'victory' over your laziness and your day's rush, and see the amount of achievement you'll make after this prayer."
+    "arabic": "اختار صلاة واحدة بس بتأجلها كتير، يمكن العصر أو العشاء. النهاردة لما تسمع الأذان، حاول تصلّيها قريب من وقتها، حتى لو دقايق قليلة. مفيش ضغط إنك تعمل الخمسة مرة واحدة. ابدأ من مكانك، وشوف إحساسك.",
+    "english": "Pick just one prayer that you often put off, perhaps Asr or Isha. Today, when you hear the call, try to pray it close to its time, even if it is only a few minutes. There is no pressure to do all five at once. Start where you are, and notice how it feels.",
+    "ur": "بس ایک ایسی نماز چنیں جسے آپ اکثر ٹال دیتے ہیں، شاید عصر یا عشاء۔ آج جب اذان سنیں تو کوشش کریں کہ اسے اس کے وقت کے قریب پڑھ لیں، چاہے صرف چند منٹ ہی ہوں۔ پانچوں ایک ساتھ کرنے کا کوئی دباؤ نہیں۔ جہاں ہیں وہیں سے شروع کریں، اور دیکھیں کیسا لگتا ہے۔",
+    "fr": "Choisis une seule prière que tu repousses souvent, peut-être Asr ou Isha. Aujourd'hui, quand tu entends l'appel, essaie de la prier près de son heure, même quelques minutes suffisent. Aucune pression pour faire les cinq d'un coup. Commence là où tu en es, et observe ce que tu ressens.",
+    "es": "Elige solo una oración que sueles posponer, quizá Asr o Isha. Hoy, cuando oigas la llamada, intenta rezarla cerca de su hora, aunque sea unos minutos. No hay presión por hacer las cinco de golpe. Empieza donde estás y fíjate cómo te sientes."
   },
   "conclusion": {
-    "arabic": "الخلاصة: مواعيد الصلاة مش جاية 'تقطع' يومك وتعطلك.. دي جاية 'تنظم' يومك وتنقذك من العشوائية. هي محطات بنزين متوزعة بحكمة على طريق سفرك، عشان مفيش محطة تفوتك فتعطل في النص.",
-    "english": "Conclusion: Prayer times don't come to 'cut' your day and delay you... they come to 'organise' your day and save you from chaos. They are petrol stations wisely distributed on your travel road, so no station passes you and you break down in the middle."
+    "arabic": "أوقات الصلاة مش بتقطع يومك. بتديه إيقاع.",
+    "english": "Prayer times do not cut your day. They give it a rhythm.",
+    "ur": "نماز کے اوقات آپ کے دن کو کاٹتے نہیں۔ وہ اسے ایک ترتیب دیتے ہیں۔",
+    "fr": "Les heures de prière ne coupent pas ta journée. Elles lui donnent un rythme.",
+    "es": "Los horarios de oración no cortan tu día. Le dan un ritmo."
   },
   "prevEntry": "day-9-prayer-airplane-mode",
   "nextEntry": "day-11-body-language-sujood"

@@ -2,223 +2,187 @@
   "id": "day-12-fatiha-daily-covenant",
   "slug": "day-12-fatiha-daily-covenant",
   "day": 12,
+  "theme": "gentle",
+  "illustration": "book",
   "title": {
-    "arabic": "ليه بنكرر نفس الـ 7 آيات 17 مرة في اليوم؟",
-    "english": "Why Do We Repeat the Same 7 Verses 17 Times a Day?"
+    "arabic": "ليه بنكرر الفاتحة في كل صلاة؟",
+    "english": "Why Repeat Al-Fatiha in Every Prayer?",
+    "ur": "ہر نماز میں سورہ فاتحہ کیوں دہراتے ہیں؟",
+    "fr": "Pourquoi répéter Al-Fatiha à chaque prière ?",
+    "es": "¿Por qué repetir Al-Fátiha en cada oración?"
   },
   "subtitle": {
-    "arabic": "الفاتحة - العهد اليومي",
-    "english": "Al-Fatiha - The Daily Covenant"
+    "arabic": "مش تكرار كلام. دي محادثة",
+    "english": "It is not a loop of words. It is a conversation",
+    "ur": "یہ الفاظ کا دہرانا نہیں۔ یہ ایک گفتگو ہے",
+    "fr": "Ce n'est pas une boucle de mots. C'est une conversation",
+    "es": "No es un bucle de palabras. Es una conversación"
   },
   "metadata": {
     "day": 12,
     "type": "concept",
-    "readTime": 11,
+    "readTime": 6,
     "tags": [
-      { "arabic": "الفاتحة", "english": "fatiha" },
-      { "arabic": "التأكيدات", "english": "affirmations" },
-      { "arabic": "اللاوعي", "english": "subconscious" },
-      { "arabic": "الامتنان", "english": "gratitude" },
-      { "arabic": "نظام-الملاحة", "english": "gps" },
-      { "arabic": "الحوار-مع-الله", "english": "dialogue-with-allah" }
+      {
+        "arabic": "الفاتحة",
+        "english": "Fatiha",
+        "ur": "فاتحہ",
+        "fr": "Fatiha",
+        "es": "Fátiha"
+      },
+      {
+        "arabic": "الحوار",
+        "english": "conversation",
+        "ur": "گفتگو",
+        "fr": "conversation",
+        "es": "conversación"
+      },
+      {
+        "arabic": "الهداية",
+        "english": "guidance",
+        "ur": "ہدایت",
+        "fr": "guidance",
+        "es": "guía"
+      }
     ]
   },
   "hook": {
-    "arabic": "لو مسكت أي كتاب من كتب التطوير الذاتي الحديثة، هتلاقيهم بيتكلموا عن سحر حاجة اسمها 'التوكيدات الإيجابية'. بيقولك: عشان تغير قناعاتك وتبرمج عقلك الباطن للنجاح، لازم تقف قدام المراية كل يوم الصبح وتكرر جمل معينة بصوت مسموع زي: 'أنا قوي، أنا أقدر، أنا ممتن لحياتي'. التكرار بيخلق مسارات عصبية جديدة في المخ ويغير سلوكك.",
-    "english": "If you pick up any modern self-development book, you'll find them talking about the magic of something called 'Daily Affirmations'. They tell you: to change your beliefs and programme your subconscious for success, you must stand in front of the mirror every morning and repeat certain sentences aloud like: 'I am strong, I can do it, I am grateful for my life'. Repetition creates new neural pathways in the brain and changes your behaviour."
+    "arabic": "بنقرا الفاتحة على الأقل سبعتاشر مرة في اليوم في الصلوات المفروضة. سهل نقولها من غير تركيز. بس لو كل سطر كان جزء من محادثة، وفي حد بيرد؟",
+    "english": "We say Al-Fatiha at least seventeen times a day in the obligatory prayers. It is easy to say it on autopilot. But what if each line was one side of a conversation, and Someone was answering?",
+    "ur": "ہم فرض نمازوں میں دن میں کم از کم سترہ بار سورہ فاتحہ پڑھتے ہیں۔ اسے بغیر دھیان کے پڑھ لینا آسان ہے۔ لیکن اگر ہر سطر ایک گفتگو کا حصہ ہو اور کوئی جواب دے رہا ہو تو؟",
+    "fr": "Nous récitons Al-Fatiha au moins dix-sept fois par jour dans les prières obligatoires. Il est facile de la dire en pilote automatique. Mais et si chaque ligne était un côté d'une conversation, et que Quelqu'un répondait ?",
+    "es": "Recitamos Al-Fátiha al menos diecisiete veces al día en las oraciones obligatorias. Es fácil decirla en piloto automático. Pero ¿y si cada línea fuera una parte de una conversación y Alguien respondiera?"
   },
   "mainConcept": {
-    "arabic": "من 1400 سنة، 'المصمم' نزل في الكتالوج أعظم وأقوى نظام توكيدات في تاريخ البشرية: 'سورة الفاتحة'.\n\nربنا ما طلبش منك تقرأها مرة واحدة الصبح، ده فرض عليك تكررها 17 مرة في الفرايض بس! ولو بتصلي سنن، الرقم هيعدي الـ 30.\n\nالتكرار ده مش عشان ربنا بيحب يسمع نفس الكلام (حاشاه).. التكرار ده عشانك أنت، عشان بوصلتك مابتظبطش غير بيها.",
-    "english": "1400 years ago, the 'Designer' sent down in the catalog the greatest and most powerful affirmation system in human history: 'Surah Al-Fatiha'.\n\nAllah didn't ask you to read it once in the morning — He made it obligatory to repeat it 17 times in the mandatory prayers alone! And if you pray the voluntary ones, the number exceeds 30.\n\nThis repetition isn't because Allah likes hearing the same words (far be it from Him)... this repetition is for you, because your compass won't calibrate without it."
+    "arabic": "الفاتحة شكر وأمل ووعد وطلب، كله في سبع آيات قصيرة. بنكررها لأننا محتاجين نرجع باستمرار للي أهم حاجة.",
+    "english": "Al-Fatiha is thanks, hope, a promise and a request, all in seven short verses. We repeat it because we need to keep coming back to what matters most.",
+    "ur": "سورہ فاتحہ شکر، امید، ایک عہد اور ایک درخواست ہے، سب سات مختصر آیات میں۔ ہم اسے دہراتے ہیں کیونکہ ہمیں بار بار اس چیز کی طرف لوٹنا ہے جو سب سے اہم ہے۔",
+    "fr": "Al-Fatiha est un remerciement, un espoir, une promesse et une demande, le tout en sept courts versets. Nous la répétons parce que nous avons besoin de revenir sans cesse à ce qui compte le plus.",
+    "es": "Al-Fátiha es gratitud, esperanza, una promesa y una petición, todo en siete versículos cortos. La repetimos porque necesitamos volver una y otra vez a lo que más importa."
   },
   "sections": [
     {
-      "id": "gratitude-programming",
+      "id": "start-with-thanks",
       "title": {
-        "arabic": "1. برمجة الامتنان",
-        "english": "1. Gratitude Programming"
+        "arabic": "ابدأ بالشكر",
+        "english": "Start With Thanks",
+        "ur": "شکر سے آغاز",
+        "fr": "Commencer par remercier",
+        "es": "Empezar con gratitud"
       },
       "content": {
-        "arabic": "(الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ)\n\nقبل ما تطلب أي حاجة، الكتالوج بيعلمك تبدأ بالامتنان.\n\nفي علم النفس الإيجابي، الامتنان هو أسرع علاج للاكتئاب. أنت بتجبر عينك تبص على الـ 90% النعم اللي في حياتك، بدل ما تركز في الـ 10% اللي ناقصينك.",
-        "english": "(All praise is due to Allah, Lord of all the worlds)\n\nBefore you ask for anything, the catalog teaches you to start with gratitude.\n\nIn positive psychology, gratitude is the fastest cure for depression. You force your eyes to look at the 90% of blessings in your life, instead of focusing on the 10% you're missing."
+        "arabic": "'الحمد لله رب العالمين.' قبل ما نطلب أي حاجة، بنبدأ بإننا نلاحظ اللي عندنا فعلاً. البداية بالشكر بتلفت نظرنا للخير اللي موجود أصلاً.",
+        "english": "'All praise is for Allah, Lord of all the worlds.' Before asking for anything, we begin by noticing what we already have. Starting with thanks turns our eyes toward the good that is already here.",
+        "ur": "'تمام تعریف اللہ کے لیے ہے جو سب جہانوں کا رب ہے۔' کچھ مانگنے سے پہلے ہم یہ دیکھنے سے شروع کرتے ہیں کہ ہمارے پاس پہلے سے کیا ہے۔ شکر سے آغاز ہماری نظر اس بھلائی کی طرف موڑ دیتا ہے جو پہلے سے موجود ہے۔",
+        "fr": "« Louange à Allah, Seigneur des mondes. » Avant de demander quoi que ce soit, nous commençons par remarquer ce que nous avons déjà. Commencer par la gratitude tourne nos yeux vers le bien déjà présent.",
+        "es": "«Toda alabanza es para Allah, Señor de los mundos». Antes de pedir nada, empezamos fijándonos en lo que ya tenemos. Comenzar con gratitud dirige nuestros ojos hacia el bien que ya está aquí."
       }
     },
     {
-      "id": "balance-programming",
+      "id": "mercy-accountability",
       "title": {
-        "arabic": "2. برمجة التوازن",
-        "english": "2. Balance Programming"
+        "arabic": "الرحمة والمسؤولية",
+        "english": "Mercy and Accountability",
+        "ur": "رحمت اور جواب دہی",
+        "fr": "Miséricorde et responsabilité",
+        "es": "Misericordia y responsabilidad"
       },
       "content": {
-        "arabic": "(الرَّحْمَٰنِ الرَّحِيمِ ۞ مَالِكِ يَوْمِ الدِّينِ)\n\nبص التوازن النفسي العبقري:\n\nالآية الأولى بتطمنك إنه رحيم وبيحبك، عشان ماتيأسش من رحمته لو غلطت.\n\nوالآية اللي وراها بتفكرك إنه مالك يوم الدين وفيه حساب، عشان ماتستغلش رحمته وتتمادى في الغلط.\n\nتوازن بيخليك تمشي في الدنيا بين 'الحب والخوف المحمود'.",
-        "english": "(The Most Gracious, The Most Merciful ۞ Master of the Day of Judgement)\n\nLook at this genius psychological balance:\n\nThe first verse reassures you that He is merciful and loves you, so you never despair of His mercy if you make mistakes.\n\nThe next verse reminds you that He is Master of the Day of Judgement and there is accountability, so you don't exploit His mercy and persist in wrongdoing.\n\nA balance that makes you walk through life between 'love and praiseworthy fear'."
+        "arabic": "'الرحمن الرحيم. مالك يوم الدين.' السطرين دول بيخلّوا الأمل والاهتمام مع بعض. بسبب رحمته، مش لازم تيأس لما تغلط. وبسبب إنك راجع له، بتاخد اختياراتك بجد.",
+        "english": "'The Most Kind, the Most Merciful. Master of the Day of Judgment.' These two lines keep hope and care together. Because of His mercy, you never have to despair when you make mistakes. Because you will return to Him, you take your choices seriously.",
+        "ur": "'نہایت مہربان، بے حد رحم کرنے والا۔ روزِ جزا کا مالک۔' یہ دو سطریں امید اور احساسِ ذمہ داری کو ساتھ رکھتی ہیں۔ اس کی رحمت کی وجہ سے غلطی کرنے پر آپ کو کبھی مایوس ہونے کی ضرورت نہیں۔ اس کی طرف لوٹنا ہے، اس لیے آپ اپنے فیصلوں کو سنجیدگی سے لیتے ہیں۔",
+        "fr": "« Le Tout Miséricordieux, le Très Miséricordieux. Maître du Jour de la rétribution. » Ces deux lignes gardent ensemble l'espoir et le soin. Grâce à Sa miséricorde, tu n'as jamais à désespérer quand tu fais des erreurs. Parce que tu reviendras à Lui, tu prends tes choix au sérieux.",
+        "es": "«El Compasivo, el Misericordioso. Dueño del Día del Juicio». Estas dos líneas mantienen juntas la esperanza y el cuidado. Por Su misericordia, nunca tienes que desesperar cuando te equivocas. Porque volverás a Él, te tomas tus decisiones en serio."
       }
     },
     {
-      "id": "system-core-equation",
+      "id": "you-and-me",
       "title": {
-        "arabic": "3. قلب السيستم - المعادلة الكبرى",
-        "english": "3. System Core - The Grand Equation"
+        "arabic": "أنا وأنت",
+        "english": "You and Me",
+        "ur": "میں اور آپ",
+        "fr": "Toi et moi",
+        "es": "Tú y yo"
       },
       "content": {
-        "arabic": "(إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ)\n\nالآية دي هي 'مركز التحكم' في حياتك كلها، وبتعالج أكبر مرضين بيصيبوا طموح الإنسان:\n\n'إياك نعبد' (السعي): دي بتعالج الكسل والتواكل.. أنا عليا دور ومسؤولية ولازم أشتغل وأسعى.\n\n'وإياك نستعين' (التسليم): دي بتعالج الغرور والاحتراق النفسي.. أنا مهما سعيت، طاقتي محدودة، ومستحيل أنجح من غير المدد والتوفيق بتاعك. أنا بعلن ضعفي عشان أستمد قوتي منك.",
-        "english": "(You alone we worship, and You alone we ask for help)\n\nThis verse is the 'control centre' of your entire life, treating the two biggest diseases that strike human ambition:\n\n'You alone we worship' (Striving): This treats laziness and passivity... I have a role and responsibility and must work and strive.\n\n'You alone we ask for help' (Surrender): This treats arrogance and burnout... no matter how much I strive, my energy is limited, and I cannot succeed without Your support and guidance. I declare my weakness to draw my strength from You."
+        "arabic": "'إياك نعبد وإياك نستعين.' دي قلب الفاتحة. 'إياك نعبد' هو دوري: هحاول وهشتغل. 'وإياك نستعين' هو احتياجي: مقدرش من غيرك. مجهود وتوكل، جنب بعض.",
+        "english": "'You alone we worship, and You alone we ask for help.' This is the heart of the Fatiha. 'You alone we worship' is my part: I will try, I will act. 'You alone we ask for help' is my need: I cannot do it without You. Effort and trust, side by side.",
+        "ur": "'ہم صرف تیری عبادت کرتے ہیں اور صرف تجھ سے مدد مانگتے ہیں۔' یہ فاتحہ کا دل ہے۔ 'ہم صرف تیری عبادت کرتے ہیں' ہمارا حصہ ہے: ہم کوشش کریں گے، عمل کریں گے۔ 'اور صرف تجھ سے مدد مانگتے ہیں' ہماری ضرورت ہے: ہم تیرے بغیر نہیں کر سکتے۔ کوشش اور بھروسا، ساتھ ساتھ۔",
+        "fr": "« C'est Toi seul que nous adorons, et c'est Toi seul dont nous implorons l'aide. » C'est le cœur de la Fatiha. « Toi seul que nous adorons » est ma part : j'essaie, j'agis. « Toi seul dont nous implorons l'aide » est mon besoin : je ne peux pas sans Toi. L'effort et la confiance, côte à côte.",
+        "es": "«Solo a Ti adoramos, y solo a Ti pedimos ayuda». Este es el corazón de la Fátiha. «Solo a Ti adoramos» es mi parte: lo intentaré, actuaré. «Solo a Ti pedimos ayuda» es mi necesidad: no puedo sin Ti. Esfuerzo y confianza, uno al lado del otro."
       }
     },
     {
-      "id": "gps-goal-setting",
+      "id": "guide-us",
       "title": {
-        "arabic": "4. تحديد البوصلة للهدف",
-        "english": "4. GPS Goal Setting"
+        "arabic": "اهدنا",
+        "english": "Guide Us",
+        "ur": "ہمیں راہ دکھا",
+        "fr": "Guide-nous",
+        "es": "Guíanos"
       },
       "content": {
-        "arabic": "(اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ)\n\nالكتالوج مش بيعلمك تطلب فلوس، أو صحة، أو جواز في الفاتحة.. بيعلمك تطلب الأهم: 'الهداية للرؤية الواضحة'.\n\nلأنك لو بقيت غني بس ماشي في طريق غلط، الفلوس هتدمرك. ولو اتجوزت وأنت بوصلتك بايظة، الجوازة هتفشل.\n\n'الصراط المستقيم' هو البوصلة اللي لو ظبطت، كل حاجة في حياتك هتوصل لوجهتها الصح.",
-        "english": "(Guide us to the straight path)\n\nThe catalog doesn't teach you to ask for money, health, or marriage in Al-Fatiha... it teaches you to ask for what matters most: 'guidance to clear vision'.\n\nBecause if you become rich but walking the wrong path, money will destroy you. And if you marry with a broken compass, the marriage will fail.\n\n'The straight path' is the compass that, once calibrated, everything in your life reaches its right destination."
+        "arabic": "'اهدنا الصراط المستقيم.' لاحظ إحنا بنطلب إيه الأول: مش فلوس ولا صحة ولا نجاح، لكن هداية. لما الاتجاه يبقى واضح، كل حاجة تانية بتلاقي مكانها.",
+        "english": "'Guide us to the straight path.' Notice what we ask for first: not money, not health, not success, but guidance. With a clear direction, everything else finds its place.",
+        "ur": "'ہمیں سیدھا راستہ دکھا۔' غور کریں ہم سب سے پہلے کیا مانگتے ہیں: پیسہ نہیں، صحت نہیں، کامیابی نہیں، بلکہ ہدایت۔ جب سمت واضح ہو تو باقی سب کچھ اپنی جگہ پا لیتا ہے۔",
+        "fr": "« Guide-nous vers le droit chemin. » Remarque ce que nous demandons en premier : pas l'argent, ni la santé, ni la réussite, mais la guidance. Avec une direction claire, tout le reste trouve sa place.",
+        "es": "«Guíanos por el camino recto». Fíjate en lo que pedimos primero: no dinero, ni salud, ni éxito, sino guía. Con una dirección clara, todo lo demás encuentra su lugar."
       }
     },
     {
-      "id": "spiritual-secret-dialogue",
+      "id": "conversation",
       "title": {
-        "arabic": "السر الروحاني - المكالمة التبادلية",
-        "english": "The Spiritual Secret - The Two-Way Call"
+        "arabic": "محادثة",
+        "english": "A Conversation",
+        "ur": "ایک گفتگو",
+        "fr": "Une conversation",
+        "es": "Una conversación"
       },
       "content": {
-        "arabic": "أعظم حاجة في الفاتحة إنها مش كلام من طرف واحد.. دي حوار مباشر!\n\nفي الحديث القدسي، ربنا بيقول إنه قسم الفاتحة بينه وبين عبده:\n\nلما تقول: (الحمد لله رب العالمين)، ربنا بيرد عليك من فوق سبع سماوات ويقول: 'حَمِدَني عبدي'.\n\nولما تقول: (الرحمن الرحيم)، ربنا بيرد: 'أثنى عليّ عبدي'.\n\nأنت متخيل الرعب والجمال؟ أنت مش بتكلم الحيطة.. أنت في 'مكالمة حقيقية' والملك بيرد عليك آية بآية!",
-        "english": "The greatest thing about Al-Fatiha is that it's not a one-way monologue... it's a direct dialogue!\n\nIn the Hadith Qudsi, Allah says He divided Al-Fatiha between Himself and His servant:\n\nWhen you say: (All praise is due to Allah, Lord of all the worlds), Allah responds from above seven heavens saying: 'My servant has praised Me'.\n\nAnd when you say: (The Most Gracious, The Most Merciful), Allah responds: 'My servant has extolled Me'.\n\nCan you imagine the awe and beauty? You're not talking to a wall... you're in a 'real call' and the King is responding to you verse by verse!"
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "daily-affirmations",
-      "title": {
-        "arabic": "التوكيدات الإيجابية",
-        "english": "Daily Affirmations"
-      },
-      "description": {
-        "arabic": "كتب التطوير الذاتي بتقولك كرر جمل إيجابية كل يوم عشان تبرمج عقلك الباطن.",
-        "english": "Self-development books tell you to repeat positive sentences daily to programme your subconscious."
-      },
-      "example": {
-        "arabic": "الفاتحة هي نظام التوكيدات الإلهي من 1400 سنة. مش مرة واحدة الصبح، 17 مرة في اليوم! التكرار بيخلق مسارات عصبية جديدة.",
-        "english": "Al-Fatiha is the divine affirmation system from 1400 years ago. Not once in the morning — 17 times a day! Repetition creates new neural pathways."
-      }
-    },
-    {
-      "id": "compass-calibration",
-      "title": {
-        "arabic": "ضبط البوصلة",
-        "english": "Compass Calibration"
-      },
-      "description": {
-        "arabic": "البوصلة مابتظبطش غير بالتكرار. الفاتحة بتعيد ضبط إعدادات المصنع بتاعتك.",
-        "english": "A compass only calibrates through repetition. Al-Fatiha resets your factory settings."
-      },
-      "example": {
-        "arabic": "لو بقيت غني بس ماشي في طريق غلط، الفلوس هتدمرك. 'الصراط المستقيم' هو البوصلة اللي لو ظبطت، كل حاجة هتوصل.",
-        "english": "If you become rich but walking the wrong path, money will destroy you. 'The straight path' is the compass that, once calibrated, everything reaches its destination."
-      }
-    },
-    {
-      "id": "two-way-call",
-      "title": {
-        "arabic": "المكالمة التبادلية",
-        "english": "Two-Way Call"
-      },
-      "description": {
-        "arabic": "الفاتحة مش كلام من طرف واحد. دي حوار مباشر مع ملك الملوك.",
-        "english": "Al-Fatiha isn't a one-way monologue. It's a direct dialogue with the King of Kings."
-      },
-      "example": {
-        "arabic": "لما تقول 'الحمد لله رب العالمين'، ربنا بيرد من فوق سبع سماوات: 'حمدني عبدي'. أنت في مكالمة حقيقية!",
-        "english": "When you say 'All praise is due to Allah', Allah responds from above seven heavens: 'My servant has praised Me'. You're in a real call!"
+        "arabic": "قال لنا النبي ﷺ إن الله يقول: 'قسمت الصلاة بيني وبين عبدي.'\n\nلما العبد يقول 'الحمد لله رب العالمين'، ربنا يقول: 'حمدني عبدي.'\n\nولما يقول 'الرحمن الرحيم'، ربنا يقول: 'أثنى عليّ عبدي.'\n\nولما يقول 'مالك يوم الدين'، ربنا يقول: 'مجّدني عبدي.'\n\nأنت مش بتتكلم في أوضة فاضية. في حد بيرد.",
+        "english": "The Prophet ﷺ told us that Allah says: 'I have divided the prayer between Me and My servant.'\n\nWhen the servant says, 'All praise is for Allah, Lord of all the worlds,' Allah says: 'My servant has praised Me.'\n\nWhen the servant says, 'The Most Kind, the Most Merciful,' Allah says: 'My servant has extolled Me.'\n\nWhen the servant says, 'Master of the Day of Judgment,' Allah says: 'My servant has glorified Me.'\n\nYou are not speaking to an empty room. Someone is answering.",
+        "ur": "نبی ﷺ نے ہمیں بتایا کہ اللہ فرماتا ہے: 'میں نے نماز کو اپنے اور اپنے بندے کے درمیان تقسیم کر دیا ہے۔'\n\nجب بندہ کہتا ہے 'تمام تعریف اللہ کے لیے ہے جو سب جہانوں کا رب ہے' تو اللہ فرماتا ہے: 'میرے بندے نے میری حمد کی۔'\n\nجب بندہ کہتا ہے 'نہایت مہربان، بے حد رحم کرنے والا' تو اللہ فرماتا ہے: 'میرے بندے نے میری ثنا کی۔'\n\nجب بندہ کہتا ہے 'روزِ جزا کا مالک' تو اللہ فرماتا ہے: 'میرے بندے نے میری بزرگی بیان کی۔'\n\nآپ کسی خالی کمرے سے بات نہیں کر رہے۔ کوئی جواب دے رہا ہے۔",
+        "fr": "Le Prophète ﷺ nous a dit qu'Allah dit : « J'ai partagé la prière entre Moi et Mon serviteur. »\n\nQuand le serviteur dit : « Louange à Allah, Seigneur des mondes », Allah dit : « Mon serviteur M'a loué. »\n\nQuand il dit : « Le Tout Miséricordieux, le Très Miséricordieux », Allah dit : « Mon serviteur M'a exalté. »\n\nQuand il dit : « Maître du Jour de la rétribution », Allah dit : « Mon serviteur M'a glorifié. »\n\nTu ne parles pas à une pièce vide. Quelqu'un répond.",
+        "es": "El Profeta ﷺ nos dijo que Allah dice: «He dividido la oración entre Mí y Mi siervo».\n\nCuando el siervo dice: «Toda alabanza es para Allah, Señor de los mundos», Allah dice: «Mi siervo Me ha alabado».\n\nCuando dice: «El Compasivo, el Misericordioso», Allah dice: «Mi siervo Me ha enaltecido».\n\nCuando dice: «Dueño del Día del Juicio», Allah dice: «Mi siervo Me ha glorificado».\n\nNo le hablas a una habitación vacía. Alguien responde."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "الفاتحة هي أعظم نظام توكيدات إيجابية في التاريخ - 17 مرة يومياً تبرمج عقلك الباطن",
-      "english": "Al-Fatiha is the greatest positive affirmation system in history — 17 times daily programming your subconscious"
+      "arabic": "الفاتحة شكر وأمل ووعد وطلب",
+      "english": "Al-Fatiha is thanks, hope, a promise and a request",
+      "ur": "سورہ فاتحہ شکر، امید، عہد اور درخواست ہے",
+      "fr": "Al-Fatiha est un remerciement, un espoir, une promesse et une demande",
+      "es": "Al-Fátiha es gratitud, esperanza, una promesa y una petición"
     },
     {
-      "arabic": "التكرار مش عشان ربنا - التكرار عشانك أنت، عشان بوصلتك مابتظبطش غير بيها",
-      "english": "The repetition isn't for Allah — it's for you, because your compass won't calibrate without it"
+      "arabic": "بنطلب الهداية قبل أي حاجة تانية",
+      "english": "We ask for guidance before anything else",
+      "ur": "ہم سب سے پہلے ہدایت مانگتے ہیں",
+      "fr": "Nous demandons la guidance avant tout",
+      "es": "Pedimos guía antes que nada"
     },
     {
-      "arabic": "برمجة الامتنان: 'الحمد لله' بتجبرك تبص على الـ 90% نعم بدل الـ 10% اللي ناقصينك",
-      "english": "Gratitude programming: 'All praise to Allah' forces you to see the 90% blessings instead of the 10% you're missing"
-    },
-    {
-      "arabic": "برمجة التوازن: 'الرحمن الرحيم' + 'مالك يوم الدين' = حب وخوف محمود",
-      "english": "Balance programming: 'Most Gracious' + 'Master of Judgement Day' = love and praiseworthy fear"
-    },
-    {
-      "arabic": "'إياك نعبد وإياك نستعين' بتعالج مرضين: الكسل (اسعى) والغرور (استعن بالله)",
-      "english": "'You alone we worship and You alone we ask for help' treats two diseases: laziness (strive) and arrogance (seek Allah's help)"
-    },
-    {
-      "arabic": "'اهدنا الصراط المستقيم' - اطلب البوصلة مش الفلوس، لأن البوصلة لو ظبطت كل حاجة هتوصل",
-      "english": "'Guide us to the straight path' — ask for the compass not the money, because once the compass is right everything arrives"
-    },
-    {
-      "arabic": "الفاتحة حوار مباشر مش كلام من طرف واحد - ربنا بيرد عليك آية بآية من فوق سبع سماوات",
-      "english": "Al-Fatiha is a direct dialogue not a monologue — Allah responds to you verse by verse from above seven heavens"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "disable-autopilot",
-      "title": {
-        "arabic": "عطل الطيار الآلي",
-        "english": "Disable Autopilot"
-      },
-      "action": {
-        "arabic": "في صلاة واحدة بس النهاردة، اقرأ الفاتحة آية.. آية. وبعد كل آية، اسكت ثانية واحدة بس.",
-        "english": "In just one prayer today, read Al-Fatiha verse... by verse. After each verse, pause for just one second."
-      },
-      "benefit": {
-        "arabic": "الوقفة بين الآيات بتكسر الطيار الآلي وبترجع تركيزك 100% للصلاة",
-        "english": "The pause between verses breaks autopilot and returns your focus 100% to the prayer"
-      }
-    },
-    {
-      "id": "imagine-response",
-      "title": {
-        "arabic": "تخيل الرد",
-        "english": "Imagine the Response"
-      },
-      "action": {
-        "arabic": "في الثانية اللي بتسكت فيها بعد كل آية، تخيل وصدّق إن ربنا بيرد عليك من سابع سماء باسمك.",
-        "english": "In that second of silence after each verse, imagine and believe that Allah is responding to you from the seventh heaven by your name."
-      },
-      "benefit": {
-        "arabic": "التخيل الواعي بيحول الفاتحة من تلاوة آلية لمكالمة حقيقية مع الخالق",
-        "english": "Conscious visualisation transforms Al-Fatiha from automatic recitation to a real call with the Creator"
-      }
-    },
-    {
-      "id": "feel-the-meeting",
-      "title": {
-        "arabic": "عيش إحساس الميتينج",
-        "english": "Feel the Meeting"
-      },
-      "action": {
-        "arabic": "جرب إحساس السكوت ده، وشوف إزاي قلبك هينتفض وتركيزك هيرجع. أنت في ميتينج، والطرف التاني بيرد!",
-        "english": "Experience the feeling of that pause, and see how your heart will tremble and your focus will return. You're in a meeting, and the other side is responding!"
-      },
-      "benefit": {
-        "arabic": "الإحساس بالحضور الإلهي بيحول الصلاة من واجب لتجربة روحية عميقة",
-        "english": "Feeling the divine presence transforms prayer from a duty to a deep spiritual experience"
-      }
+      "arabic": "في الصلاة، في حد بيرد",
+      "english": "In prayer, Someone answers",
+      "ur": "نماز میں کوئی جواب دیتا ہے",
+      "fr": "Dans la prière, Quelqu'un répond",
+      "es": "En la oración, Alguien responde"
     }
   ],
   "dailyAction": {
-    "arabic": "مشكلتنا إننا من كتر التكرار، بقينا بنقرأ الفاتحة على الطيار الآلي، بندخل الآيات في بعضها من غير ما ناخد نفس!\n\nالتحدي: النهاردة، في صلاة واحدة بس، هنعطل الطيار الآلي.\n\n• اقرأ الفاتحة آية.. آية. وبعد كل آية، اسكت ثانية واحدة بس.\n\n• في الثانية دي، تخيل وصدّق إن ربنا بيرد عليك من سابع سماء باسمك.\n\n• جرب إحساس السكوت ده، وشوف إزاي قلبك هينتفض وتركيزك هيرجع 100% للصلاة.\n\nأنت في ميتينج، والطرف التاني بيرد!",
-    "english": "Our problem is that from excessive repetition, we've started reading Al-Fatiha on autopilot, merging verses into each other without taking a breath!\n\nThe challenge: Today, in just one prayer, we'll disable the autopilot.\n\n• Read Al-Fatiha verse... by verse. After each verse, pause for just one second.\n\n• In that second, imagine and believe that Allah is responding to you from the seventh heaven by your name.\n\n• Experience the feeling of that pause, and see how your heart will tremble and your focus will return 100% to the prayer.\n\nYou're in a meeting, and the other side is responding!"
+    "arabic": "في صلاة واحدة النهاردة، اقرا الفاتحة ببطء، آية آية. بعد كل آية، وقّف ثانية. في الثانية دي، تخيل وثق إن ربنا بيرد عليك. وشوف الوقفة بتغيّر إحساس الصلاة إزاي.",
+    "english": "In one prayer today, say Al-Fatiha slowly, one verse at a time. After each verse, pause for a second. In that second, imagine and trust that Allah is answering you. Notice how the pause changes how the prayer feels.",
+    "ur": "آج ایک نماز میں سورہ فاتحہ آہستہ آہستہ پڑھیں، ایک ایک آیت۔ ہر آیت کے بعد ایک سیکنڈ رکیں۔ اس سیکنڈ میں تصور کریں اور یقین رکھیں کہ اللہ آپ کو جواب دے رہا ہے۔ دیکھیں کہ یہ ٹھہراؤ نماز کے احساس کو کیسے بدلتا ہے۔",
+    "fr": "Dans une prière aujourd'hui, récite Al-Fatiha lentement, un verset à la fois. Après chaque verset, marque une pause d'une seconde. Pendant cette seconde, imagine et crois qu'Allah te répond. Observe comment cette pause change le ressenti de la prière.",
+    "es": "En una oración de hoy, recita Al-Fátiha despacio, un versículo a la vez. Después de cada versículo, haz una pausa de un segundo. En ese segundo, imagina y confía en que Allah te responde. Fíjate en cómo la pausa cambia lo que sientes en la oración."
   },
   "conclusion": {
-    "arabic": "الخلاصة: الفاتحة مش مجرد 'افتتاحية' للصلاة عشان ندخل في اللي بعدها. الفاتحة هي 'العهد اليومي' اللي بيعمل تحديث لعقلك الباطن، وبيضبط إعدادات المصنع بتاعتك عشان ماتتوهش في زحمة الحياة.",
-    "english": "Conclusion: Al-Fatiha isn't just an 'opening' for prayer to get to what comes after. Al-Fatiha is the 'daily covenant' that refreshes your subconscious, and resets your factory settings so you don't get lost in the chaos of life."
+    "arabic": "الفاتحة مش مجرد افتتاحية. دي محادثة يومية مع اللي بيرد.",
+    "english": "Al-Fatiha is not just an opening. It is a daily conversation with Someone who answers.",
+    "ur": "سورہ فاتحہ صرف ایک آغاز نہیں۔ یہ روزانہ اس سے گفتگو ہے جو جواب دیتا ہے۔",
+    "fr": "Al-Fatiha n'est pas seulement une ouverture. C'est une conversation quotidienne avec Quelqu'un qui répond.",
+    "es": "Al-Fátiha no es solo una apertura. Es una conversación diaria con Alguien que responde."
   },
   "prevEntry": "day-11-body-language-sujood",
   "nextEntry": "day-13-khushoo-mindfulness"
