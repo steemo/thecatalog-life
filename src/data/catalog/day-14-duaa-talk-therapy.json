@@ -2,212 +2,170 @@
   "id": "day-14-duaa-talk-therapy",
   "slug": "day-14-duaa-talk-therapy",
   "day": 14,
+  "theme": "gentle",
+  "illustration": "lantern",
   "title": {
-    "arabic": "اتكلم.. عشان ترتاح",
-    "english": "Speak... So You Can Rest"
+    "arabic": "ليه أكلّم ربنا وهو عارف كل حاجة؟",
+    "english": "Why Talk to Allah When He Already Knows?",
+    "ur": "اللہ سے بات کیوں کریں جب وہ پہلے ہی سب جانتا ہے؟",
+    "fr": "Pourquoi parler à Allah alors qu'Il sait déjà tout ?",
+    "es": "¿Por qué hablar con Allah si Él ya lo sabe todo?"
   },
   "subtitle": {
-    "arabic": "الدعاء - جلسة العلاج",
-    "english": "Du'aa - The Therapy Session"
+    "arabic": "الدعاء مكان آمن تتكلم فيه",
+    "english": "Du'aa is a safe place to speak",
+    "ur": "دعا بات کرنے کی ایک محفوظ جگہ ہے",
+    "fr": "La du'aa est un lieu sûr pour parler",
+    "es": "La du'a es un lugar seguro para hablar"
   },
   "metadata": {
     "day": 14,
     "type": "concept",
-    "readTime": 11,
+    "readTime": 5,
     "tags": [
-      { "arabic": "الدعاء", "english": "duaa" },
-      { "arabic": "الدعاء", "english": "supplication" },
-      { "arabic": "العلاج", "english": "therapy" },
-      { "arabic": "الضعف", "english": "vulnerability" },
-      { "arabic": "التحرر-العاطفي", "english": "emotional-release" },
-      { "arabic": "العلاج-بالكلام", "english": "talk-therapy" }
+      {
+        "arabic": "الدعاء",
+        "english": "du'aa",
+        "ur": "دعا",
+        "fr": "du'aa",
+        "es": "du'a"
+      },
+      {
+        "arabic": "الصدق",
+        "english": "honesty",
+        "ur": "سچائی",
+        "fr": "sincérité",
+        "es": "sinceridad"
+      },
+      {
+        "arabic": "القرب",
+        "english": "closeness",
+        "ur": "قربت",
+        "fr": "proximité",
+        "es": "cercanía"
+      }
     ]
   },
   "hook": {
-    "arabic": "في علم النفس الحديث، اكتشفوا إن أكبر سبب للأمراض النفسية والجسدية هو 'الكبت'. إحنا بنكبت مشاعرنا، بنكبت مخاوفنا، وبنلبس طول اليوم 'قناع القوة' قدام الناس. بتقول 'أنا تمام' وأنت من جواك بتنهار. المشكلة إن مفيش حد تقدر تحكيله كل 'سوادك' وضعفك من غير ما تخاف إنه يحكم عليك، أو يفضحك، أو يزهق منك.",
-    "english": "In modern psychology, they discovered that the biggest cause of mental and physical illness is 'suppression'. We suppress our feelings, suppress our fears, and wear a 'strength mask' all day in front of people. You say 'I'm fine' while collapsing inside. The problem is there's no one you can tell all your 'darkness' and weakness to without fearing they'll judge you, expose you, or get tired of you."
+    "arabic": "في أيام بنشيل فيها حاجات كتير ونقول 'أنا كويس'. وفي مشاعر صعب نقولها لأي حد. الدعاء مكان تقدر تقول فيه كل ده زي ما هو، وتعرف إن في حد سامعك.",
+    "english": "Some days we carry a lot and say 'I'm fine'. Some feelings are hard to say to anyone. Du'aa is a place where you can say all of it, exactly as it is, and know that you are heard.",
+    "ur": "کچھ دن ہم بہت کچھ اٹھائے پھرتے ہیں اور کہتے ہیں 'میں ٹھیک ہوں'۔ کچھ باتیں کسی سے کہنا مشکل ہوتا ہے۔ دعا ایسی جگہ ہے جہاں آپ سب کچھ جیسا ہے ویسا کہہ سکتے ہیں، اور جان سکتے ہیں کہ کوئی سن رہا ہے۔",
+    "fr": "Certains jours, nous portons beaucoup et nous disons : « Ça va. » Certains sentiments sont difficiles à dire à quelqu'un. La du'aa est un endroit où tu peux tout dire, tel quel, en sachant qu'on t'écoute.",
+    "es": "Hay días en que cargamos mucho y decimos «estoy bien». Hay sentimientos que cuesta contar a alguien. La du'a es un lugar donde puedes decirlo todo, tal como es, sabiendo que te escuchan."
   },
   "mainConcept": {
-    "arabic": "عشان كدة، 'الكتالوج' حطلك نظام تفريغ نفسي عبقري اسمه 'الدعاء'.\n\nالدعاء في ظاهره 'طلب حاجة'، لكن في باطنه هو 'عملية تفريغ للمشاعر'.",
-    "english": "That's why the 'Catalog' gave you a genius psychological discharge system called 'Du'aa'.\n\nDu'aa on the surface is 'asking for something', but at its core it's an 'emotional release process'."
+    "arabic": "الدعاء معناه إنك تنادي ربنا بكلامك إنت. ربنا عارف اللي في قلبك أصلاً. هو بيدعوك تتكلم لأن الكلام ممكن يريّح، ولأنه بيقرّبك منه.",
+    "english": "Du'aa means calling on Allah with your own words. Allah already knows what is in your heart. He invites you to speak because talking can bring relief, and because it brings you close to Him.",
+    "ur": "دعا کا مطلب ہے اپنے الفاظ میں اللہ کو پکارنا۔ اللہ آپ کے دل کی بات پہلے ہی جانتا ہے۔ وہ آپ کو بولنے کی دعوت اس لیے دیتا ہے کہ بات کہہ دینے سے سکون مل سکتا ہے، اور اس لیے کہ یہ آپ کو اس کے قریب کرتا ہے۔",
+    "fr": "La du'aa, c'est appeler Allah avec tes propres mots. Allah sait déjà ce qu'il y a dans ton cœur. Il t'invite à parler parce que parler peut soulager, et parce que cela te rapproche de Lui.",
+    "es": "La du'a es llamar a Allah con tus propias palabras. Allah ya sabe lo que hay en tu corazón. Te invita a hablar porque hablar puede aliviar, y porque te acerca a Él."
   },
   "sections": [
     {
-      "id": "therapist-who-knows",
+      "id": "he-is-near",
       "title": {
-        "arabic": "هو ربنا مش عارف أنا عايز إيه؟",
-        "english": "Doesn't Allah Already Know What I Want?"
+        "arabic": "هو قريب",
+        "english": "He Is Near",
+        "ur": "وہ قریب ہے",
+        "fr": "Il est proche",
+        "es": "Él está cerca"
       },
       "content": {
-        "arabic": "طبعاً عارف. (يعلم السر وأخفى). طيب ليه بيجبرني أطلب وأحكي وألح؟\n\nلأن 'أنت' اللي محتاج تتكلم.\n\nزي بالظبط لما تروح لدكتور نفسي شاطر. هو ممكن يكون فاهم مشكلتك من أول دقيقة، بس بيفضل ساكت ويقولك: 'كمل.. احكيلي كمان.. حاسس بإيه؟'\n\nهو عارف إن 'العلاج في الكلام'. خروج الكلام من صدرك لبره هو اللي بيحررك من ضغطه.",
-        "english": "Of course He knows. (He knows the secret and what is even more hidden). So why does He make me ask, talk, and persist?\n\nBecause 'you' are the one who needs to talk.\n\nExactly like when you visit a skilled therapist. They might understand your problem from the first minute, but they stay silent and say: 'Go on... tell me more... what are you feeling?'\n\nThey know that 'the cure is in the talking'. The words leaving your chest is what frees you from their pressure."
+        "arabic": "ربنا قال: 'وإذا سألك عبادي عني فإني قريب أجيب دعوة الداع إذا دعان.' مش محتاج ميعاد ولا مكان مخصوص ولا كلام متجهّز.",
+        "english": "Allah says: 'And when My servants ask you about Me: I am near. I answer the call of the one who calls on Me.' (Quran 2:186) You do not need an appointment, a special place or a prepared speech.",
+        "ur": "اللہ فرماتا ہے: 'اور جب میرے بندے آپ سے میرے بارے میں پوچھیں تو میں قریب ہوں۔ میں پکارنے والے کی پکار سنتا ہوں جب وہ مجھے پکارے۔' (قرآن 2:186) آپ کو کسی وقت، خاص جگہ یا تیار کی ہوئی تقریر کی ضرورت نہیں۔",
+        "fr": "Allah dit : « Et quand Mes serviteurs t'interrogent sur Moi : Je suis proche. J'exauce l'appel de celui qui M'appelle. » (Coran 2:186) Tu n'as besoin ni de rendez-vous, ni d'un lieu spécial, ni d'un discours préparé.",
+        "es": "Allah dice: «Y cuando Mis siervos te pregunten por Mí: Yo estoy cerca. Respondo a la llamada de quien Me llama». (Corán 2:186) No necesitas cita, ni un lugar especial, ni un discurso preparado."
       }
     },
     {
-      "id": "power-of-vulnerability",
+      "id": "be-honest",
       "title": {
-        "arabic": "قوة الضعف",
-        "english": "The Power of Vulnerability"
+        "arabic": "تقدر تكون صادق",
+        "english": "You Can Be Honest",
+        "ur": "آپ سچ بول سکتے ہیں",
+        "fr": "Tu peux parler franchement",
+        "es": "Puedes hablar con franqueza"
       },
       "content": {
-        "arabic": "الباحثة 'برينيه براون' قلبت الدنيا بمفهوم اسمه 'قوة الضعف'. بتقول إن قمة الشجاعة والصحة النفسية إنك تقدر تكون 'هش' وتعترف بضعفك واحتياجك.\n\nالدعاء هو المكان الوحيد الآمن اللي تقدر تمارس فيه الضعف ده.\n\nتقدر تعيط وتقول 'أنا خايف'.\nتقدر تقول 'أنا تعبت ومش قادر أكمل'.\nتقدر تعترف بذنوب 'مكسوف منها' وتقول 'أنا ضعفت قدام شهوتي'.\n\nفي اللحظة اللي بتنزل فيها دموعك، أو صوتك يتهز وأنت بتكلم ربنا، بيحصل تفاعل كيميائي في مخك.. هرمونات التوتر بتقل، وهرمونات الراحة بتزيد. بتحس إن فيه 'جبل' انزاح من على قلبك.",
-        "english": "Researcher Brené Brown turned the world upside down with a concept called 'The Power of Vulnerability'. She says the peak of courage and mental health is being able to be 'fragile' and admit your weakness and need.\n\nDu'aa is the only safe place where you can practise this vulnerability.\n\nYou can cry and say 'I'm scared'.\nYou can say 'I'm exhausted and can't go on'.\nYou can confess sins you're 'embarrassed about' and say 'I was weak before my desires'.\n\nThe moment your tears fall, or your voice trembles while talking to Allah, a chemical reaction happens in your brain... stress hormones decrease, and comfort hormones increase. You feel like a 'mountain' has been lifted off your heart."
+        "arabic": "تقدر تقول: تعبت. خفت. غلطت. الدنيا لخبطت معايا. مفيش قناع تلبسه قدام ربنا. ناس كتير بتلاقي إن مجرد تحويل الإحساس لكلام بيخليه أخف.",
+        "english": "You can say: I am worn out. I am afraid. I made a mistake. I do not know what to do. There is no mask to wear with Allah. Many people find that simply putting a feeling into words makes it feel lighter.",
+        "ur": "آپ کہہ سکتے ہیں: میری ہمت جواب دے گئی ہے۔ مجھے ڈر لگ رہا ہے۔ مجھ سے غلطی ہو گئی۔ مجھے سمجھ نہیں آ رہا کیا کروں۔ اللہ کے سامنے کوئی نقاب پہننے کی ضرورت نہیں۔ بہت سے لوگ محسوس کرتے ہیں کہ احساس کو الفاظ دینے سے وہ ہلکا لگنے لگتا ہے۔",
+        "fr": "Tu peux dire : je n'en peux plus. J'ai peur. J'ai fait une erreur. Je ne sais plus quoi faire. Il n'y a pas de masque à porter devant Allah. Beaucoup de gens trouvent que mettre un sentiment en mots le rend plus léger.",
+        "es": "Puedes decir: no tengo fuerzas. Tengo miedo. Me equivoqué. No sé qué hacer. No hay máscara que ponerse ante Allah. Mucha gente descubre que poner un sentimiento en palabras lo hace más ligero."
       }
     },
     {
-      "id": "speak-your-language",
+      "id": "any-words",
       "title": {
-        "arabic": "مش لازم سجع.. اتكلم لغتك",
-        "english": "No Need for Rhymes... Speak Your Language"
+        "arabic": "بأي لغة وبأي كلام",
+        "english": "Any Language, Any Words",
+        "ur": "کوئی بھی زبان، کوئی بھی الفاظ",
+        "fr": "Dans n'importe quelle langue, avec tes mots",
+        "es": "En cualquier idioma, con tus palabras"
       },
       "content": {
-        "arabic": "أكبر غلطة بنعملها إننا فاكرين الدعاء لازم يكون باللغة العربية الفصحى ومسجوع زي شيوخ الحرم.\n\nربنا رب القلوب، مش رب القواميس.\n\nسيدنا موسى لما كان خايف ووحيد، دعا بجملة بسيطة جداً: (رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ). يعني: 'يا رب أنا محتاج أي حاجة حلوة منك'.\n\nادعي بلهجتك، بوجعك، بتلقائيتك. قول: 'يا رب دبرها عشان تعبت'، دي عند ربنا ممكن تكون أعظم من قصيدة شعر، لأنها طالعة من 'اضطرار'.",
-        "english": "The biggest mistake we make is thinking du'aa must be in classical Arabic and rhyming like the imams of the Holy Mosque.\n\nAllah is the Lord of hearts, not the Lord of dictionaries.\n\nProphet Musa when he was scared and alone, supplicated with a very simple sentence: (My Lord, indeed I am, for whatever good You would send down to me, in need). Meaning: 'O Lord, I need anything good from You'.\n\nSupplicate in your dialect, with your pain, with your spontaneity. Say: 'O Lord, sort it out because I'm exhausted' — this to Allah could be greater than a poem, because it comes from 'desperation'."
+        "arabic": "الدعاء مش محتاج عربي فخم ولا سجع. ربنا بيبص على القلب. لما سيدنا موسى عليه السلام كان لوحده ومحتاج، قال جملة قصيرة بس: 'رب إني لما أنزلت إلي من خير فقير.' اتكلم بلغتك وبكلامك إنت.",
+        "english": "Du'aa does not need fancy Arabic or rhymes. Allah looks at the heart. When Prophet Musa (peace be upon him) was alone and in need, he said just one short sentence: 'My Lord, I am in need of whatever good You send down to me.' (Quran 28:24) Speak in your own language, in your own words.",
+        "ur": "دعا کے لیے مشکل عربی یا قافیے کی ضرورت نہیں۔ اللہ دل کو دیکھتا ہے۔ جب حضرت موسیٰ علیہ السلام اکیلے اور ضرورت مند تھے تو انہوں نے بس ایک چھوٹا سا جملہ کہا: 'اے میرے رب، جو بھلائی بھی تو مجھ پر اتارے میں اس کا محتاج ہوں۔' (قرآن 28:24) اپنی زبان میں، اپنے الفاظ میں بات کریں۔",
+        "fr": "La du'aa n'a pas besoin d'un arabe soutenu ni de belles rimes. Allah regarde le cœur. Quand le Prophète Moussa (paix sur lui) était seul et dans le besoin, il a dit une seule phrase courte : « Mon Seigneur, j'ai besoin de tout bien que Tu fais descendre vers moi. » (Coran 28:24) Parle dans ta langue, avec tes mots.",
+        "es": "La du'a no necesita un árabe elaborado ni rimas. Allah mira el corazón. Cuando el profeta Musa (la paz sea con él) estaba solo y necesitado, dijo una sola frase corta: «Señor mío, yo necesito cualquier bien que Tú me envíes». (Corán 28:24) Habla en tu idioma, con tus palabras."
       }
     },
     {
-      "id": "duaa-is-the-call",
+      "id": "asking-is-gift",
       "title": {
-        "arabic": "الدعاء هو 'المكالمة' نفسها",
-        "english": "Du'aa IS the Call Itself"
+        "arabic": "الدعاء نفسه راحة",
+        "english": "Turning to Allah Is a Comfort",
+        "ur": "اللہ کی طرف رجوع خود ایک سکون ہے",
+        "fr": "Se tourner vers Allah est déjà un réconfort",
+        "es": "Volverte hacia Allah ya es un consuelo"
       },
       "content": {
-        "arabic": "الدعاء مش بس 'أوردر' بتطلبه وتستنى التوصيل.\n\nالدعاء هو 'المكالمة' نفسها.\n\nراحتك النفسية مش في تحقيق الطلب بس، راحتك في إنك لقيت 'ركن شديد' ترمي عليه حمولك وأنت مطمن إنه سمعك وفهمك وحاسس بيك.",
-        "english": "Du'aa isn't just an 'order' you place and wait for delivery.\n\nDu'aa IS the call itself.\n\nYour psychological relief isn't only in the request being fulfilled — your relief is in finding a 'strong corner' to throw your burdens on, knowing He heard you, understood you, and feels for you."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "therapist-session",
-      "title": {
-        "arabic": "جلسة الدكتور النفسي",
-        "english": "Therapist Session"
-      },
-      "description": {
-        "arabic": "الدكتور النفسي الشاطر ممكن يفهم مشكلتك من أول دقيقة، بس بيسيبك تتكلم لأن 'العلاج في الكلام'.",
-        "english": "A skilled therapist might understand your problem from minute one, but lets you talk because 'the cure is in the talking'."
-      },
-      "example": {
-        "arabic": "ربنا عارف كل حاجة، بس بيجبرك تدعي عشان 'أنت' اللي محتاج تتكلم. خروج الكلام من صدرك هو اللي بيحررك.",
-        "english": "Allah knows everything, but makes you supplicate because 'you' need to talk. Words leaving your chest is what frees you."
-      }
-    },
-    {
-      "id": "strength-mask",
-      "title": {
-        "arabic": "قناع القوة",
-        "english": "Strength Mask"
-      },
-      "description": {
-        "arabic": "طول اليوم بنلبس 'قناع القوة' قدام الناس. بنقول 'أنا تمام' وإحنا من جوانا بننهار.",
-        "english": "All day we wear a 'strength mask' in front of people. We say 'I'm fine' while collapsing inside."
-      },
-      "example": {
-        "arabic": "الدعاء هو المكان الوحيد الآمن اللي تقدر تشيل فيه القناع وتكون 'هش' من غير ما حد يحكم عليك.",
-        "english": "Du'aa is the only safe place where you can remove the mask and be 'fragile' without anyone judging you."
-      }
-    },
-    {
-      "id": "order-vs-call",
-      "title": {
-        "arabic": "أوردر ولا مكالمة؟",
-        "english": "Order or Call?"
-      },
-      "description": {
-        "arabic": "الدعاء مش 'أوردر' بتطلبه وتستنى التوصيل. الدعاء هو 'المكالمة' نفسها.",
-        "english": "Du'aa isn't an 'order' you place and wait for delivery. Du'aa IS the call itself."
-      },
-      "example": {
-        "arabic": "راحتك مش في تحقيق الطلب بس. راحتك في إنك لقيت 'ركن شديد' ترمي عليه حمولك وأنت مطمن.",
-        "english": "Your relief isn't only in the request being fulfilled. It's in finding a 'strong corner' to throw your burdens on with peace."
+        "arabic": "الدعاء مش بس طلب مستني رد. مجرد إنك تلجأ لربنا راحة، لأنك مبقتش شايل لوحدك. وربنا عارف إيه الأحسن لك، والثقة فيه بتجيب هدوء.",
+        "english": "Du'aa is not only a request waiting for an answer. Simply turning to Allah is a comfort: you are no longer carrying it alone. Allah knows what is best for you, and trusting Him brings calm.",
+        "ur": "دعا صرف جواب کا انتظار کرنے والی درخواست نہیں۔ اللہ کی طرف رجوع کرنا ہی سکون ہے: اب آپ اکیلے بوجھ نہیں اٹھا رہے۔ اللہ جانتا ہے کہ آپ کے لیے کیا بہتر ہے، اور اس پر بھروسا سکون لاتا ہے۔",
+        "fr": "La du'aa n'est pas seulement une demande qui attend une réponse. Se tourner vers Allah est déjà un réconfort : tu ne portes plus cela tout seul. Allah sait ce qui est le mieux pour toi, et Lui faire confiance apporte le calme.",
+        "es": "La du'a no es solo una petición que espera respuesta. Volverte hacia Allah ya es un consuelo: ya no lo cargas a solas. Allah sabe lo que es mejor para ti, y confiar en Él trae calma."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "أكبر سبب للأمراض النفسية هو 'الكبت' - الدعاء هو نظام التفريغ النفسي الإلهي",
-      "english": "The biggest cause of mental illness is 'suppression' — du'aa is the divine psychological discharge system"
+      "arabic": "ربنا قريب وبيسمع",
+      "english": "Allah is near and listens",
+      "ur": "اللہ قریب ہے اور سنتا ہے",
+      "fr": "Allah est proche et écoute",
+      "es": "Allah está cerca y escucha"
     },
     {
-      "arabic": "ربنا عارف كل حاجة بس بيجبرك تتكلم عشان 'أنت' اللي محتاج تتكلم - العلاج في الكلام",
-      "english": "Allah knows everything but makes you talk because 'you' need to talk — the cure is in the talking"
+      "arabic": "تقدر تكون صادق وبأي لغة",
+      "english": "You can be honest, in any language",
+      "ur": "آپ سچ بول سکتے ہیں، کسی بھی زبان میں",
+      "fr": "Tu peux parler sincèrement, dans n'importe quelle langue",
+      "es": "Puedes hablar con sinceridad, en cualquier idioma"
     },
     {
-      "arabic": "قوة الضعف: قمة الشجاعة إنك تكون 'هش' وتعترف بضعفك - الدعاء هو المكان الآمن الوحيد لده",
-      "english": "Power of vulnerability: peak courage is being 'fragile' and admitting weakness — du'aa is the only safe place for this"
-    },
-    {
-      "arabic": "لما دموعك تنزل وأنت بتكلم ربنا، هرمونات التوتر بتقل وهرمونات الراحة بتزيد",
-      "english": "When tears fall while talking to Allah, stress hormones decrease and comfort hormones increase"
-    },
-    {
-      "arabic": "ربنا رب القلوب مش رب القواميس - ادعي بلهجتك وبوجعك وبتلقائيتك",
-      "english": "Allah is Lord of hearts not Lord of dictionaries — supplicate in your dialect, with your pain, with your spontaneity"
-    },
-    {
-      "arabic": "سيدنا موسى دعا بجملة بسيطة وهو خايف ووحيد - مش لازم سجع ولا فصحى",
-      "english": "Prophet Musa supplicated with a simple sentence while scared and alone — no need for rhymes or classical Arabic"
-    },
-    {
-      "arabic": "الدعاء هو 'المكالمة' نفسها - راحتك في إنك لقيت 'ركن شديد' ترمي عليه حمولك",
-      "english": "Du'aa IS the call itself — your relief is in finding a 'strong corner' to throw your burdens on"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "venting-session",
-      "title": {
-        "arabic": "جلسة فضفضة",
-        "english": "Venting Session"
-      },
-      "action": {
-        "arabic": "قبل ما تنام، أو في سجودك، أو وأنت سايق لوحدك.. اتكلم مع ربنا لمدة 3 دقايق بصوت مسموع (هامس).",
-        "english": "Before sleeping, in your prostration, or while driving alone... talk to Allah for 3 minutes in an audible voice (whispering)."
-      },
-      "benefit": {
-        "arabic": "الكلام المسموع بيفعّل مناطق مختلفة في المخ وبيعمل تفريغ أعمق من الكلام الداخلي",
-        "english": "Audible speech activates different brain regions and creates deeper discharge than internal speech"
-      }
-    },
-    {
-      "id": "complain-dont-request",
-      "title": {
-        "arabic": "اشكي مش اطلب",
-        "english": "Complain, Don't Request"
-      },
-      "action": {
-        "arabic": "ما تطلبش فلوس ولا شغل دلوقتي.. اشكي بس. قوله: 'يا رب، أنا مضغوط من كذا.. وفلان وجعني بكلمة.. وأنا خايف من بكرة عشان كذا.. ونفسي أبطل الذنب الفلاني بس بضعف..'",
-        "english": "Don't ask for money or work right now... just complain. Tell Him: 'O Lord, I'm pressured by such... someone hurt me with a word... I'm scared of tomorrow because of such... I want to stop this sin but I'm weak...'"
-      },
-      "benefit": {
-        "arabic": "الشكوى لله بتفرغ الكبت وبتحولك من 'حامل الحمل لوحدك' لـ 'مسلّم الملف للقادر'",
-        "english": "Complaining to Allah discharges suppression and transforms you from 'carrying the burden alone' to 'handing the file to the Capable'"
-      }
-    },
-    {
-      "id": "empty-the-bag",
-      "title": {
-        "arabic": "فضّي الكيس",
-        "english": "Empty the Bag"
-      },
-      "action": {
-        "arabic": "فضّي 'الكيس' اللي جواك كله. طلع كل الزبالة النفسية بره. واختم بكلمة واحدة: 'تولّني فيمن توليت'. يعني يا رب أنا سلمتك الملف بالكامل، اتصرف أنت فيه بحكمتك ورحمتك.",
-        "english": "Empty the 'bag' inside you completely. Get all the psychological rubbish out. And close with one phrase: 'Take charge of me amongst those You take charge of'. Meaning: O Lord, I've handed You the entire file, handle it with Your wisdom and mercy."
-      },
-      "benefit": {
-        "arabic": "نام النهاردة وأنت 'خفيف'، وشوف هتصحى بكرة عامل إزاي",
-        "english": "Sleep tonight feeling 'light', and see how you wake up tomorrow"
-      }
+      "arabic": "اللجوء لربنا راحة في حد ذاته",
+      "english": "Turning to Allah is a comfort in itself",
+      "ur": "اللہ کی طرف رجوع خود سکون ہے",
+      "fr": "Se tourner vers Allah est un réconfort en soi",
+      "es": "Volverte hacia Allah es un consuelo en sí mismo"
     }
   ],
   "dailyAction": {
-    "arabic": "النهاردة مش هندعي بدعاء محفوظ. النهاردة هنعمل جلسة 'فضفضة'.\n\nالتحدي: قبل ما تنام، أو في سجودك، أو وأنت سايق لوحدك.. اتكلم مع ربنا لمدة 3 دقايق بصوت مسموع (هامس).\n\n• ما تطلبش فلوس ولا شغل دلوقتي.. اشكي بس. قوله: 'يا رب، أنا مضغوط من كذا.. وفلان وجعني بكلمة.. وأنا خايف من بكرة عشان كذا.. ونفسي أبطل الذنب الفلاني بس بضعف..'\n\n• فضّي 'الكيس' اللي جواك كله. طلع كل الزبالة النفسية بره.\n\n• واختم بكلمة واحدة: 'تولّني فيمن توليت'. يعني يا رب أنا سلمتك الملف بالكامل، اتصرف أنت فيه بحكمتك ورحمتك.\n\nنام النهاردة وأنت 'خفيف'، وشوف هتصحى بكرة عامل إزاي.",
-    "english": "Today we won't supplicate with a memorised du'aa. Today we'll have a 'venting session'.\n\nThe challenge: Before sleeping, in your prostration, or while driving alone... talk to Allah for 3 minutes in an audible voice (whispering).\n\n• Don't ask for money or work right now... just complain. Tell Him: 'O Lord, I'm pressured by such... someone hurt me with a word... I'm scared of tomorrow because of such... I want to stop this sin but I'm weak...'\n\n• Empty the 'bag' inside you completely. Get all the psychological rubbish out.\n\n• Close with one phrase: 'Take charge of me amongst those You take charge of'. Meaning: O Lord, I've handed You the entire file, handle it with Your wisdom and mercy.\n\nSleep tonight feeling 'light', and see how you wake up tomorrow."
+    "arabic": "الليلة قبل النوم، خد ٣ دقايق هادية. بكلامك إنت، احكي لربنا يومك كان عامل إزاي: إيه كان صعب، وإيه شاكر عليه، وإيه نفسك فيه. من غير كلام كبير. ولو في قلق تقيل قوي، اتكلم كمان مع حد تثق فيه أو مع دكتور.",
+    "english": "Tonight, before sleep, take three quiet minutes. In your own words, tell Allah how your day was: what was hard, what you are thankful for, what you hope for. No fancy words needed. If a worry feels very heavy, please also talk to someone you trust, or to a doctor.",
+    "ur": "آج رات سونے سے پہلے تین منٹ خاموشی سے نکالیں۔ اپنے الفاظ میں اللہ کو بتائیں کہ آپ کا دن کیسا گزرا: کیا مشکل تھا، کس بات کا شکر ہے، کس بات کی امید ہے۔ بڑے الفاظ کی ضرورت نہیں۔ اگر کوئی فکر بہت بھاری لگے تو کسی بھروسے مند شخص یا ڈاکٹر سے بھی بات کریں۔",
+    "fr": "Ce soir, avant de dormir, prends trois minutes de calme. Avec tes propres mots, raconte à Allah comment s'est passée ta journée : ce qui était difficile, ce pour quoi tu remercies, ce que tu espères. Pas besoin de grands mots. Si une inquiétude te semble très lourde, parles-en aussi à une personne de confiance ou à un médecin.",
+    "es": "Esta noche, antes de dormir, tómate tres minutos de calma. Con tus propias palabras, cuéntale a Allah cómo fue tu día: qué fue difícil, qué agradeces, qué esperas. No hacen falta palabras grandes. Si una preocupación te pesa mucho, habla también con alguien de confianza o con un médico."
   },
   "conclusion": {
-    "arabic": "الخلاصة: الدعاء مش بس 'أوردر' بتطلبه وتستنى التوصيل. الدعاء هو 'المكالمة' نفسها. راحتك النفسية مش في تحقيق الطلب بس، راحتك في إنك لقيت 'ركن شديد' ترمي عليه حمولك وأنت مطمن إنه سمعك وفهمك وحاسس بيك.",
-    "english": "Conclusion: Du'aa isn't just an 'order' you place and wait for delivery. Du'aa IS the call itself. Your psychological relief isn't only in the request being fulfilled — your relief is in finding a 'strong corner' to throw your burdens on, knowing He heard you, understood you, and feels for you."
+    "arabic": "مش محتاج ميعاد عشان يسمعوك. ربنا قريب، وكلامك إنت كفاية.",
+    "english": "You never need an appointment to be heard. Allah is near, and your own words are enough.",
+    "ur": "سنے جانے کے لیے کسی وقت کی ضرورت نہیں۔ اللہ قریب ہے، اور آپ کے اپنے الفاظ کافی ہیں۔",
+    "fr": "Tu n'as jamais besoin de rendez-vous pour qu'on t'écoute. Allah est proche, et tes propres mots suffisent.",
+    "es": "Nunca necesitas cita para que te escuchen. Allah está cerca, y tus propias palabras bastan."
   },
   "prevEntry": "day-13-khushoo-mindfulness",
   "nextEntry": "day-15-fasting-willpower"

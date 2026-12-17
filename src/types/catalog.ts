@@ -49,7 +49,7 @@ export interface CatalogPractical {
 export type CatalogTheme = 'default' | 'gentle';
 
 /** Which hand-built SVG illustration a 'gentle' entry shows in its hero. */
-export type CatalogIllustration = 'welcome' | 'seed' | 'roots' | 'branch' | 'pillars' | 'kite' | 'path' | 'boat' | 'fountain' | 'oasis' | 'sunpath' | 'rug' | 'book';
+export type CatalogIllustration = 'welcome' | 'seed' | 'roots' | 'branch' | 'pillars' | 'kite' | 'path' | 'boat' | 'fountain' | 'oasis' | 'sunpath' | 'rug' | 'book' | 'pond' | 'lantern' | 'dates';
 
 export interface CatalogEntry {
   id: string;

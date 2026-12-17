@@ -2,228 +2,170 @@
   "id": "day-13-khushoo-mindfulness",
   "slug": "day-13-khushoo-mindfulness",
   "day": 13,
+  "theme": "gentle",
+  "illustration": "pond",
   "title": {
-    "arabic": "ليه أول ما بقول 'الله أكبر' بفتكر كل حاجة؟",
-    "english": "Why Do I Remember Everything the Moment I Say 'Allahu Akbar'?"
+    "arabic": "ليه دماغي بتروح في حتة تانية أول ما أبدأ أصلي؟",
+    "english": "Why Does My Mind Wander the Moment I Start to Pray?",
+    "ur": "نماز شروع کرتے ہی میرا دھیان کہیں اور کیوں چلا جاتا ہے؟",
+    "fr": "Pourquoi mon esprit s'égare-t-il dès que je commence à prier ?",
+    "es": "¿Por qué mi mente se va a otro sitio en cuanto empiezo a rezar?"
   },
   "subtitle": {
-    "arabic": "الخشوع - اليقظة الذهنية الإسلامية",
-    "english": "Khushoo - Islamic Mindfulness"
+    "arabic": "الخشوع إنك تكون حاضر بقلبك",
+    "english": "Khushoo is a heart that is here",
+    "ur": "خشوع کا مطلب ہے دل کا حاضر ہونا",
+    "fr": "Le khouchou, c'est un cœur qui est là",
+    "es": "El khushu es un corazón que está presente"
   },
   "metadata": {
     "day": 13,
     "type": "concept",
-    "readTime": 11,
+    "readTime": 5,
     "tags": [
-      { "arabic": "الخشوع", "english": "khushoo" },
-      { "arabic": "اليقظة-الذهنية", "english": "mindfulness" },
-      { "arabic": "التركيز", "english": "focus" },
-      { "arabic": "الانتباه", "english": "attention" },
-      { "arabic": "التشتت", "english": "distraction" },
-      { "arabic": "الطيار-الآلي", "english": "autopilot" },
-      { "arabic": "اللحظة-الحالية", "english": "present-moment" }
+      {
+        "arabic": "الخشوع",
+        "english": "khushoo",
+        "ur": "خشوع",
+        "fr": "khouchou",
+        "es": "khushu"
+      },
+      {
+        "arabic": "الحضور",
+        "english": "presence",
+        "ur": "حضورِ قلب",
+        "fr": "présence",
+        "es": "presencia"
+      },
+      {
+        "arabic": "الرحمة بالنفس",
+        "english": "self-kindness",
+        "ur": "اپنے ساتھ نرمی",
+        "fr": "douceur envers soi",
+        "es": "amabilidad contigo"
+      }
     ]
   },
   "hook": {
-    "arabic": "خلينا نعترف بحقيقة كلنا بنمر بيها: أنت ممكن تبقى مركز جداً وأنت بتتفرج على فيلم، أو بتلعب بلايستيشن، أو بتسكرول على تيك توك.. بس أول ما تقف على السجادة وتقول 'الله أكبر'، فجأة دماغك بتفتح مليون ملف! تفتكر الإيميل اللي مبعتوش، والكلمة اللي ضايقتك من زميلك من 3 سنين، ومكان الحاجة اللي كنت مضيعها.",
-    "english": "Let's admit a truth we all go through: you can be fully focused watching a film, playing PlayStation, or scrolling TikTok... but the moment you stand on the prayer mat and say 'Allahu Akbar', suddenly your brain opens a million files! You remember the email you didn't send, the comment that upset you from a colleague 3 years ago, and where that thing you lost is."
+    "arabic": "بتقف تصلي، وفجأة دماغك فاكرة كل حاجة: رسالة نسيت تبعتها، قايمة مشتريات، كلام حصل الأسبوع اللي فات. لو ده بيحصل معاك، إنت في صحبة كبيرة. تقريباً كل الناس دماغها بتروح وتيجي.",
+    "english": "You stand to pray and suddenly your mind remembers everything: a message you forgot to send, a shopping list, a conversation from last week. If this happens to you, you are in very good company. Almost everyone's mind wanders.",
+    "ur": "آپ نماز کے لیے کھڑے ہوتے ہیں اور اچانک ذہن میں سب کچھ یاد آنے لگتا ہے: کوئی بھیجنے سے رہ جانے والا پیغام، خریداری کی فہرست، پچھلے ہفتے کی کوئی بات۔ اگر آپ کے ساتھ ایسا ہوتا ہے تو آپ اکیلے نہیں ہیں۔ تقریباً ہر کسی کا دھیان بھٹکتا ہے۔",
+    "fr": "Tu te mets debout pour prier et, tout d'un coup, ton esprit se souvient de tout : un message oublié, une liste de courses, une conversation de la semaine dernière. Si cela t'arrive, tu es en très bonne compagnie. Presque tout le monde a l'esprit qui s'égare.",
+    "es": "Te pones de pie para rezar y, de repente, tu mente se acuerda de todo: un mensaje que olvidaste enviar, una lista de la compra, una conversación de la semana pasada. Si te pasa, estás en muy buena compañía. A casi todo el mundo se le va la mente."
   },
   "mainConcept": {
-    "arabic": "ولما بتخلص صلاة بتحس بـ 'الذنب' وتقول لنفسك: 'أنا صلاتي دي أكيد ماتقبلتش، أنا منافق ومبخشعش!'\n\nأول حاجة لازم تعرفها من 'الكتالوج': أنت مش منافق.. أنت بس 'عضلة التركيز' بتاعتك ضعيفة.\n\nإحنا عايشين في عصر مصمم إنه 'يسرق انتباهك'. مخك متبرمج على فيديوهات الـ 15 ثانية، والإشعارات اللي مابتقفش. طبيعي جداً إنك لما تقف في هدوء تام لمدة 5 دقايق، مخك يجيله حالة أعراض انسحاب، ويبدأ يرميلك أفكار عشوائية عشان يكسر الهدوء ده.",
-    "english": "And when you finish prayer you feel 'guilt' and tell yourself: 'My prayer surely wasn't accepted, I'm a hypocrite who can't focus!'\n\nFirst thing you need to know from the 'Catalog': you're not a hypocrite... your 'focus muscle' is just weak.\n\nWe live in an era designed to 'steal your attention'. Your brain is programmed for 15-second videos and non-stop notifications. It's completely natural that when you stand in total silence for 5 minutes, your brain gets withdrawal symptoms and starts throwing random thoughts to break that calm."
+    "arabic": "الخشوع معناه إنك تكون حاضر في الصلاة بقلبك وعقلك، على قد ما تقدر. مش معناه تركيز كامل، ومش معناه دموع. وإن دماغك تروح مش معناه إن صلاتك باظت. ربنا عارف إنك بتحاول.",
+    "english": "Khushoo means being present in prayer with your heart and mind, as much as you can. It does not mean perfect focus, and it does not mean tears. A wandering mind does not mean your prayer is spoiled. Allah knows you are trying.",
+    "ur": "خشوع کا مطلب ہے نماز میں اپنے دل اور ذہن کے ساتھ حاضر ہونا، جتنا آپ سے ہو سکے۔ اس کا مطلب پورا دھیان نہیں، اور رونا بھی نہیں۔ دھیان بھٹکنے کا مطلب یہ نہیں کہ آپ کی نماز خراب ہو گئی۔ اللہ جانتا ہے کہ آپ کوشش کر رہے ہیں۔",
+    "fr": "Le khouchou, c'est être présent dans la prière avec son cœur et son esprit, autant que tu le peux. Ce n'est pas une concentration parfaite, et ce ne sont pas des larmes. Un esprit qui s'égare ne veut pas dire que ta prière est gâchée. Allah sait que tu essaies.",
+    "es": "El khushu es estar presente en la oración con el corazón y la mente, tanto como puedas. No significa concentración perfecta, ni significa lágrimas. Que la mente se vaya no quiere decir que tu oración esté estropeada. Allah sabe que lo estás intentando."
   },
   "sections": [
     {
-      "id": "mindfulness-1400-years",
+      "id": "wandering-is-normal",
       "title": {
-        "arabic": "اليقظة الذهنية من 1400 سنة",
-        "english": "Mindfulness from 1400 Years Ago"
+        "arabic": "عقل بيتحرك ويروح ويجي",
+        "english": "A Mind That Wanders",
+        "ur": "بھٹکتا ہوا ذہن",
+        "fr": "Un esprit qui vagabonde",
+        "es": "Una mente que divaga"
       },
       "content": {
-        "arabic": "دكاترة علم النفس بقوا يوصفوا للناس علاج اسمه 'اليقظة الذهنية'. يعني إيه؟ يعني تدرب دماغك إنه يعيش في اللحظة الحالية، لأن الاكتئاب بييجي من التفكير في الماضي، والقلق بييجي من التفكير في المستقبل. الراحة كلها في 'الآن'.\n\n'المصمم' العظيم سبق علم النفس بـ 1400 سنة، وحطلك تمرين يقظة ذهنية إجباري 5 مرات في اليوم.. اسمه 'الخشوع'.",
-        "english": "Psychologists have started prescribing people a treatment called 'Mindfulness'. What does it mean? It means training your brain to live in the present moment, because depression comes from thinking about the past, and anxiety comes from thinking about the future. All peace is in 'the now'.\n\nThe great 'Designer' preceded psychology by 1400 years, and set you a mandatory mindfulness exercise 5 times a day... called 'Khushoo'."
+        "arabic": "أيامنا مليانة دوشة: رسايل وفيديوهات وخطط. ولما نقف ساكتين أخيراً، العقل بيفضل يجري شوية. ده طبيعي. زي البركة بعد ما حجر يقع فيها: الميّه محتاجة وقت صغير عشان تهدى.",
+        "english": "Our days are full of noise: messages, videos, plans. When we finally stand still, the mind keeps running for a while. That is natural. It is like a pond after a stone has fallen in: the water needs a little time to settle.",
+        "ur": "ہمارے دن شور سے بھرے ہوتے ہیں: پیغامات، ویڈیوز، منصوبے۔ جب ہم آخر کار خاموشی سے کھڑے ہوتے ہیں تو ذہن کچھ دیر دوڑتا رہتا ہے۔ یہ بالکل فطری ہے۔ جیسے تالاب میں پتھر گرنے کے بعد پانی کو ٹھہرنے میں تھوڑا وقت لگتا ہے۔",
+        "fr": "Nos journées sont pleines de bruit : messages, vidéos, projets. Quand nous nous tenons enfin immobiles, l'esprit continue de courir un moment. C'est naturel. C'est comme un étang après la chute d'une pierre : l'eau a besoin d'un peu de temps pour se calmer.",
+        "es": "Nuestros días están llenos de ruido: mensajes, vídeos, planes. Cuando por fin nos quedamos quietos, la mente sigue corriendo un rato. Es natural. Es como un estanque después de que cae una piedra: el agua necesita un poco de tiempo para calmarse."
       }
     },
     {
-      "id": "khushoo-not-crying",
+      "id": "not-crying",
       "title": {
-        "arabic": "تصحيح المفهوم: الخشوع مش 'عياط'",
-        "english": "Correcting the Concept: Khushoo Isn't 'Crying'"
+        "arabic": "الخشوع مش بكاء",
+        "english": "Khushoo Is Not Crying",
+        "ur": "خشوع کا مطلب رونا نہیں",
+        "fr": "Le khouchou, ce n'est pas pleurer",
+        "es": "El khushu no es llorar"
       },
       "content": {
-        "arabic": "أكبر فخ وقعنا فيه إننا ربطنا الخشوع بالدموع والانهيار. فلو ما عيطتش، تحس إنك ما خشعتش.\n\nالحقيقة إن الخشوع في الكتالوج هو 'حضور القلب والعقل في اللحظة الحالية'.",
-        "english": "The biggest trap we fell into is linking khushoo with tears and emotional breakdown. So if you didn't cry, you feel you didn't achieve khushoo.\n\nThe truth is that khushoo in the catalog is 'presence of heart and mind in the current moment'."
+        "arabic": "في ناس بتبكي في الصلاة وفي ناس عمرها ما بكت. ولا ده ولا ده علامة على صلاة أحسن أو أضعف. ربنا قال: 'قد أفلح المؤمنون. الذين هم في صلاتهم خاشعون.' الخشوع هو الحضور واللين، مش الكمال.",
+        "english": "Some people cry in prayer and some never do. Neither means a better or worse prayer. Allah says: 'Successful indeed are the believers: those who are humble in their prayer.' (Quran 23:1-2) Being humble means being present and gentle, not perfect.",
+        "ur": "کچھ لوگ نماز میں روتے ہیں اور کچھ کبھی نہیں روتے۔ ان میں سے کوئی بات بہتر یا کمزور نماز کی نشانی نہیں۔ اللہ فرماتا ہے: 'یقیناً کامیاب ہو گئے ایمان والے، جو اپنی نماز میں عاجزی اختیار کرتے ہیں۔' (قرآن 23:1-2) عاجزی کا مطلب ہے حاضر اور نرم ہونا، کامل ہونا نہیں۔",
+        "fr": "Certaines personnes pleurent pendant la prière, d'autres jamais. Aucun des deux cas ne dit si la prière est meilleure ou moins bonne. Allah dit : « Bienheureux sont les croyants, ceux qui sont humbles dans leur prière. » (Coran 23:1-2) Être humble, c'est être présent et doux, pas parfait.",
+        "es": "Algunas personas lloran en la oración y otras nunca lo hacen. Ninguna de las dos cosas dice que la oración sea mejor o peor. Allah dice: «Han triunfado los creyentes, los que son humildes en su oración». (Corán 23:1-2) Ser humilde es estar presente y con ternura, no ser perfecto."
       }
     },
     {
-      "id": "what-to-do-when-distracted",
+      "id": "come-back-gently",
       "title": {
-        "arabic": "طيب أعمل إيه لما أسرح؟",
-        "english": "So What Do I Do When I Drift?"
+        "arabic": "ارجع بهدوء",
+        "english": "Come Back Gently",
+        "ur": "نرمی سے لوٹ آئیں",
+        "fr": "Reviens doucement",
+        "es": "Vuelve con suavidad"
       },
       "content": {
-        "arabic": "في التأمل، بيقولك لما فكرة تسحبك، ماتتخانقش معاها، بس 'أدرك إنك سرحت، واسحب انتباهك بهدوء ورجعه لتنفسك'.\n\nفي الصلاة، نفس القاعدة: الشيطان أو عقلك الباطن هيرميلك فكرة..\n\n'الخشوع مش إنك ماتسرحش أبداً (ده مستحيل على البشر)، الخشوع هو إنك كل ما تسرح، تدرك ده، وتسحب انتباهك ترجعه لربنا تاني'.\n\nكل مرة بتسحب فيها تركيزك وترجعه للصلاة، أنت كأنك بتعمل عدة في الجيم.. أنت بتقوي عضلة التركيز بتاعتك، وربنا بيأجرك على 'المجاهدة' دي أكتر من اللي بيصلي وهو سرحان ومستسلم.",
-        "english": "In meditation, they tell you when a thought pulls you, don't fight it, just 'realise you drifted, and gently pull your attention back to your breathing'.\n\nIn prayer, same rule: the devil or your subconscious will throw you a thought...\n\n'Khushoo isn't never drifting (that's impossible for humans), khushoo is that every time you drift, you realise it, and pull your attention back to your Lord again'.\n\nEvery time you pull your focus back to prayer, it's like doing a rep at the gym... you're strengthening your focus muscle, and Allah rewards you for this 'struggle' more than someone who prays while drifting and surrendering to it."
+        "arabic": "لما تاخد بالك إن دماغك راحت حتة تانية، اللحظة دي نفسها هي الحاجة الحلوة. ابتسم لو تحب، وارجع للكلمات بهدوء. كل مرة بترجع فيها، بتتدرب إنك تكون حاضر. حتى رجعة واحدة لطيفة مجهود حقيقي، وربنا شايفه.",
+        "english": "When you notice your mind has gone somewhere else, that moment of noticing is the good part. Smile, if you like, and bring your attention back to the words. Each time you come back, you are practising being present. Even one gentle return is a real effort, and Allah sees it.",
+        "ur": "جب آپ محسوس کریں کہ دھیان کہیں اور چلا گیا ہے تو یہی احساس سب سے اچھی بات ہے۔ چاہیں تو مسکرا دیں اور نرمی سے الفاظ کی طرف لوٹ آئیں۔ ہر بار لوٹنا حاضر رہنے کی مشق ہے۔ ایک نرم سی واپسی بھی سچی کوشش ہے، اور اللہ اسے دیکھتا ہے۔",
+        "fr": "Quand tu remarques que ton esprit est parti ailleurs, ce moment où tu t'en rends compte est la bonne partie. Souris, si tu veux, et ramène ton attention vers les mots. Chaque fois que tu reviens, tu t'entraînes à être présent. Même un seul retour tout doux est un vrai effort, et Allah le voit.",
+        "es": "Cuando notas que tu mente se ha ido a otro sitio, ese momento de darte cuenta es la parte buena. Sonríe, si quieres, y devuelve tu atención a las palabras. Cada vez que vuelves, estás practicando estar presente. Incluso un solo regreso suave es un esfuerzo real, y Allah lo ve."
       }
     },
     {
-      "id": "breaking-autopilot",
+      "id": "little-newness",
       "title": {
-        "arabic": "السر في كسر الطيار الآلي",
-        "english": "The Secret in Breaking Autopilot"
+        "arabic": "شوية جديد بيساعد",
+        "english": "A Little Newness Helps",
+        "ur": "تھوڑی سی نئی بات مدد دیتی ہے",
+        "fr": "Un peu de nouveauté aide",
+        "es": "Un poco de novedad ayuda"
       },
       "content": {
-        "arabic": "مخك بيسرح لسبب بيولوجي بسيط: أنت بتقرأ 'قل هو الله أحد' في كل ركعة من وأنت عندك 5 سنين! مخك حفظها لدرجة إنه بيشغلها على الطيار الآلي، وبيقول لنفسه: 'أنا حافظ دي، خليني أنا أفكر في الشغل لحد ما هو يركع'.\n\nعشان ترجع التركيز، لازم تكسر الروتين ده، وتفاجئ مخك ببيانات جديدة.",
-        "english": "Your brain drifts for a simple biological reason: you've been reading 'Say: He is Allah, the One' in every prayer since you were 5 years old! Your brain memorised it to the point it runs on autopilot, telling itself: 'I know this one, let me think about work until he bows'.\n\nTo bring focus back, you must break this routine and surprise your brain with new data."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "attention-muscle",
-      "title": {
-        "arabic": "عضلة التركيز",
-        "english": "Focus Muscle"
-      },
-      "description": {
-        "arabic": "أنت مش منافق.. أنت بس عضلة التركيز بتاعتك ضعيفة من عصر الإشعارات وفيديوهات الـ 15 ثانية.",
-        "english": "You're not a hypocrite... your focus muscle is just weak from the era of notifications and 15-second videos."
-      },
-      "example": {
-        "arabic": "كل مرة بتسحب تركيزك وترجعه للصلاة، أنت بتعمل عدة في الجيم. بتقوي العضلة وربنا بيأجرك على المجاهدة.",
-        "english": "Every time you pull focus back to prayer, you're doing a rep at the gym. Strengthening the muscle and Allah rewards you for the struggle."
-      }
-    },
-    {
-      "id": "withdrawal-symptoms",
-      "title": {
-        "arabic": "أعراض الانسحاب",
-        "english": "Withdrawal Symptoms"
-      },
-      "description": {
-        "arabic": "لما تقف في هدوء تام 5 دقايق، مخك بيجيله أعراض انسحاب من الإشعارات ويرميلك أفكار عشوائية.",
-        "english": "When you stand in total silence for 5 minutes, your brain gets withdrawal symptoms from notifications and throws random thoughts."
-      },
-      "example": {
-        "arabic": "زي المدمن لما بيبطل. الأعراض طبيعية ومش معناها إنك منافق. معناها إنك بتتعافى.",
-        "english": "Like an addict going through withdrawal. The symptoms are natural and don't mean you're a hypocrite. They mean you're recovering."
-      }
-    },
-    {
-      "id": "autopilot-brain",
-      "title": {
-        "arabic": "الطيار الآلي",
-        "english": "Autopilot Brain"
-      },
-      "description": {
-        "arabic": "مخك حافظ 'قل هو الله أحد' من وأنت عندك 5 سنين، فبيشغلها أوتوماتيك ويسرح في الشغل.",
-        "english": "Your brain memorised 'Say: He is Allah, the One' since age 5, so it runs it automatically and drifts to work."
-      },
-      "example": {
-        "arabic": "الحل: فاجئ مخك ببيانات جديدة. غير السور، غير الأدعية، كسر الروتين عشان مخك 'يحضر'.",
-        "english": "The fix: surprise your brain with new data. Change the surahs, change the supplications, break the routine so your brain 'shows up'."
-      }
-    },
-    {
-      "id": "ceo-meeting",
-      "title": {
-        "arabic": "ميتينج مع المدير التنفيذي للكون",
-        "english": "Meeting with the CEO of the Universe"
-      },
-      "description": {
-        "arabic": "الصلاة هي الـ 5 دقايق اللي بتعلن فيها استقالتك المؤقتة من مشاكل الأرض عشان تقف قدام المدير التنفيذي للكون.",
-        "english": "Prayer is the 5 minutes where you declare temporary resignation from earth's problems to stand before the CEO of the Universe."
-      },
-      "example": {
-        "arabic": "هو مقبل عليك، فمينفعش تكون أنت باصص في شاشة تانية في دماغك!",
-        "english": "He's giving you His full attention, so you can't be looking at another screen in your head!"
+        "arabic": "بنحفظ نفس الكلمات لدرجة إن العقل بيسبقنا من غير ما نحس. أحياناً بيفيد إنك تقرا سورة قصيرة مش متعود عليها، زي العصر أو الشرح، أو إنك تريّح عينيك على مكان سجودك. تغييرات صغيرة بتساعد القلب يوصل.",
+        "english": "We know the same words so well that the mind can run ahead without us. Sometimes it helps to read a short surah you do not usually read, such as Al-Asr or Ash-Sharh, or to rest your eyes on the place where your forehead will touch the ground. Small changes help the heart arrive.",
+        "ur": "ہم وہی الفاظ اتنی اچھی طرح جانتے ہیں کہ ذہن ہمارے بغیر ہی آگے نکل جاتا ہے۔ کبھی کوئی چھوٹی سورت پڑھنا مدد دیتا ہے جو آپ عام طور پر نہیں پڑھتے، جیسے سورۃ العصر یا الشرح، یا نظر کو اس جگہ ٹکانا جہاں سجدے میں پیشانی لگے گی۔ چھوٹی تبدیلیاں دل کو حاضر ہونے میں مدد دیتی ہیں۔",
+        "fr": "Nous connaissons si bien les mêmes mots que l'esprit peut courir devant sans nous. Parfois, cela aide de lire une courte sourate que tu ne lis pas d'habitude, comme Al-Asr ou Ash-Sharh, ou de poser ton regard à l'endroit où ton front touchera le sol. De petits changements aident le cœur à arriver.",
+        "es": "Conocemos tan bien las mismas palabras que la mente puede adelantarse sin nosotros. A veces ayuda leer una sura corta que no sueles leer, como Al-Asr o Ash-Sharh, o posar la mirada en el lugar donde tu frente tocará el suelo. Los pequeños cambios ayudan a que el corazón llegue."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "أنت مش منافق - عضلة التركيز بتاعتك ضعيفة من عصر الإشعارات وفيديوهات الـ 15 ثانية",
-      "english": "You're not a hypocrite — your focus muscle is weak from the era of notifications and 15-second videos"
+      "arabic": "دماغ كتير من الناس بتروح وتيجي في الصلاة",
+      "english": "A wandering mind happens to almost everyone",
+      "ur": "دھیان کا بھٹکنا تقریباً ہر کسی کے ساتھ ہوتا ہے",
+      "fr": "L'esprit qui s'égare arrive à presque tout le monde",
+      "es": "A casi todo el mundo se le va la mente"
     },
     {
-      "arabic": "الاكتئاب من التفكير في الماضي، والقلق من المستقبل - الراحة كلها في 'الآن' والخشوع هو تدريب على ده",
-      "english": "Depression comes from thinking about the past, anxiety from the future — all peace is in 'the now' and khushoo trains you for this"
+      "arabic": "الخشوع هو الحضور، مش البكاء ولا الكمال",
+      "english": "Khushoo is being present, not crying or being perfect",
+      "ur": "خشوع کا مطلب حاضر ہونا ہے، رونا یا کامل ہونا نہیں",
+      "fr": "Le khouchou, c'est être présent, pas pleurer ni être parfait",
+      "es": "El khushu es estar presente, no llorar ni ser perfecto"
     },
     {
-      "arabic": "الخشوع مش عياط - الخشوع هو حضور القلب والعقل في اللحظة الحالية",
-      "english": "Khushoo isn't crying — khushoo is presence of heart and mind in the current moment"
-    },
-    {
-      "arabic": "الخشوع مش إنك ماتسرحش أبداً (مستحيل) - الخشوع إنك كل ما تسرح ترجع تركيزك لربنا",
-      "english": "Khushoo isn't never drifting (impossible) — khushoo is pulling your focus back to Allah every time you drift"
-    },
-    {
-      "arabic": "كل مرة بترجع تركيزك = عدة في الجيم - ربنا بيأجرك على المجاهدة أكتر من المستسلم",
-      "english": "Every time you pull focus back = a rep at the gym — Allah rewards the struggle more than surrendering to distraction"
-    },
-    {
-      "arabic": "مخك بيسرح لأنه حافظ السور على الطيار الآلي - الحل: فاجئه ببيانات جديدة وكسر الروتين",
-      "english": "Brain drifts because it memorised surahs on autopilot — the fix: surprise it with new data and break the routine"
-    },
-    {
-      "arabic": "الصلاة = استقالة مؤقتة من مشاكل الأرض عشان تقف قدام المدير التنفيذي للكون",
-      "english": "Prayer = temporary resignation from earth's problems to stand before the CEO of the Universe"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "change-surahs",
-      "title": {
-        "arabic": "غير السور",
-        "english": "Change the Surahs"
-      },
-      "action": {
-        "arabic": "اقرأ قصار سور أنت مش متعود تقرأها دايماً (زي العصر، الزلزلة، أو الشرح). مجرد محاولتك إنك تفتكر الآيات هتجبر مخك إنه 'يحضر' وميسرحش.",
-        "english": "Read short surahs you're not used to reading regularly (like Al-Asr, Az-Zalzalah, or Ash-Sharh). Just trying to recall the verses will force your brain to 'show up' and not drift."
-      },
-      "benefit": {
-        "arabic": "البيانات الجديدة بتكسر الطيار الآلي وبتجبر المخ يركز",
-        "english": "New data breaks autopilot and forces the brain to focus"
-      }
-    },
-    {
-      "id": "fix-gaze",
-      "title": {
-        "arabic": "ثبت البصر",
-        "english": "Fix Your Gaze"
-      },
-      "action": {
-        "arabic": "عينك هي كاميرا دماغك. لو عينك سرحت في نقشة السجادة أو السقف، دماغك هتسرح. ركز بصرك في 'نقطة السجود' طول الصلاة.",
-        "english": "Your eyes are your brain's camera. If your eyes wander to the carpet pattern or ceiling, your brain will wander. Fix your gaze on the 'prostration point' throughout the prayer."
-      },
-      "benefit": {
-        "arabic": "تثبيت البصر بيبعت إشارة للمخ إنك في وضع تركيز ومش متاح للتشتت",
-        "english": "Fixing your gaze sends a signal to the brain that you're in focus mode and not available for distraction"
-      }
-    },
-    {
-      "id": "redirect-thought",
-      "title": {
-        "arabic": "أعد توجيه الفكرة",
-        "english": "Redirect the Thought"
-      },
-      "action": {
-        "arabic": "لما تلاقي فكرة سحبتك، قول في سرك 'الله أكبر من الفكرة دي' ورجع بصرك وتركيزك بقوة لنقطة السجود.",
-        "english": "When you find a thought pulling you, say silently 'Allah is greater than this thought' and firmly return your gaze and focus to the prostration point."
-      },
-      "benefit": {
-        "arabic": "تكبيرة داخلية بتعيد برمجة الأولويات في اللحظة وبتفكرك مين اللي واقف قدامه",
-        "english": "An internal takbeer reprogrammes priorities in the moment and reminds you who you're standing before"
-      }
+      "arabic": "إنك تاخد بالك وترجع بهدوء هو التدريب نفسه",
+      "english": "Noticing and coming back gently is the practice itself",
+      "ur": "محسوس کرنا اور نرمی سے لوٹ آنا ہی اصل مشق ہے",
+      "fr": "Remarquer et revenir doucement, c'est la pratique elle-même",
+      "es": "Darte cuenta y volver con suavidad es la práctica misma"
     }
   ],
   "dailyAction": {
-    "arabic": "النهاردة مش هطلب منك تخشع 100%، أنا هطلب منك تكسر 'الطيار الآلي' بخطوتين عمليتين جداً في صلاة واحدة:\n\nالخطوة الأولى (تغيير السور): اقرأ قصار سور أنت مش متعود تقرأها دايماً (زي العصر، الزلزلة، أو الشرح). مجرد محاولتك إنك تفتكر الآيات هتجبر مخك إنه 'يحضر' وميسرحش.\n\nالخطوة التانية (تثبيت البصر): عينك هي كاميرا دماغك. ركز بصرك في 'نقطة السجود' طول الصلاة، ولما تلاقي فكرة سحبتك، قول في سرك 'الله أكبر من الفكرة دي' ورجع بصرك وتركيزك بقوة للنقطة دي.\n\nجرب تدرب عضلة اليقظة الذهنية الإسلامية النهاردة، وشوف إزاي دماغك هتبقى أهدى بكتير بعد الصلاة.",
-    "english": "Today I won't ask you to achieve 100% khushoo, I'll ask you to break 'autopilot' with two very practical steps in just one prayer:\n\nStep one (change surahs): Read short surahs you're not used to reading regularly (like Al-Asr, Az-Zalzalah, or Ash-Sharh). Just trying to recall the verses will force your brain to 'show up' and not drift.\n\nStep two (fix your gaze): Your eyes are your brain's camera. Fix your gaze on the 'prostration point' throughout the prayer, and when a thought pulls you, say silently 'Allah is greater than this thought' and firmly return your gaze and focus to that point.\n\nTry training your Islamic mindfulness muscle today, and see how much calmer your brain will be after prayer."
+    "arabic": "في صلاة واحدة النهاردة، جرّب حاجة صغيرة: ريّح عينيك على مكان سجودك. لو دماغك راحت، خد بالك وارجع بهدوء. من غير ما تحاسب نفسك. الرجوع هو التدريب كله.",
+    "english": "In one prayer today, try one small thing: rest your eyes on the place where your forehead will touch the ground. If your mind wanders, notice it and come back gently. Do not judge yourself. Coming back is the whole practice.",
+    "ur": "آج ایک نماز میں ایک چھوٹی سی کوشش کریں: اپنی نظر اس جگہ ٹکائیں جہاں سجدے میں آپ کی پیشانی لگے گی۔ اگر دھیان بھٹک جائے تو اسے محسوس کریں اور نرمی سے لوٹ آئیں۔ خود کو قصوروار نہ ٹھہرائیں۔ لوٹ آنا ہی پوری مشق ہے۔",
+    "fr": "Dans une prière aujourd'hui, essaie une petite chose : pose ton regard à l'endroit où ton front touchera le sol. Si ton esprit s'égare, remarque-le et reviens doucement. Ne te juge pas. Revenir, c'est toute la pratique.",
+    "es": "En una oración de hoy, prueba una cosita: posa la mirada en el lugar donde tu frente tocará el suelo. Si la mente se va, date cuenta y vuelve con suavidad. No te juzgues. Volver es toda la práctica."
   },
   "conclusion": {
-    "arabic": "الخلاصة: الصلاة هي المنطقة الآمنة بتاعتك. هي الـ 5 دقايق اللي بتعلن فيها استقالتك المؤقتة من مشاكل الأرض، عشان تقف قدام 'المدير التنفيذي للكون'. هو مقبل عليك، فمينفعش تكون أنت باصص في شاشة تانية في دماغك!",
-    "english": "Conclusion: Prayer is your safe zone. It's the 5 minutes where you declare your temporary resignation from earth's problems, to stand before the 'CEO of the Universe'. He's giving you His full attention, so you can't be looking at another screen in your head!"
+    "arabic": "عقل بتروح وقلب بيرجع كل مرة، ده خشوع بالفعل. إنت مش متأخر عن حد.",
+    "english": "A mind that wanders and a heart that keeps coming back is already khushoo. You are not behind.",
+    "ur": "ذہن بھٹکتا ہے اور دل بار بار لوٹ آتا ہے، یہی خشوع ہے۔ آپ کسی سے پیچھے نہیں ہیں۔",
+    "fr": "Un esprit qui s'égare et un cœur qui revient sans cesse, c'est déjà du khouchou. Tu n'es en retard sur personne.",
+    "es": "Una mente que divaga y un corazón que sigue volviendo ya es khushu. No te has quedado atrás."
   },
   "prevEntry": "day-12-fatiha-daily-covenant",
   "nextEntry": "day-14-duaa-talk-therapy"
