@@ -2,220 +2,153 @@
   "id": "day-9-prayer-airplane-mode",
   "slug": "day-9-prayer-airplane-mode",
   "day": 9,
+  "theme": "gentle",
+  "illustration": "oasis",
   "title": {
-    "arabic": "ليه 'الكتالوج' بيجبرك تقطع يومك 5 مرات؟",
-    "english": "Why Does 'The Catalog' Force You to Cut Your Day 5 Times?"
+    "arabic": "ليه بنصلي خمس مرات في اليوم؟",
+    "english": "Why Pray Five Times a Day?",
+    "ur": "دن میں پانچ بار نماز کیوں؟",
+    "fr": "Pourquoi prier cinq fois par jour ?",
+    "es": "¿Por qué rezar cinco veces al día?"
   },
   "subtitle": {
-    "arabic": "الصلاة - وضع الطيران للروح",
-    "english": "Prayer - Airplane Mode for the Soul"
+    "arabic": "خمس محطات راحة في رحلة طويلة",
+    "english": "Five rest stops for a long journey",
+    "ur": "ایک لمبے سفر کے پانچ آرام کے پڑاؤ",
+    "fr": "Cinq haltes de repos pour un long voyage",
+    "es": "Cinco paradas de descanso para un viaje largo"
   },
   "metadata": {
     "day": 9,
-    "type": "practice",
-    "readTime": 10,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "arabic": "الصلاة", "english": "prayer" },
-      { "arabic": "الصلاة", "english": "salah" },
-      { "arabic": "وضع-الطيران", "english": "airplane-mode" },
-      { "arabic": "الانفصال", "english": "disconnect" },
-      { "arabic": "إعادة-الاتصال", "english": "reconnect" },
-      { "arabic": "إعادة-التأطير", "english": "reframing" }
+      {
+        "arabic": "الصلاة",
+        "english": "prayer",
+        "ur": "نماز",
+        "fr": "prière",
+        "es": "oración"
+      },
+      {
+        "arabic": "الراحة",
+        "english": "rest",
+        "ur": "آرام",
+        "fr": "repos",
+        "es": "descanso"
+      },
+      {
+        "arabic": "السكينة",
+        "english": "calm",
+        "ur": "سکون",
+        "fr": "calme",
+        "es": "calma"
+      }
     ]
   },
   "hook": {
-    "arabic": "تخيل لو مسكت موبايلك، فتحت كل التطبيقات في نفس الوقت، شغلت فيديو بجودة 4K، وفتحت الـ GPS، وعمال تستقبل رسايل ومكالمات ورا بعض من غير توقف. إيه اللي هيحصل للموبايل بعد ساعتين؟ هيسخن جداً، هيهنج، والبطارية هتخلص في ثواني. الحل السحري في اللحظة دي مش إنك تكسر الموبايل.. الحل إنك تنزل الستارة وتدوس على زرار 'وضع الطيران'. بتفصل كل الشبكات عشان الجهاز يبرد ويرجع لوعيه.",
-    "english": "Imagine you held your phone, opened all apps at once, played a 4K video, turned on GPS, and kept receiving messages and calls non-stop. What would happen to the phone after two hours? It would overheat, freeze, and battery would die in seconds. The magic solution at that moment isn't to break the phone... the solution is to pull down the shade and press the 'airplane mode' button. You disconnect all networks so the device cools down and comes back to its senses."
+    "arabic": "في سفر طويل، إيه اللي بيحصل لو مقفتش أبداً؟ بتتعب، والسواق التعبان بيغلط. محطة الراحة مش تأخير. هي اللي بتخليك تكمّل.",
+    "english": "On a long drive, what happens if you never stop? You get tired, and tired drivers make mistakes. A rest stop is not a delay. It is what lets you keep going.",
+    "ur": "لمبے سفر میں اگر آپ کبھی نہ رکیں تو کیا ہوگا؟ آپ تھک جائیں گے، اور تھکا ہوا ڈرائیور غلطیاں کرتا ہے۔ آرام کا پڑاؤ تاخیر نہیں ہے۔ وہی تو آپ کو چلتے رہنے کے قابل بناتا ہے۔",
+    "fr": "Lors d'un long trajet, que se passe-t-il si tu ne t'arrêtes jamais ? Tu te fatigues, et un conducteur fatigué fait des erreurs. Une halte n'est pas un retard. C'est ce qui te permet de continuer.",
+    "es": "En un viaje largo, ¿qué pasa si nunca paras? Te cansas, y un conductor cansado comete errores. Una parada no es un retraso. Es lo que te permite seguir."
   },
   "mainConcept": {
-    "arabic": "إحنا عايشين بالضبط زي الموبايل ده. طول اليوم 'أونلاين'. دماغك بتستقبل آلاف الإشعارات يومياً: مشاكل في الشغل، أخبار اقتصادية تخوف، مقارنات على السوشيال ميديا، طلبات للبيت، ومسؤوليات مابتخلصش. المخ شغال بأقصى طاقة، وهرمون التوتر عالي جداً. أنت حرفياً على وشك الاحتراق النفسي. عشان كدة، 'المصمم' العظيم لما نزل الكتالوج، ما قالكش 'صلي مرة واحدة في الأسبوع'. هو فرض عليك 5 وقفات 'إجبارية' متوزعين على مدار اليوم. ليه إجبارية؟ لأنك لو اتسابت لدوامة الدنيا، مش هتقف غير لما تقع من طولك.",
-    "english": "We're living exactly like that phone. All day 'online'. Your brain receives thousands of notifications daily: work problems, scary economic news, social media comparisons, home requests, and endless responsibilities. The brain is working at maximum capacity, and stress hormone is very high. You're literally on the verge of burnout. That's why, the great 'Designer' when He sent down the catalog, didn't tell you 'pray once a week'. He mandated 5 'mandatory' stops distributed throughout the day. Why mandatory? Because if you're left to the world's whirlpool, you won't stop until you collapse."
+    "arabic": "أيامنا مليانة دوشة: رسايل وأخبار ومواعيد نهائية. الصلاة بتديك خمس محطات راحة، عشان تكمّل من غير ما تنشف.",
+    "english": "Our days are full of noise: messages, news, deadlines. Prayer gives you five rest stops, so you can keep going without running dry.",
+    "ur": "ہمارے دن شور سے بھرے ہیں: پیغامات، خبریں، ڈیڈ لائنیں۔ نماز آپ کو آرام کے پانچ پڑاؤ دیتی ہے تاکہ آپ بغیر خالی ہوئے چلتے رہیں۔",
+    "fr": "Nos journées sont pleines de bruit : messages, actualités, échéances. La prière t'offre cinq haltes, pour que tu continues sans t'épuiser.",
+    "es": "Nuestros días están llenos de ruido: mensajes, noticias, plazos. La oración te da cinco paradas de descanso, para que sigas sin quedarte seco."
   },
   "sections": [
     {
-      "id": "disconnect-reconnect",
+      "id": "rest-stops",
       "title": {
-        "arabic": "فلسفة: افصل عشان توصل",
-        "english": "Philosophy: Disconnect to Reconnect"
+        "arabic": "محطات راحة",
+        "english": "Rest Stops",
+        "ur": "آرام کے پڑاؤ",
+        "fr": "Des haltes de repos",
+        "es": "Paradas de descanso"
       },
       "content": {
-        "arabic": "الصلاة مش مجرد حركات، الصلاة هي 'وضع الطيران' بتاع روحك.\n\nهي اللحظة اللي بتعمل فيها فصل عن 'شبكة الأرض' بكل دوشتها ومشاكلها، عشان تعمل اتصال بـ 'شبكة السماء' وتاخد طاقة من المصدر.\n\nركز في أول حركة بتعملها في الصلاة: تكبيرة الإحرام.\n\nأنت بترفع إيديك الاتنين جنب ودنك.. في لغة الجسد، الحركة دي معناها 'أنا برمي كل حاجة ورا ضهري'.\n\nولما لسانك بيقول: 'الله أكبر'.. دي مش مجرد كلمة، دي كلمة سر بتبرمج بيها عقلك الباطن وبتقوله:\n\n• الله أكبر من الميتينج اللي أنا متوتر بسببه.\n• الله أكبر من الديون اللي مش عارف أسددها.\n• الله أكبر من الشخص اللي ظلمني وقاهرني.\n• الله أكبر من الدنيا دي كلها باللي فيها.\n\nفي اللحظة دي، المشكلة مابتحلش فوراً، بس 'حجمها' بيصغر جداً في عينك لأنك لسه واقف قدام 'الكبير' اللي بكلمة منه يحلها. وده بيعمل تفريغ فوري للضغط النفسي.",
-        "english": "Prayer is not just movements, prayer is 'airplane mode' for your soul.\n\nIt's the moment you disconnect from 'earth's network' with all its noise and problems, to reconnect with 'heaven's network' and take energy from the source.\n\nFocus on the first movement you make in prayer: the opening takbeer.\n\nYou raise both hands beside your ears... in body language, this movement means 'I'm throwing everything behind my back'.\n\nAnd when your tongue says: 'Allahu Akbar'... this isn't just a word, it's a password that programs your subconscious and tells it:\n\n• Allah is greater than the meeting I'm stressed about.\n• Allah is greater than the debts I can't pay.\n• Allah is greater than the person who wronged and oppressed me.\n• Allah is greater than this entire world with everything in it.\n\nAt that moment, the problem doesn't solve immediately, but its 'size' shrinks greatly in your eyes because you're standing before 'The Greatest' who can solve it with one word. And this creates immediate release of psychological pressure."
+        "arabic": "الصلاة مش استراحة كبيرة واحدة في آخر اليوم. هي خمس وقفات صغيرة موزعة على اليوم. كل واحدة بتديك فرصة تتنفس وتفتكر إيه المهم وتبدأ المرحلة الجاية بنشاط.",
+        "english": "Prayer is not one big break at the end of the day. It is five small pauses spread through it. Each one gives you a chance to breathe, remember what matters, and start the next stretch refreshed.",
+        "ur": "نماز دن کے آخر میں ایک بڑا وقفہ نہیں ہے۔ یہ دن بھر میں پھیلے پانچ چھوٹے ٹھہراؤ ہیں۔ ہر ایک آپ کو موقع دیتا ہے کہ سانس لیں، یاد کریں کہ کیا اہم ہے، اور اگلا حصہ تازہ دم ہو کر شروع کریں۔",
+        "fr": "La prière n'est pas une grande pause à la fin de la journée. Ce sont cinq petites pauses réparties dans la journée. Chacune te donne l'occasion de respirer, de te rappeler ce qui compte, et d'aborder la suite avec des forces neuves.",
+        "es": "La oración no es un gran descanso al final del día. Son cinco pequeñas pausas repartidas a lo largo de él. Cada una te da la ocasión de respirar, recordar lo que importa y empezar el siguiente tramo con energías renovadas."
       }
     },
     {
-      "id": "reframing",
+      "id": "setting-down",
       "title": {
-        "arabic": "تغيير النظارة",
-        "english": "Reframing"
+        "arabic": "تحط الحمل",
+        "english": "Setting Things Down",
+        "ur": "بوجھ رکھ دینا",
+        "fr": "Poser ce qu'on porte",
+        "es": "Soltar la carga"
       },
       "content": {
-        "arabic": "لو بصيت للصلاة على إنها مهمة لازم تخلص منها عشان ضميرك مايوجعكش، هتفضل تقيلة وتعملها وأنت بتنهج.\n\nلكن لو بصيتلها على إنها الفاصل اللي هيبرد دماغك ويرجعلك تركيزك وسلامك الداخلي، هتبقى أنت اللي بتجري عليها.\n\nعشان كدة النبي ﷺ كان بيقول لبلال:\n\n'أرحنا بها يا بلال'.. مش أرحنا 'منها'.\n\nكانت هي منطقة الراحة والهروب من طاحونة الحياة.",
-        "english": "If you look at prayer as a task you must finish so your conscience doesn't hurt, it will remain heavy and you'll do it panting.\n\nBut if you look at it as the break that will cool your brain and restore your focus and inner peace, you'll be the one running to it.\n\nThat's why the Prophet ﷺ used to say to Bilal:\n\n'Give us comfort through it, O Bilal'... not give us comfort 'from it'.\n\nIt was the comfort zone and escape from life's grinder."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "phone-overheating",
-      "title": {
-        "arabic": "الموبايل الساخن",
-        "english": "Overheating Phone"
-      },
-      "description": {
-        "arabic": "لو فتحت كل التطبيقات في نفس الوقت، الموبايل هيسخن ويهنج والبطارية هتخلص.",
-        "english": "If you opened all apps at once, phone would overheat, freeze, and battery would die."
-      },
-      "example": {
-        "arabic": "الحل مش إنك تكسر الموبايل.. الحل إنك تدوس على زرار 'وضع الطيران'. الصلاة هي وضع الطيران بتاع روحك.",
-        "english": "Solution isn't to break the phone... solution is to press 'airplane mode' button. Prayer is airplane mode for your soul."
+        "arabic": "لما ترفع إيديك وتقول 'الله أكبر'، أنت بتقول: دلوقتي بحط كل حاجة. الله أكبر من الاجتماع اللي قلقان منه. أكبر من الفواتير. أكبر من الخناقة.\n\nالمشكلة مش بتختفي، بس بتصغر، لأنك واقف قدام اللي أكبر منها.",
+        "english": "When you raise your hands and say 'Allahu Akbar', you are saying: for now, I set it all down. Allah is greater than the meeting I am stressed about. Greater than the bills. Greater than the argument.\n\nThe problem does not vanish, but it shrinks, because you are standing before the One who is greater than it.",
+        "ur": "جب آپ ہاتھ اٹھاتے ہیں اور 'اللہ اکبر' کہتے ہیں تو آپ کہہ رہے ہیں: فی الحال سب کچھ ایک طرف۔ اللہ اس میٹنگ سے بڑا ہے جس کی فکر ہے۔ بلوں سے بڑا ہے۔ جھگڑے سے بڑا ہے۔\n\nمسئلہ غائب نہیں ہوتا، مگر چھوٹا ہو جاتا ہے، کیونکہ آپ اس کے سامنے کھڑے ہیں جو اس سے بڑا ہے۔",
+        "fr": "Quand tu lèves les mains et dis « Allahou akbar », tu dis : pour l'instant, je pose tout. Allah est plus grand que la réunion qui me stresse. Plus grand que les factures. Plus grand que la dispute.\n\nLe problème ne disparaît pas, mais il rapetisse, parce que tu te tiens devant Celui qui est plus grand que lui.",
+        "es": "Cuando levantas las manos y dices «Allahu Akbar», estás diciendo: por ahora, lo suelto todo. Allah es más grande que la reunión que me estresa. Más grande que las facturas. Más grande que la discusión.\n\nEl problema no desaparece, pero se hace más pequeño, porque estás ante Quien es más grande que él."
       }
     },
     {
-      "id": "mandatory-stops",
+      "id": "task-to-rest",
       "title": {
-        "arabic": "الوقفات الإجبارية",
-        "english": "Mandatory Stops"
+        "arabic": "من مهمة لراحة",
+        "english": "From a Task to a Rest",
+        "ur": "فرض سے آرام تک",
+        "fr": "D'une tâche à un repos",
+        "es": "De una tarea a un descanso"
       },
-      "description": {
-        "arabic": "المصمم ما قالكش 'صلي مرة واحدة في الأسبوع'. هو فرض 5 وقفات إجبارية متوزعين على مدار اليوم.",
-        "english": "The Designer didn't tell you 'pray once a week'. He mandated 5 mandatory stops distributed throughout the day."
-      },
-      "example": {
-        "arabic": "ليه إجبارية؟ لأنك لو اتسابت لدوامة الدنيا، مش هتقف غير لما تقع من طولك.",
-        "english": "Why mandatory? Because if left to the world's whirlpool, you won't stop until you collapse."
-      }
-    },
-    {
-      "id": "takbeer-password",
-      "title": {
-        "arabic": "كلمة السر",
-        "english": "The Password"
-      },
-      "description": {
-        "arabic": "لما لسانك بيقول 'الله أكبر'.. دي كلمة سر بتبرمج بيها عقلك الباطن.",
-        "english": "When your tongue says 'Allahu Akbar'... it's a password that programs your subconscious."
-      },
-      "example": {
-        "arabic": "الله أكبر من الميتينج، من الديون، من اللي ظلمني، من الدنيا كلها. المشكلة مابتحلش فوراً بس حجمها بيصغر.",
-        "english": "Allah is greater than the meeting, the debts, the one who wronged me, the entire world. Problem doesn't solve immediately but its size shrinks."
-      }
-    },
-    {
-      "id": "comfort-through-it",
-      "title": {
-        "arabic": "أرحنا بها",
-        "english": "Comfort Through It"
-      },
-      "description": {
-        "arabic": "النبي ﷺ كان بيقول لبلال: 'أرحنا بها يا بلال'.. مش أرحنا 'منها'.",
-        "english": "The Prophet ﷺ used to say to Bilal: 'Give us comfort through it, O Bilal'... not comfort 'from it'."
-      },
-      "example": {
-        "arabic": "لو بصيتلها على إنها الفاصل اللي هيبرد دماغك ويرجعلك سلامك الداخلي، هتبقى أنت اللي بتجري عليها.",
-        "english": "If you look at it as the break that will cool your brain and restore inner peace, you'll be the one running to it."
+      "content": {
+        "arabic": "لو الصلاة بقت مهمة لازم تخلصها عشان متحسش بالذنب، هتحس إنها تقيلة. بس لو شفتها استراحة بتجددك، ممكن تلاقي نفسك مستني وقتها.\n\nقال النبي ﷺ لبلال: 'أرحنا بها يا بلال.' مش أرحنا منها، لكن بها.",
+        "english": "If prayer feels like a task to finish so you do not feel guilty, it will feel heavy. If you see it as a break that refreshes you, you may find yourself looking forward to it.\n\nThe Prophet ﷺ said to Bilal: 'Give us comfort through it, O Bilal.' Not comfort from it, but through it.",
+        "ur": "اگر نماز ایک کام لگے جسے آپ اس لیے نمٹاتے ہیں کہ احساسِ جرم نہ ہو تو وہ بوجھ لگے گی۔ اگر آپ اسے ایسا وقفہ سمجھیں جو آپ کو تازہ دم کرتا ہے تو شاید آپ اس کا انتظار کرنے لگیں۔\n\nنبی ﷺ نے بلال رضی اللہ عنہ سے فرمایا: 'اے بلال! ہمیں اس کے ذریعے راحت دو۔' اس سے راحت نہیں، بلکہ اس کے ذریعے۔",
+        "fr": "Si la prière ressemble à une tâche à finir pour ne pas culpabiliser, elle semblera lourde. Si tu la vois comme une pause qui te ressource, tu pourrais même l'attendre avec impatience.\n\nLe Prophète ﷺ a dit à Bilal : « Donne-nous du repos par elle, ô Bilal. » Pas du repos loin d'elle, mais par elle.",
+        "es": "Si la oración se siente como una tarea que hay que terminar para no sentir culpa, pesará. Si la ves como una pausa que te renueva, quizá hasta la esperes con ganas.\n\nEl Profeta ﷺ le dijo a Bilal: «Danos descanso con ella, oh Bilal». No descanso de ella, sino con ella."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "إحنا عايشين زي موبايل كل التطبيقات مفتوحة فيه - على وشك الاحتراق النفسي",
-      "english": "We're living like a phone with all apps open - on the verge of burnout"
+      "arabic": "الصلاة خمس محطات راحة صغيرة في يومك",
+      "english": "Prayer is five small rest stops in your day",
+      "ur": "نماز آپ کے دن کے پانچ چھوٹے آرام کے پڑاؤ ہیں",
+      "fr": "La prière, ce sont cinq petites haltes dans ta journée",
+      "es": "La oración son cinco pequeñas paradas en tu día"
     },
     {
-      "arabic": "الصلاة هي 'وضع الطيران' بتاع روحك - فصل عن شبكة الأرض واتصال بشبكة السماء",
-      "english": "Prayer is 'airplane mode' for your soul - disconnect from earth's network and connect to heaven's"
+      "arabic": "'الله أكبر' بتصغّر المشاكل",
+      "english": "'Allahu Akbar' makes problems smaller",
+      "ur": "'اللہ اکبر' مسائل کو چھوٹا کر دیتا ہے",
+      "fr": "« Allahou akbar » rapetisse les problèmes",
+      "es": "«Allahu Akbar» hace más pequeños los problemas"
     },
     {
-      "arabic": "5 وقفات إجبارية لأنك لو اتسابت لدوامة الدنيا مش هتقف غير لما تقع",
-      "english": "5 mandatory stops because if left to world's whirlpool you won't stop until you collapse"
-    },
-    {
-      "arabic": "تكبيرة الإحرام = رمي كل حاجة ورا ضهرك + كلمة سر لبرمجة العقل الباطن",
-      "english": "Opening takbeer = throwing everything behind your back + password to program subconscious"
-    },
-    {
-      "arabic": "'الله أكبر' بتصغر حجم المشكلة لأنك واقف قدام 'الكبير' اللي بكلمة يحلها",
-      "english": "'Allahu Akbar' shrinks problem's size because you're standing before 'The Greatest' who solves it with one word"
-    },
-    {
-      "arabic": "النبي قال 'أرحنا بها' مش 'أرحنا منها' - الصلاة منطقة راحة مش عبء",
-      "english": "Prophet said 'comfort through it' not 'comfort from it' - prayer is comfort zone not burden"
-    },
-    {
-      "arabic": "الصلاة مش بتعطلك عن يومك - هي اللي بتديك الطاقة عشان تكمل من غير ما تنهار",
-      "english": "Prayer doesn't delay your day - it gives you energy to continue without collapsing"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "real-airplane-mode",
-      "title": {
-        "arabic": "وضع الطيران الحقيقي",
-        "english": "Real Airplane Mode"
-      },
-      "action": {
-        "arabic": "قبل ما تكبر للصلاة، امسك موبايلك الحقيقي واعمله وضع الطيران لمدة 10 دقايق بس. افصل الداتا، والواي فاي، والاتصالات.",
-        "english": "Before you start prayer, hold your actual phone and put it on airplane mode for just 10 minutes. Disconnect data, WiFi, and calls."
-      },
-      "benefit": {
-        "arabic": "الفصل الحقيقي عن الإشعارات يجهز دماغك للفصل الروحي في الصلاة",
-        "english": "Real disconnection from notifications prepares your brain for spiritual disconnection in prayer"
-      }
-    },
-    {
-      "id": "isolate-yourself",
-      "title": {
-        "arabic": "اعزل نفسك",
-        "english": "Isolate Yourself"
-      },
-      "action": {
-        "arabic": "اعزل نفسك تماماً عن أي إشعار أو رسالة. وادخل صلي وأنت عارف إن مفيش أي حاجة في الدنيا تقدر توصلك دلوقتي غير ربنا.",
-        "english": "Isolate yourself completely from any notification or message. Enter prayer knowing nothing in the world can reach you now except your Lord."
-      },
-      "benefit": {
-        "arabic": "العزل الكامل يخلق مساحة نقية للاتصال بالسماء",
-        "english": "Complete isolation creates pure space for connecting with heaven"
-      }
-    },
-    {
-      "id": "conscious-takbeer",
-      "title": {
-        "arabic": "تكبيرة واعية",
-        "english": "Conscious Takbeer"
-      },
-      "action": {
-        "arabic": "لما تقول 'الله أكبر'، استحضر إنك بترمي كل مشاكلك ورا ضهرك. الله أكبر من كل اللي بيقلقك.",
-        "english": "When you say 'Allahu Akbar', be present that you're throwing all your problems behind your back. Allah is greater than everything worrying you."
-      },
-      "benefit": {
-        "arabic": "التكبيرة الواعية تعمل تفريغ فوري للضغط النفسي وتصغر حجم المشاكل",
-        "english": "Conscious takbeer creates immediate release of psychological pressure and shrinks problems"
-      }
-    },
-    {
-      "id": "enjoy-vacation",
-      "title": {
-        "arabic": "استمتع بالإجازة",
-        "english": "Enjoy the Vacation"
-      },
-      "action": {
-        "arabic": "استمتع بالـ 10 دقايق دول كأنهم 'إجازة قصيرة' لروحك من دوشة الكوكب. وشوف الخشوع والهدوء اللي هتحس بيه.",
-        "english": "Enjoy these 10 minutes as a 'short vacation' for your soul from the planet's noise. And see the focus and calm you'll feel."
-      },
-      "benefit": {
-        "arabic": "النظر للصلاة كإجازة قصيرة يحول الإحساس من عبء لمتعة",
-        "english": "Viewing prayer as short vacation transforms feeling from burden to pleasure"
-      }
+      "arabic": "الصلاة بتديك قوة تكمّل",
+      "english": "Prayer gives you strength to keep going",
+      "ur": "نماز آپ کو چلتے رہنے کی طاقت دیتی ہے",
+      "fr": "La prière te donne la force de continuer",
+      "es": "La oración te da fuerzas para seguir"
     }
   ],
   "dailyAction": {
-    "arabic": "عشان نعيش إحساس 'وضع الطيران' بجد، هنعمل تحدي عملي جداً النهاردة في صلاة واحدة بس (اختار الصلاة اللي بتكون فيها مضغوط أو مشغول، زي الظهر أو العصر).\n\nالتحدي:\n\n• قبل ما تكبر للصلاة، امسك موبايلك الحقيقي واعمله وضع الطيران لمدة 10 دقايق بس.\n• افصل الداتا، والواي فاي، والاتصالات.\n• اعزل نفسك تماماً عن أي إشعار أو رسالة.\n• وادخل صلي وأنت عارف إن مفيش أي حاجة في الدنيا تقدر توصلك دلوقتي غير ربنا.\n• استمتع بالـ 10 دقايق دول كأنهم 'إجازة قصيرة' لروحك من دوشة الكوكب.\n\nوشوف الخشوع والهدوء اللي هتحس بيه هيبقى عامل إزاي.",
-    "english": "To truly experience 'airplane mode', we'll do a very practical challenge today in just one prayer (choose the prayer where you're most pressured or busy, like Dhuhr or Asr).\n\nThe challenge:\n\n• Before you start prayer, hold your actual phone and put it on airplane mode for just 10 minutes.\n• Disconnect data, WiFi, and calls.\n• Isolate yourself completely from any notification or message.\n• Enter prayer knowing nothing in the world can reach you now except your Lord.\n• Enjoy these 10 minutes as a 'short vacation' for your soul from the planet's noise.\n\nAnd see how the focus and calm you'll feel will be."
+    "arabic": "في صلاة واحدة النهاردة، اختار اللي بتكون فيها مضغوط أكتر، زي الظهر أو العصر. قبل ما تبدأ، حط موبايلك على وضع الطيران، أو سيبه صامت في أوضة تانية، عشان محدش يوصلك. وبعدين ادخل في الدقايق الهادية دي. وشوف إحساسك.",
+    "english": "For one prayer today, choose the one where you feel most pressed, such as Dhuhr or Asr. Before you begin, put your phone on airplane mode, or leave it silent in another room, so that nothing can reach you. Then step into those few quiet minutes. Notice how it feels.",
+    "ur": "آج ایک نماز کے لیے وہ چنیں جس میں آپ پر سب سے زیادہ دباؤ ہوتا ہے، جیسے ظہر یا عصر۔ شروع کرنے سے پہلے اپنا فون ہوائی جہاز موڈ پر کر دیں، یا اسے خاموش کر کے دوسرے کمرے میں رکھ دیں، تاکہ کچھ آپ تک نہ پہنچے۔ پھر ان چند پرسکون منٹوں میں داخل ہوں۔ دیکھیں کہ آپ کو کیسا لگتا ہے۔",
+    "fr": "Pour une prière aujourd'hui, choisis celle où tu te sens le plus sous pression, comme Dhouhr ou Asr. Avant de commencer, mets ton téléphone en mode avion, ou laisse-le en silencieux dans une autre pièce, pour que rien ne t'atteigne. Puis entre dans ces quelques minutes de calme. Observe ce que tu ressens.",
+    "es": "En una oración de hoy, elige aquella en la que vayas con más prisa, como Dhuhr o Asr. Antes de empezar, pon el teléfono en modo avión, o déjalo en silencio en otra habitación, para que nada pueda alcanzarte. Luego entra en esos pocos minutos de calma. Fíjate cómo te sientes."
   },
   "conclusion": {
-    "arabic": "الخلاصة: الصلاة مش بتعطلك عن يومك.. الصلاة هي اللي بتديك الطاقة عشان تقدر تكمل يومك من غير ما تنهار.",
-    "english": "Conclusion: Prayer doesn't delay your day... prayer is what gives you the energy to continue your day without collapsing."
+    "arabic": "الصلاة مش بتاخد من وقتك. دي بتديك القوة تكمّل.",
+    "english": "Prayer does not take time from your day. It gives you the strength to keep going.",
+    "ur": "نماز آپ کے دن سے وقت نہیں لیتی۔ وہ آپ کو چلتے رہنے کی طاقت دیتی ہے۔",
+    "fr": "La prière ne prend pas de temps à ta journée. Elle te donne la force de continuer.",
+    "es": "La oración no le quita tiempo a tu día. Te da la fuerza para seguir."
   },
   "prevEntry": "day-8-wudu-decompression",
   "nextEntry": "day-10-prayer-timing"

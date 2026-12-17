@@ -2,265 +2,153 @@
   "id": "day-8-wudu-decompression",
   "slug": "day-8-wudu-decompression",
   "day": 8,
+  "theme": "gentle",
+  "illustration": "fountain",
   "title": {
-    "arabic": "ليه أتوضى وأنا لسه واخد شاور؟",
-    "english": "Why Do Wudu When I Just Showered?"
+    "arabic": "ليه وضوء وأنا لسه مستحمّ؟",
+    "english": "Why Wudu If I Just Showered?",
+    "ur": "میں نے ابھی نہایا ہے، پھر وضو کیوں؟",
+    "fr": "Pourquoi le wudu si je viens de me doucher ?",
+    "es": "¿Por qué hacer el wudu si acabo de ducharme?"
   },
   "subtitle": {
-    "arabic": "الوضوء - غرفة الفصل وإجراءات الدخول",
-    "english": "Wudu - Decompression Chamber and Entry Procedures"
+    "arabic": "وقفة عند العتبة قبل ما تقف بين إيدي ربنا",
+    "english": "A pause at the doorstep before you stand before Allah",
+    "ur": "اللہ کے سامنے کھڑے ہونے سے پہلے دہلیز پر ایک ٹھہراؤ",
+    "fr": "Une pause au seuil avant de te tenir devant Allah",
+    "es": "Una pausa en el umbral antes de presentarte ante Allah"
   },
   "metadata": {
     "day": 8,
-    "type": "practice",
-    "readTime": 9,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "arabic": "الوضوء", "english": "wudu" },
-      { "arabic": "الطهارة", "english": "ablution" },
-      { "arabic": "الانتقال", "english": "transition" },
-      { "arabic": "إعادة-الضبط", "english": "reset" },
-      { "arabic": "اليقظة", "english": "mindfulness" },
-      { "arabic": "التحضير", "english": "preparation" }
+      {
+        "arabic": "الوضوء",
+        "english": "wudu",
+        "ur": "وضو",
+        "fr": "wudu",
+        "es": "wudu"
+      },
+      {
+        "arabic": "الوقفة",
+        "english": "pause",
+        "ur": "ٹھہراؤ",
+        "fr": "pause",
+        "es": "pausa"
+      },
+      {
+        "arabic": "الهدوء",
+        "english": "calm",
+        "ur": "سکون",
+        "fr": "calme",
+        "es": "calma"
+      }
     ]
   },
   "hook": {
-    "arabic": "سؤال منطقي جداً بييجي في بال أي حد: 'أنا لسه طالع من الشاور، وجسمي نضيف جداً وريحتي حلوة، ليه برضه لازم أتوضى عشان أصلي؟' لو كان الهدف من الوضوء هو 'النظافة البدنية' بس، كان الشاور كفاية جداً، وكانت النظافة بالصابون والكحول هتبقى أفضل.",
-    "english": "A very logical question that comes to anyone's mind: 'I just got out of the shower, my body is very clean and I smell nice, why do I still need to do wudu to pray?' If the goal of wudu was only 'physical cleanliness', the shower would be more than enough, and cleaning with soap and alcohol would be better."
+    "arabic": "سؤال منطقي. أنا لسه خارج من الدش. جسمي نضيف وريحته حلوة. ليه لسه محتاج وضوء قبل ما أصلي؟",
+    "english": "It is a fair question. I just got out of the shower. My body is clean and smells nice. Why do I still need wudu before I pray?",
+    "ur": "یہ ایک جائز سوال ہے۔ ابھی نہانے کے بعد جسم صاف ہے اور خوشبو آ رہی ہے۔ نماز سے پہلے پھر بھی وضو کیوں؟",
+    "fr": "C'est une question légitime. Je sors de la douche. Mon corps est propre et sent bon. Pourquoi ai-je encore besoin du wudu avant de prier ?",
+    "es": "Es una pregunta legítima. Acabo de salir de la ducha. Mi cuerpo está limpio y huele bien. ¿Por qué necesito aún el wudu antes de rezar?"
   },
   "mainConcept": {
-    "arabic": "لكن 'المصمم' لما حط الوضوء في الكتالوج، ماكانش بيستهدف النظافة المادية وبس.. الوضوء هو 'غرفة عزل وتهيئة'.",
-    "english": "But when 'the Designer' put wudu in the catalog, He wasn't targeting only material cleanliness... wudu is a 'decompression chamber'."
+    "arabic": "الدش بينضف جسمك. والوضوء بيعمل حاجة تانية. هو وقفة، عتبة بين يومك المزحوم واللقاء الهادي مع ربنا.",
+    "english": "A shower cleans your body. Wudu does something different. It is a pause, a doorstep between your busy day and a quiet meeting with Allah.",
+    "ur": "غسل جسم کو صاف کرتا ہے۔ وضو کچھ اور کرتا ہے۔ یہ ایک ٹھہراؤ ہے، آپ کے مصروف دن اور اللہ کے ساتھ ایک پرسکون ملاقات کے درمیان ایک دہلیز۔",
+    "fr": "La douche nettoie ton corps. Le wudu fait autre chose. C'est une pause, un seuil entre ta journée chargée et un rendez-vous tranquille avec Allah.",
+    "es": "La ducha limpia tu cuerpo. El wudu hace algo distinto. Es una pausa, un umbral entre tu día agitado y un encuentro tranquilo con Allah."
   },
   "sections": [
     {
-      "id": "transition-philosophy",
+      "id": "doorstep",
       "title": {
-        "arabic": "فلسفة 'الفصل'",
-        "english": "Philosophy of 'Transition'"
+        "arabic": "عتبة مش مجرد تنضيف",
+        "english": "A Doorstep, Not Just Cleaning",
+        "ur": "دہلیز، صرف صفائی نہیں",
+        "fr": "Un seuil, pas seulement un nettoyage",
+        "es": "Un umbral, no solo limpieza"
       },
       "content": {
-        "arabic": "تخيل إنك مدير شركة، وكنت في خناقة طاحنة في الشارع، وفجأة دخلت مكتبك عشان تدير اجتماع مهم جداً. هل هتعرف تركز؟ مستحيل. مخك لسه 'مشبوك' في الخناقة.\n\nلازم تدخل الحمام، تغسل وشك، تاخد نفس عميق، وتفصل عشان تعرف تركز في الاجتماع.\n\nالوضوء هو الفصل بتاعك 5 مرات في اليوم.\n\nالصلاة دي 'ميتينج' مع ملك الملوك. ماينفعش تبقى بتسكرول على تيك توك، أو بتزعق في التليفون، وفجأة تقول 'الله أكبر' وتتوقع إنك تخشع!\n\nرامات دماغك لسه مليانة دوشة.\n\nالوضوء هو الخطوة اللي بتعمل تفريغ لدماغك عشان تستعد للوقوف بين إيدين ربنا.",
-        "english": "Imagine you're a company manager, you were in a fierce fight in the street, and suddenly you entered your office to manage a very important meeting. Will you be able to focus? Impossible. Your brain is still 'stuck' in the fight.\n\nYou must enter the bathroom, wash your face, take a deep breath, and transition to be able to focus on the meeting.\n\nWudu is your transition 5 times a day.\n\nPrayer is a 'meeting' with the King of Kings. You can't be scrolling on TikTok, or yelling on the phone, and suddenly say 'Allahu Akbar' and expect to have focus!\n\nYour brain's RAM is still full of noise.\n\nWudu is the step that clears your brain cache to prepare for standing before your Lord."
+        "arabic": "تخيل إنك واقف عند الباب قبل محادثة مهمة. بتمسح رجليك، وتاخد نفس، وتسيب دوشة الشارع بره.\n\nقبل الصلاة غالباً لسه شايلين اليوم: بنقلّب في الموبايل، وبنجري، وبنتخانق. الوضوء بيديك لحظة تحط فيها ده كله، فلما تقول 'الله أكبر' تبقى فعلاً حاضر.",
+        "english": "Think of stopping at the door before an important conversation. You wipe your feet, take a breath, and leave the noise of the street outside.\n\nBefore prayer, we are often still carrying the day: scrolling, rushing, arguing. Wudu gives you a moment to set it down, so that when you say 'Allahu Akbar', you are really there.",
+        "ur": "کسی اہم گفتگو سے پہلے دروازے پر رکنے کا تصور کریں۔ آپ پاؤں پونچھتے ہیں، سانس لیتے ہیں، اور گلی کا شور باہر چھوڑ دیتے ہیں۔\n\nنماز سے پہلے ہم اکثر دن کو ساتھ اٹھائے ہوتے ہیں: فون دیکھتے، جلدی میں، جھگڑتے ہوئے۔ وضو آپ کو ایک لمحہ دیتا ہے کہ یہ سب رکھ دیں، تاکہ جب آپ 'اللہ اکبر' کہیں تو واقعی حاضر ہوں۔",
+        "fr": "Pense à l'arrêt devant la porte avant une conversation importante. Tu t'essuies les pieds, tu respires, et tu laisses le bruit de la rue dehors.\n\nAvant la prière, nous portons souvent encore la journée : défilement d'écran, course, disputes. Le wudu t'offre un instant pour tout poser, afin que, lorsque tu dis « Allahou akbar », tu sois vraiment là.",
+        "es": "Piensa en detenerte en la puerta antes de una conversación importante. Te limpias los pies, respiras y dejas fuera el ruido de la calle.\n\nAntes de la oración, a menudo aún cargamos con el día: pantallas, prisas, discusiones. El wudu te da un momento para soltarlo todo, de modo que cuando dices «Allahu Akbar», estás de verdad presente."
       }
     },
     {
-      "id": "why-these-parts",
+      "id": "calming-body",
       "title": {
-        "arabic": "ليه الأعضاء دي بالذات؟ (السر الطبي والعصبي)",
-        "english": "Why These Specific Parts? (Medical and Neural Secret)"
+        "arabic": "تهدئة جسمك",
+        "english": "Calming Your Body",
+        "ur": "جسم کو پرسکون کرنا",
+        "fr": "Calmer ton corps",
+        "es": "Calmar tu cuerpo"
       },
       "content": {
-        "arabic": "لو ركزت، هتلاقي الوضوء بيستهدف أطراف الجسم والأماكن المكشوفة (الوش، الإيدين، الراس، الرجلين). ليه؟\n\nعلمياً: الأماكن دي هي أكتر مناطق فيها 'نهايات عصبية'. لما المية بتلمس الأماكن دي، بتعمل تحفيز للـ 'الجهاز العصبي الباراسمبثاوي'، وده الجهاز المسؤول عن الاسترخاء، وتقليل ضربات القلب، وتهدئة التوتر.\n\nعشان كدة النبي ﷺ قالنا أقوى نصيحة في الغضب:\n\n'إن الغضب من الشيطان وإن الشيطان خُلق من النار.. فإذا غضب أحدكم فليتوضأ'.\n\nالمية هنا مش بتطفي نار حقيقية، المية بتعمل إعادة ضبط لأعصابك اللي بتغلي.",
-        "english": "If you focus, you'll find wudu targets body extremities and exposed areas (face, hands, head, feet). Why?\n\nScientifically: These areas have the most 'sensory nerve endings'. When water touches these areas, it stimulates the 'parasympathetic nervous system', which is responsible for relaxation, reducing heart rate, and calming tension.\n\nThat's why the Prophet ﷺ gave us the strongest advice for anger:\n\n'Anger is from Satan and Satan was created from fire... so if one of you gets angry, let him do wudu'.\n\nWater here isn't extinguishing real fire, water is resetting your boiling nerves."
+        "arabic": "ناس كتير بتلاقي إن المية الباردة على الوش واليدين بتهدّي القلب الساخن والجسم المشدود. الوضوء بطيء عن قصد. غسل كل عضو لوحده بيديك دقايق تتنفس فيها وتهدى.",
+        "english": "Many people find that cool water on the face and hands settles a racing heart and a tense body. Wudu is slow on purpose. Washing each part, one at a time, gives you a few minutes to breathe and slow down.",
+        "ur": "بہت سے لوگ محسوس کرتے ہیں کہ چہرے اور ہاتھوں پر ٹھنڈا پانی تیز دھڑکن اور کھنچے ہوئے جسم کو سکون دیتا ہے۔ وضو جان بوجھ کر آہستہ ہے۔ ہر حصے کو ایک ایک کر کے دھونا آپ کو چند منٹ دیتا ہے کہ سانس لیں اور رفتار کم کریں۔",
+        "fr": "Beaucoup de gens trouvent que l'eau fraîche sur le visage et les mains apaise un cœur qui s'emballe et un corps tendu. Le wudu est lent volontairement. Laver chaque partie, une à une, te donne quelques minutes pour respirer et ralentir.",
+        "es": "Mucha gente encuentra que el agua fresca en la cara y las manos calma un corazón acelerado y un cuerpo tenso. El wudu es lento a propósito. Lavar cada parte, una por una, te da unos minutos para respirar y bajar el ritmo."
       }
     },
     {
-      "id": "soul-detox",
+      "id": "washing-the-day",
       "title": {
-        "arabic": "ديتوكس الروح (غسيل الذنوب)",
-        "english": "Soul Detox (Washing Sins)"
+        "arabic": "غسل اليوم",
+        "english": "Washing Off the Day",
+        "ur": "دن کو دھو دینا",
+        "fr": "Laver la journée",
+        "es": "Lavar el día"
       },
       "content": {
-        "arabic": "من الناحية الروحية بقى، الوضوء بيغسل 'الدوشة' اللي حواسك جمعتها طول اليوم.\n\n• عينك شافت حاجات بتشتت أو تغضب ربنا.\n• ودنك سمعت نميمة أو دوشة سلبية.\n• إيدك كتبت كومنت فيه أذى أو مسكت حاجة مش بتاعتها.\n• رجلك مشيت في طريق غلط.\n\nالنبي ﷺ بيقولنا إنك مع كل قطرة مية بتنزل من وشك وإيدك ورجلك، الذنوب والخطايا (والطاقة السلبية) بتنزل معاها، لحد ما تخرج من الوضوء 'نقي' تماماً.\n\nأنت بتعمل فورمات لحواسك عشان لما تقف تصلي، تبقى خفيف.",
-        "english": "From the spiritual side, wudu washes the 'noise' your senses collected throughout the day.\n\n• Your eye saw things that distract or anger Allah.\n• Your ear heard gossip or negative noise.\n• Your hand wrote a comment with harm or took something not yours.\n• Your foot walked in the wrong path.\n\nThe Prophet ﷺ tells us that with every drop of water falling from your face, hands, and feet, sins and transgressions (and negative energy) fall with it, until you exit wudu completely 'pure'.\n\nYou're formatting your senses so when you stand to pray, you're light."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "decompression-chamber",
-      "title": {
-        "arabic": "غرفة العزل",
-        "english": "Decompression Chamber"
-      },
-      "description": {
-        "arabic": "الوضوء هو 'غرفة عزل وتهيئة' - مش مجرد نظافة بدنية.",
-        "english": "Wudu is a 'decompression chamber' - not just physical cleanliness."
-      },
-      "example": {
-        "arabic": "زي الغواص اللي بيطلع من البحر، لازم يدخل غرفة عزل عشان جسمه يتأقلم. الوضوء بيفصلك عن دوشة الدنيا ويجهزك للصلاة.",
-        "english": "Like a diver coming up from the sea, must enter decompression chamber for body to adapt. Wudu separates you from world's noise and prepares you for prayer."
-      }
-    },
-    {
-      "id": "meeting-preparation",
-      "title": {
-        "arabic": "التحضير للاجتماع",
-        "english": "Meeting Preparation"
-      },
-      "description": {
-        "arabic": "تخيل إنك كنت في خناقة وفجأة دخلت مكتبك لاجتماع مهم. مخك لسه 'مشبوك' في الخناقة. لازم تفصل.",
-        "english": "Imagine you were in a fight and suddenly entered your office for important meeting. Your brain is still 'stuck' in the fight. You must transition."
-      },
-      "example": {
-        "arabic": "الصلاة دي 'ميتينج' مع ملك الملوك. ماينفعش تبقى بتسكرول على تيك توك وفجأة تقول 'الله أكبر'. الوضوء هو الفصل.",
-        "english": "Prayer is a 'meeting' with King of Kings. You can't be scrolling TikTok and suddenly say 'Allahu Akbar'. Wudu is the transition."
-      }
-    },
-    {
-      "id": "clear-cache",
-      "title": {
-        "arabic": "تفريغ الذاكرة",
-        "english": "Clear Cache"
-      },
-      "description": {
-        "arabic": "رامات دماغك لسه مليانة دوشة. الوضوء هو الخطوة اللي بتعمل تفريغ لدماغك.",
-        "english": "Your brain's RAM is still full of noise. Wudu is the step that clears your brain cache."
-      },
-      "example": {
-        "arabic": "زي ما الكمبيوتر محتاج يعمل تفريغ للذاكرة المؤقتة عشان يشتغل بسرعة، دماغك محتاج الوضوء عشان يركز في الصلاة.",
-        "english": "Like computer needs to clear temporary memory to work fast, your brain needs wudu to focus in prayer."
-      }
-    },
-    {
-      "id": "nerve-reset",
-      "title": {
-        "arabic": "إعادة ضبط الأعصاب",
-        "english": "Nerve Reset"
-      },
-      "description": {
-        "arabic": "الأماكن اللي بنغسلها في الوضوء فيها أكتر نهايات عصبية. المية بتحفز الجهاز العصبي المسؤول عن الاسترخاء.",
-        "english": "Areas we wash in wudu have most nerve endings. Water stimulates nervous system responsible for relaxation."
-      },
-      "example": {
-        "arabic": "عشان كدة النبي قال: 'إذا غضب أحدكم فليتوضأ'. المية بتعمل إعادة ضبط لأعصابك اللي بتغلي.",
-        "english": "That's why Prophet said: 'If one of you gets angry, let him do wudu'. Water resets your boiling nerves."
-      }
-    },
-    {
-      "id": "format-senses",
-      "title": {
-        "arabic": "فورمات الحواس",
-        "english": "Format Senses"
-      },
-      "description": {
-        "arabic": "مع كل قطرة مية، الذنوب والطاقة السلبية بتنزل معاها. أنت بتعمل فورمات لحواسك.",
-        "english": "With every drop of water, sins and negative energy fall with it. You're formatting your senses."
-      },
-      "example": {
-        "arabic": "عينك شافت حاجات غلط، ودنك سمعت نميمة، إيدك كتبت أذى، رجلك مشيت في طريق غلط. الوضوء بيغسل ده كله.",
-        "english": "Your eye saw wrong things, ear heard gossip, hand wrote harm, foot walked wrong path. Wudu washes all this."
+        "arabic": "عينينا شافت حاجات، وودانّا سمعت حاجات، وإيدينا عملت حاجات، ورجلينا مشيت أماكن. الوضوء طريقة نغسل بيها ده كله.\n\nقال لنا النبي ﷺ إن مع المية الأخطاء بتنزل. أنت مش محبوس فيها. بتقوم خفيف، جاهز لبداية جديدة.",
+        "english": "Our eyes saw things, our ears heard things, our hands did things and our feet went places. Wudu is a way of washing that off.\n\nThe Prophet ﷺ told us that with the water, mistakes fall away. You are not stuck with them. You stand up light, ready for a fresh start.",
+        "ur": "ہماری آنکھوں نے چیزیں دیکھیں، کانوں نے سنیں، ہاتھوں نے کام کیے اور پاؤں کہیں گئے۔ وضو اسے دھونے کا ایک طریقہ ہے۔\n\nنبی ﷺ نے ہمیں بتایا کہ پانی کے ساتھ خطائیں جھڑ جاتی ہیں۔ آپ ان میں پھنسے نہیں رہتے۔ آپ ہلکے ہو کر اٹھتے ہیں، نئے آغاز کے لیے تیار۔",
+        "fr": "Nos yeux ont vu des choses, nos oreilles en ont entendu, nos mains ont agi et nos pieds sont allés quelque part. Le wudu est une manière de laver tout cela.\n\nLe Prophète ﷺ nous a dit qu'avec l'eau, les fautes s'en vont. Rien ne t'oblige à les garder. Tu repars avec un cœur léger, prêt pour un nouveau départ.",
+        "es": "Nuestros ojos vieron cosas, nuestros oídos oyeron cosas, nuestras manos hicieron cosas y nuestros pies fueron a lugares. El wudu es una forma de lavar todo eso.\n\nEl Profeta ﷺ nos dijo que con el agua caen los errores. No tienes por qué cargar con ellos. Te levantas con el corazón ligero, listo para empezar de nuevo."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "الوضوء مش مجرد نظافة بدنية - لو كان كدة الشاور كان كفاية",
-      "english": "Wudu is not just physical cleanliness - if so, shower would be enough"
+      "arabic": "الوضوء وقفة، مش مجرد تنضيف",
+      "english": "Wudu is a pause, not just cleaning",
+      "ur": "وضو ایک ٹھہراؤ ہے، صرف صفائی نہیں",
+      "fr": "Le wudu est une pause, pas seulement un nettoyage",
+      "es": "El wudu es una pausa, no solo limpieza"
     },
     {
-      "arabic": "الوضوء هو 'غرفة عزل وتهيئة' - بيفصلك عن دوشة الدنيا ويجهزك للصلاة",
-      "english": "Wudu is 'decompression chamber' - separates you from world's noise and prepares you for prayer"
+      "arabic": "المية الباردة والنفس البطيء بيهدّوا الجسم",
+      "english": "Cool water and slow breathing calm the body",
+      "ur": "ٹھنڈا پانی اور آہستہ سانس جسم کو سکون دیتے ہیں",
+      "fr": "L'eau fraîche et la respiration lente calment le corps",
+      "es": "El agua fresca y la respiración lenta calman el cuerpo"
     },
     {
-      "arabic": "الصلاة ميتينج مع ملك الملوك - ماينفعش تدخل ورامات دماغك مليانة دوشة",
-      "english": "Prayer is meeting with King of Kings - can't enter with brain RAM full of noise"
-    },
-    {
-      "arabic": "الوضوء بيستهدف أطراف الجسم اللي فيها أكتر نهايات عصبية",
-      "english": "Wudu targets body extremities that have most nerve endings"
-    },
-    {
-      "arabic": "المية بتحفز الجهاز العصبي المسؤول عن الاسترخاء وتهدئة التوتر",
-      "english": "Water stimulates nervous system responsible for relaxation and calming tension"
-    },
-    {
-      "arabic": "النبي قال: 'إذا غضب أحدكم فليتوضأ' - المية بتعمل إعادة ضبط للأعصاب",
-      "english": "Prophet said: 'If one gets angry, let him do wudu' - water resets nerves"
-    },
-    {
-      "arabic": "الوضوء بيغسل الذنوب والطاقة السلبية اللي حواسك جمعتها طول اليوم",
-      "english": "Wudu washes sins and negative energy your senses collected throughout the day"
-    },
-    {
-      "arabic": "مع كل قطرة مية، الذنوب بتنزل - أنت بتعمل فورمات لحواسك عشان تبقى خفيف",
-      "english": "With every water drop, sins fall - you're formatting your senses to be light"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "mindful-wudu",
-      "title": {
-        "arabic": "وضوء بحضور ذهني",
-        "english": "Mindful Wudu"
-      },
-      "action": {
-        "arabic": "في صلاة واحدة بس النهاردة، ادخل تتوضى بحضور ذهني. افتح المية بالراحة. حس ببرودة المية وهي بتلمس وشك.",
-        "english": "For just one prayer today, do wudu with mindfulness. Open water slowly. Feel water's coolness as it touches your face."
-      },
-      "benefit": {
-        "arabic": "الحضور الذهني في الوضوء يحول الروتين لتجربة روحية عميقة",
-        "english": "Mindfulness in wudu transforms routine into deep spiritual experience"
-      }
-    },
-    {
-      "id": "visualize-cleansing",
-      "title": {
-        "arabic": "تخيل التطهير",
-        "english": "Visualize Cleansing"
-      },
-      "action": {
-        "arabic": "وأنت بتغسل كل عضو، تخيل إن كل التوتر والقلق والذنوب اللي عملتها من الصبح بتنزل مع المية دي في الحوض.",
-        "english": "As you wash each part, imagine all tension, anxiety, and sins you did since morning falling with this water into the sink."
-      },
-      "benefit": {
-        "arabic": "التخيل الواعي للتطهير يعمق الإحساس بالنقاء والخفة",
-        "english": "Conscious visualization of cleansing deepens feeling of purity and lightness"
-      }
-    },
-    {
-      "id": "intentional-washing",
-      "title": {
-        "arabic": "الغسل بنية",
-        "english": "Intentional Washing"
-      },
-      "action": {
-        "arabic": "وأنت بتغسل إيدك، انوي إنك بتغسلها من أي أذى. وأنت بتغسل رجلك، انوي إنك بتغسلها من أي طريق غلط.",
-        "english": "As you wash your hand, intend you're washing it from any harm. As you wash your foot, intend you're washing it from any wrong path."
-      },
-      "benefit": {
-        "arabic": "النية الواعية لكل عضو تربط الفعل المادي بالتطهير الروحي",
-        "english": "Conscious intention for each part connects physical act to spiritual purification"
-      }
-    },
-    {
-      "id": "completion-dua",
-      "title": {
-        "arabic": "دعاء الختام",
-        "english": "Completion Supplication"
-      },
-      "action": {
-        "arabic": "لما تخلص، خد نفس عميق وقول الدعاء: 'أشهد أن لا إله إلا الله، وأشهد أن محمداً عبده ورسوله، اللهم اجعلني من التوابين واجعلني من المتطهرين'.",
-        "english": "When you finish, take deep breath and say supplication: 'I bear witness there is no god but Allah, and Muhammad is His servant and messenger, O Allah make me among the repentant and make me among the purified'."
-      },
-      "benefit": {
-        "arabic": "دعاء الختام يختم التطهير البدني بالتطهير الروحي والنفسي",
-        "english": "Completion supplication seals physical purification with spiritual and psychological purification"
-      }
-    },
-    {
-      "id": "observe-khushoo",
-      "title": {
-        "arabic": "راقب الخشوع",
-        "english": "Observe Focus"
-      },
-      "action": {
-        "arabic": "راقب إحساسك وأنت رايح تصلي بعد الوضوء ده.. هتلاقي مستوى 'الخشوع' عندك اتضرب في عشرة!",
-        "english": "Observe your feeling as you go to pray after this wudu... you'll find your 'focus' level multiplied by ten!"
-      },
-      "benefit": {
-        "arabic": "ملاحظة الفرق في الخشوع يحفزك على الاستمرار في الوضوء الواعي",
-        "english": "Noticing difference in focus motivates you to continue mindful wudu"
-      }
+      "arabic": "بتقوم خفيف، جاهز لبداية جديدة",
+      "english": "You stand up light, ready for a fresh start",
+      "ur": "آپ ہلکے ہو کر اٹھتے ہیں، نئے آغاز کے لیے تیار",
+      "fr": "Tu repars avec un cœur léger, prêt pour un nouveau départ",
+      "es": "Te levantas con el corazón ligero, listo para empezar de nuevo"
     }
   ],
   "dailyAction": {
-    "arabic": "مشكلتنا إننا بنتوضى على الطيار الآلي. بنفتح الحنفية ونغسل وإحنا بنفكر هنتغدى إيه! النهاردة هنقفل الطيار الآلي ده.\n\nالتحدي: في صلاة واحدة بس النهاردة، ادخل تتوضى بـ 'حضور ذهني'.\n\n• افتح المية بالراحة.\n• حس ببرودة المية وهي بتلمس وشك، وتخيل إن كل التوتر والقلق والذنوب اللي عملتها من الصبح بتنزل مع المية دي في الحوض.\n• وأنت بتغسل إيدك، انوي إنك بتغسلها من أي أذى.\n• لما تخلص، خد نفس عميق وقول الدعاء: 'أشهد أن لا إله إلا الله، وأشهد أن محمداً عبده ورسوله، اللهم اجعلني من التوابين واجعلني من المتطهرين'.\n\nراقب إحساسك وأنت رايح تصلي بعد الوضوء ده.. هتلاقي مستوى 'الخشوع' عندك اتضرب في عشرة!",
-    "english": "Our problem is we do wudu on autopilot. We open the tap and wash while thinking what to have for lunch! Today we'll turn off this autopilot.\n\nThe challenge: For just one prayer today, do wudu with 'mindfulness'.\n\n• Open water slowly.\n• Feel water's coolness as it touches your face, and imagine all tension, anxiety, and sins you did since morning falling with this water into the sink.\n• As you wash your hand, intend you're washing it from any harm.\n• When you finish, take deep breath and say supplication: 'I bear witness there is no god but Allah, and Muhammad is His servant and messenger, O Allah make me among the repentant and make me among the purified'.\n\nObserve your feeling as you go to pray after this wudu... you'll find your 'focus' level multiplied by ten!"
+    "arabic": "في صلاة واحدة النهاردة، اتوضا ببطء. افتح المية بهدوء. حس بسقعتها على وشك. وأنت بتغسل كل عضو، سيب حاجة من يومك بهدوء. ولما تخلص، خد نفس وقول: 'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ'. وبعدين لاحظ إحساسك وأنت واقف تصلي.",
+    "english": "For one prayer today, do wudu slowly. Open the water gently. Feel how cool it is on your face. As you wash each part, quietly let go of something from your day. When you finish, take a breath and say: 'I bear witness that there is no god but Allah, and that Muhammad is His servant and messenger. O Allah, make me among those who turn back to You, and among those who keep themselves clean.' Then notice how you feel as you stand to pray.",
+    "ur": "آج ایک نماز کے لیے آہستہ آہستہ وضو کریں۔ پانی نرمی سے کھولیں۔ محسوس کریں کہ چہرے پر کتنا ٹھنڈا ہے۔ ہر حصہ دھوتے ہوئے اپنے دن کی کوئی بات خاموشی سے چھوڑ دیں۔ جب ختم کریں تو ایک سانس لیں اور کہیں: 'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ'۔ پھر دیکھیں کہ نماز کے لیے کھڑے ہوتے وقت آپ کو کیسا لگتا ہے۔",
+    "fr": "Pour une prière aujourd'hui, fais ton wudu lentement. Ouvre l'eau doucement. Sens combien elle est fraîche sur ton visage. En lavant chaque partie, laisse tranquillement partir quelque chose de ta journée. Quand tu as fini, respire et dis : « J'atteste qu'il n'y a de dieu qu'Allah, et que Muhammad est Son serviteur et Son messager. Ô Allah, fais de moi du nombre de ceux qui reviennent à Toi et de ceux qui se purifient. » Puis observe ce que tu ressens en te levant pour prier.",
+    "es": "En una oración de hoy, haz el wudu despacio. Abre el agua con suavidad. Siente lo fresca que está en tu cara. Al lavar cada parte, suelta en silencio algo de tu día. Cuando termines, respira y di: «Atestiguo que no hay más dios que Allah, y que Muhammad es Su siervo y Su mensajero. Oh Allah, hazme de los que se arrepienten y vuelven a Ti, y de los que se purifican». Luego fíjate cómo te sientes al ponerte de pie para rezar."
   },
   "conclusion": {
-    "arabic": "الخلاصة: الأمر في الأصل 'تعبدي' (بنقول حاضر يا رب).. بس الحكمة مبهرة. الوضوء مش مجرد شوية مية بنبل بيهم أعضائنا وإحنا سرحانين. الوضوء هو 'زرار إعادة الضبط' اللي بيفصلك عن طاحونة الدنيا، وبيهدي أعصابك، وبيجهز السوفتوير بتاعك عشان يعمل اتصال صح مع السماء.",
-    "english": "Conclusion: The matter is originally 'worship' (we say yes my Lord)... but the wisdom is dazzling. Wudu is not just some water we wet our parts with while distracted. Wudu is the 'reset button' that separates you from the world's grind, calms your nerves, and prepares your software to connect correctly with heaven."
+    "arabic": "الوضوء هو العتبة بين يومك المزحوم واللقاء الهادي مع ربنا.",
+    "english": "Wudu is the doorstep between your busy day and a quiet meeting with Allah.",
+    "ur": "وضو آپ کے مصروف دن اور اللہ کے ساتھ پرسکون ملاقات کے درمیان کی دہلیز ہے۔",
+    "fr": "Le wudu est le seuil entre ta journée chargée et un rendez-vous tranquille avec Allah.",
+    "es": "El wudu es el umbral entre tu día agitado y un encuentro tranquilo con Allah."
   },
   "prevEntry": "day-7-qadar-anxiety-antidote",
   "nextEntry": "day-9-prayer-airplane-mode"
