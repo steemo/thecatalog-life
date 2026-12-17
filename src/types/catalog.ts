@@ -45,10 +45,18 @@ export interface CatalogPractical {
   benefit: BilingualText;
 }
 
+/** Visual treatment for an entry. 'gentle' is the warm, illustrated, story-style layout. */
+export type CatalogTheme = 'default' | 'gentle';
+
+/** Which hand-built SVG illustration a 'gentle' entry shows in its hero. */
+export type CatalogIllustration = 'welcome' | 'seed';
+
 export interface CatalogEntry {
   id: string;
   slug: string;
   day: number;
+  theme?: CatalogTheme; // omitted = 'default'
+  illustration?: CatalogIllustration;
   title: BilingualText;
   subtitle?: BilingualText;
   metadata: CatalogMetadata;

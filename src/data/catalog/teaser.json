@@ -2,6 +2,8 @@
   "id": "teaser",
   "slug": "teaser",
   "day": 0,
+  "theme": "gentle",
+  "illustration": "welcome",
   "title": {
     "arabic": "اتفضل.. مفيش استعجال",
     "english": "Come In. There Is No Rush."

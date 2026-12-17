@@ -2,6 +2,8 @@
   "id": "day-1-manifesto",
   "slug": "day-1-manifesto",
   "day": 1,
+  "theme": "gentle",
+  "illustration": "seed",
   "title": {
     "arabic": "اتخلقت بقصد",
     "english": "Someone Made You on Purpose"
@@ -32,8 +34,8 @@
     {
       "id": "made-on-purpose",
       "title": {
-        "arabic": "اتخلقت بقصد",
-        "english": "Made on Purpose"
+        "arabic": "أنت هنا لسبب",
+        "english": "You Are Here for a Reason"
       },
       "content": {
         "arabic": "مفيش حاجة فيك جت بالصدفة. قلبك وعقلك وأسئلتك ومشاعرك، كلها اتخلقت بعناية. أنت هنا لأن ربنا أراد وجودك.",

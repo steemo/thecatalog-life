@@ -14,6 +14,7 @@ import { ArrowLeft, ArrowRight, Calendar, Clock, Tag } from 'lucide-react';
 import { getCatalogBySlug } from '@/data/catalog';
 import { useText, useDirection, useAppStore } from '@/lib/store';
 import type { CatalogSection, BilingualText } from '@/types/catalog';
+import GentleEntry from '@/features/catalog/GentleEntry';
 
 // Helper component to render bilingual text
 function BilingualContent({ text }: { text: BilingualText }) {
@@ -29,7 +30,7 @@ function BilingualContent({ text }: { text: BilingualText }) {
   return <>{language === 'ar' ? (text as any).arabic : (text as any).english}</>;
 }
 
-export default function CatalogEntryPage() {
+function StandardCatalogEntryPage() {
   const { slug } = useParams<{ slug: string }>();
 
   // Scroll to top when page loads
@@ -451,4 +452,20 @@ export default function CatalogEntryPage() {
       </div>
     </div>
   );
+}
+
+/**
+ * Chooses the layout for an entry. Entries marked theme "gentle" use the warm,
+ * illustrated layout; all others keep the standard one. Separate components
+ * (not a conditional return) keep React's hook order stable when navigating
+ * between the two layouts.
+ */
+export default function CatalogEntryPage() {
+  const { slug } = useParams<{ slug: string }>();
+  const entry = slug ? getCatalogBySlug(slug) : undefined;
+
+  if (entry?.theme === 'gentle') {
+    return <GentleEntry key={entry.slug} entry={entry} />;
+  }
+  return <StandardCatalogEntryPage key={slug} />;
 }
