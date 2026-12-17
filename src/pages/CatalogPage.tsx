@@ -159,17 +159,17 @@ export default function CatalogPage() {
   });
 
   const pageSubtitle = useText({
-    ar: 'رحلة 30 يوم لفهم دينك',
-    en: '30-Day Journey to Understand Your Religion',
-    ur: '30 دن کا سفر اپنے دین کو سمجھنے کے لیے',
+    ar: '٣٠ يوم تتعرّف فيهم على دينك، بالسرعة اللي تناسبك',
+    en: '30 Days to Know Your Faith, at Your Own Pace',
+    ur: '30 دن اپنے دین کو جاننے کے لیے، اپنی رفتار سے',
     fr: '',
     es: '',
   });
 
   const introText = useText({
-    ar: 'تخيل لو اشتريت أحدث طيارة في العالم، بس قررت تسوقها زي العجلة... المشكلة مش في الطيارة، المشكلة إنك رميت الكتالوج. ولله المثل الأعلى.. الإنسان هو أعقد ماكينة في الكون، والدين هو الكتالوج.',
-    en: 'Imagine you bought the most advanced airplane in the world, but decided to drive it like a bicycle... The problem is not with the airplane, the problem is you threw away the catalog. And to Allah belongs the highest example... The human is the most complex machine in the universe, and religion is the catalog.',
-    ur: 'تصور کریں کہ آپ نے دنیا کا جدید ترین ہوائی جہاز خریدا، لیکن اسے سائیکل کی طرح چلانے کا فیصلہ کیا... مسئلہ ہوائی جہاز میں نہیں، مسئلہ یہ ہے کہ آپ نے کیٹلاگ پھینک دیا۔ اور اللہ کے لیے سب سے اعلیٰ مثال ہے... انسان کائنات کی سب سے پیچیدہ مشین ہے، اور دین کیٹلاگ ہے۔',
+    ar: 'فكّر في حد صنعك بعناية كبيرة، وبيحبك. تفتكر كان عايزك تعرف إيه؟ دي رحلة ٣٠ يوم، خطوة صغيرة كل يوم. مش امتحان، وأنت اللي بتحدد السرعة.',
+    en: 'Think of someone who made you with great care, and who loves you. What would they want you to know? This is a 30-day walk, one small step a day. It is not a test, and you set the pace.',
+    ur: 'ایسے شخص کے بارے میں سوچیں جس نے آپ کو بڑی توجہ سے بنایا اور جو آپ سے محبت کرتا ہے۔ وہ آپ کو کیا بتانا چاہے گا؟ یہ 30 دن کا سفر ہے، روزانہ ایک چھوٹا قدم۔ یہ امتحان نہیں، رفتار آپ طے کرتے ہیں۔',
     fr: '',
     es: '',
   });

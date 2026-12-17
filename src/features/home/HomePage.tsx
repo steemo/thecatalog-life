@@ -16,9 +16,9 @@ import Head from '../shared/Head';
 
 export default function HomePage() {
   const heroTitle = useText({
-    ar: 'نظام التشغيل الروحي الكامل',
-    en: 'Your Complete Spiritual Operating System',
-    ur: 'آپ کا مکمل روحانی آپریٹنگ سسٹم',
+    ar: 'رحلة إيمان متكاملة',
+    en: 'A Complete Journey of Faith',
+    ur: 'ایمان کا مکمل سفر',
     fr: '',
     es: '',
   });
@@ -64,17 +64,17 @@ export default function HomePage() {
   });
 
   const catalogTagline = useText({
-    ar: 'رحلة 30 يوم لفهم دينك',
-    en: '30-Day Journey to Understand Your Religion',
-    ur: '30 دن کا سفر اپنے دین کو سمجھنے کے لیے',
+    ar: '٣٠ يوم تتعرّف فيهم على دينك، بالسرعة اللي تناسبك',
+    en: '30 Days to Know Your Faith, at Your Own Pace',
+    ur: '30 دن اپنے دین کو جاننے کے لیے، اپنی رفتار سے',
     fr: '',
     es: '',
   });
 
   const catalogDesc = useText({
-    ar: 'الدين كدليل استخدام للإنسان. فهم عملي وعصري للممارسات الإسلامية بلغة جيلك.',
-    en: 'Religion as user manual for humans. Practical, modern understanding of Islamic practices in your generation\'s language.',
-    ur: 'دین انسان کے لیے صارف دستی کے طور پر۔ اسلامی طریقوں کی عملی، جدید سمجھ آپ کی نسل کی زبان میں۔',
+    ar: 'افهم دينك بلطف وبكلام واضح، بخطوة صغيرة كل يوم.',
+    en: 'Understand your faith with kindness and clear words, one small step a day.',
+    ur: 'اپنے دین کو نرمی اور آسان الفاظ میں سمجھیں، روزانہ ایک چھوٹے قدم کے ساتھ۔',
     fr: '',
     es: '',
   });
@@ -107,9 +107,9 @@ export default function HomePage() {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
       <Head
         config={{
-          title: 'The Catalog - Your Life\'s User Manual',
+          title: 'The Catalog - 30 Days to Know Your Faith',
           description:
-            'Two complementary journeys: Quranic Fabric for psychological healing through Surahs, and The Catalog for understanding your religion in 30 days.',
+            'Two complementary journeys: Quranic Fabric for psychological healing through Surahs, and The Catalog, a gentle 30-day journey to know your faith at your own pace.',
           keywords: [
             'The Catalog',
             'Islam',
@@ -117,8 +117,8 @@ export default function HomePage() {
             'psychological healing',
             'religion',
             'understanding Islam',
-            'operating system',
-            'user manual',
+            'beginner friendly',
+            '30 days',
             'Arabic',
             'English',
           ],
@@ -354,9 +354,9 @@ export default function HomePage() {
               </p>
               <p className="text-xl font-bold text-primary-600 dark:text-primary-400 pt-4">
                 {useText({
-                  ar: 'معاً = نظام التشغيل الروحي الكامل',
-                  en: 'Together = Complete Spiritual Operating System',
-                  ur: 'ایک ساتھ = مکمل روحانی آپریٹنگ سسٹم',
+                  ar: 'معاً = رحلة إيمان متكاملة',
+                  en: 'Together = A Complete Journey of Faith',
+                  ur: 'ایک ساتھ = ایمان کا مکمل سفر',
                   fr: '',
                   es: '',
                 })}

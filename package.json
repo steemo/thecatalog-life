@@ -1,7 +1,7 @@
 {
   "name": "the-catalog",
   "version": "1.0.0",
-  "description": "The Catalog - Your Life's User Manual. 30 Days to Understand Religion as an Operating System.",
+  "description": "The Catalog - 30 Days to Know Your Faith. A gentle 30-day journey into Islam. One short read a day, no pressure, questions welcome.",
   "type": "module",
   "scripts": {
     "dev": "vite",
