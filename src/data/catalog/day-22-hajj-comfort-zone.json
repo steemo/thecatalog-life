@@ -1,109 +1,172 @@
 {
-  "id": "day-22",
-  "day": 22,
+  "id": "day-22-hajj-comfort-zone",
   "slug": "day-22-hajj-comfort-zone",
+  "day": 22,
+  "theme": "gentle",
+  "illustration": "cloth",
   "title": {
-    "arabic": "الحج (الخروج من منطقة الراحة)",
-    "english": "Hajj (Leaving the Comfort Zone)"
+    "arabic": "الحج بيعلّمنا إيه بجد؟",
+    "english": "What Is Hajj Really About?",
+    "ur": "حج دراصل ہمیں کیا سکھاتا ہے؟",
+    "fr": "Que nous enseigne vraiment le Hajj ?",
+    "es": "¿De qué trata realmente el Hajj?"
   },
   "subtitle": {
-    "arabic": "ليه 'الكتالوج' بيجبرك تقلع الـ Avatar بتاعك؟ (مؤتمر المساواة)",
-    "english": "Why does 'The Catalogue' force you to remove your Avatar? (The Equality Conference)"
+    "arabic": "رحلة الكل فيها بيلبس نفس القماش البسيط",
+    "english": "A journey where everyone wears the same simple cloth",
+    "ur": "ایک سفر جس میں سب ایک جیسا سادہ کپڑا پہنتے ہیں",
+    "fr": "Un voyage où chacun porte le même tissu simple",
+    "es": "Un viaje donde todos visten la misma tela sencilla"
   },
   "metadata": {
     "day": 22,
-    "type": "pillar",
-    "pillar": "hajj",
-    "week": 4,
-    "readTime": 10,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "arabic": "الحج", "english": "hajj" },
-      { "arabic": "المساواة", "english": "equality" },
-      { "arabic": "الأنا", "english": "ego" },
-      { "arabic": "منطقة-الراحة", "english": "comfort-zone" },
-      { "arabic": "الإحرام", "english": "ihram" },
-      { "arabic": "الطبقية", "english": "classism" }
+      {
+        "arabic": "الحج",
+        "english": "Hajj",
+        "ur": "حج",
+        "fr": "Hajj",
+        "es": "Hajj"
+      },
+      {
+        "arabic": "المساواة",
+        "english": "equality",
+        "ur": "برابری",
+        "fr": "égalité",
+        "es": "igualdad"
+      },
+      {
+        "arabic": "البساطة",
+        "english": "simplicity",
+        "ur": "سادگی",
+        "fr": "simplicité",
+        "es": "sencillez"
+      }
     ]
   },
   "hook": {
-    "arabic": "أهلاً بيك في الأسبوع الرابع والأخير (أسبوع أسلوب الحياة). بعد ما ظبطنا القناعات، وشحنا البطارية، ونضفنا السيستم.. جه الوقت إننا ننزل للشارع، ونتعامل مع الناس، ونعيش بالكتالوج.\n\nوهنبدأ بأعظم تجربة لتدمير 'الطبقية' في التاريخ: الحج.",
-    "english": "Welcome to the fourth and final week (Lifestyle Week). After we fixed our beliefs, charged our battery, and cleaned the system.. it's time to go to the street, deal with people, and live by The Catalogue.\n\nAnd we'll start with the greatest experiment for destroying 'classism' in history: Hajj."
+    "arabic": "الحج رحلة لمكة بيعملها المسلمون القادرون مرة في العمر. ملايين من كل بلد ولغة وخلفية بيمشوا نفس الطريق مع بعض. إيه اللي بيعلّمنا إياه ده؟",
+    "english": "Hajj is a journey to Makkah that Muslims who are able make once in a lifetime. Millions of people from every country, language and background walk the same path together. What does it teach us?",
+    "ur": "حج مکہ کا ایک سفر ہے جو استطاعت رکھنے والے مسلمان زندگی میں ایک بار کرتے ہیں۔ ہر ملک، زبان اور پس منظر کے لاکھوں لوگ ایک ہی راستے پر ساتھ چلتے ہیں۔ یہ ہمیں کیا سکھاتا ہے؟",
+    "fr": "Le Hajj est un voyage à La Mecque que les musulmans qui en ont les moyens font une fois dans leur vie. Des millions de personnes de tous les pays, de toutes les langues et de tous les milieux marchent ensemble sur le même chemin. Que nous enseigne-t-il ?",
+    "es": "El Hajj es un viaje a La Meca que los musulmanes que pueden hacen una vez en la vida. Millones de personas de todos los países, idiomas y orígenes caminan juntas por el mismo camino. ¿Qué nos enseña?"
   },
   "mainConcept": {
-    "arabic": "الحج هو أكبر عملية مسح للغرور والعنصرية والطبقية في تاريخ البشرية. رحلة بتكسر منطقة راحتك، عشان تعلمك إنك أغنى بكتير من غير الأشياء اللي أنت فاكر إنك ماتقدرش تعيش من غيرها.",
-    "english": "Hajj is the biggest Format operation for arrogance, racism, and classism in human history. A journey that breaks your comfort zone to teach you that you're much richer without the things you think you can't live without."
+    "arabic": "الحج رحلة بساطة ومساواة. لأيام قليلة، الناس بتطلع من منطقة راحتها وبتحط ألقابها، فيفضل قلب متوجه لربنا. هو للقادرين، ودروسه مفتوحة للجميع.",
+    "english": "Hajj is a journey of simplicity and equality. For a few days, people step out of their comfort zones and set down their titles, so that what remains is a heart turning to Allah. It is for those who are able, and its lessons are open to everyone.",
+    "ur": "حج سادگی اور برابری کا سفر ہے۔ چند دن کے لیے لوگ اپنی آرام دہ جگہ سے نکلتے ہیں اور اپنے القاب رکھ دیتے ہیں، تاکہ جو باقی رہے وہ اللہ کی طرف متوجہ دل ہو۔ یہ استطاعت رکھنے والوں کے لیے ہے، اور اس کے اسباق سب کے لیے کھلے ہیں۔",
+    "fr": "Le Hajj est un voyage de simplicité et d'égalité. Pendant quelques jours, les gens sortent de leur zone de confort et déposent leurs titres, pour qu'il ne reste qu'un cœur tourné vers Allah. Il est destiné à celles et ceux qui en ont les moyens, et ses leçons sont ouvertes à tous.",
+    "es": "El Hajj es un viaje de sencillez e igualdad. Durante unos días, la gente sale de su zona de confort y deja a un lado sus títulos, para que lo que quede sea un corazón que se vuelve hacia Allah. Es para quienes pueden, y sus lecciones están abiertas a todos."
   },
   "sections": [
     {
-      "id": "avatar-game",
+      "id": "titles",
       "title": {
-        "arabic": "لعبة الـ Avatars (الشخصيات الافتراضية)",
-        "english": "The Avatars Game (Virtual Characters)"
+        "arabic": "نحط ألقابنا",
+        "english": "Setting Down Our Titles",
+        "ur": "اپنے القاب رکھ دینا",
+        "fr": "Déposer nos titres",
+        "es": "Dejar nuestros títulos"
       },
       "content": {
-        "arabic": "تخيل إنك بتلعب لعبة فيديو، في اللعبة دي أنت بتشتري لشخصيتك لبس غالي، أسلحة، وبتديله لقب مميز.\n\nالمشكلة بتحصل لما 'تندمج' في اللعبة لدرجة إنك تصدق إنك 'أنت' الشخصية دي بجد!\n\nإحنا في الدنيا بنعمل كدة بالظبط. بنعرف نفسنا بـ: 'أنا المهندس فلان'، 'أنا المدير التنفيذي'، 'أنا اللي لابس رولكس وراكب مرسيدس'، 'أنا اللي عيلتي كذا'.\n\nومع الوقت، الأنا بتتنفخ، وبنبص للناس اللي شخصيتهم أبسط مننا بنظرة فوقية.",
-        "english": "Imagine you're playing a video game, in this game you buy your character (Avatar) expensive clothes, weapons, and give him a VIP title.\n\nThe problem happens when you 'merge' with the game to the point where you believe you 'are' that Avatar for real!\n\nWe do exactly this in life. We define ourselves as: 'I'm Engineer So-and-so', 'I'm the CEO', 'I'm the one wearing Rolex and driving Mercedes', 'I'm the one whose family is such-and-such'.\n\nAnd over time, the Ego inflates, and we look at people whose Avatar is simpler than ours with a superior gaze."
+        "arabic": "في الحياة اليومية بنشيل ألقاب: شغلنا وعربيتنا واسم عيلتنا. الألقاب دي ممكن تخلينا نحس إننا كبار أو صغار جنب غيرنا. في الحج، الألقاب بتتحط على جنب. الناس بتبص لبعض كبني آدمين.",
+        "english": "In daily life we carry labels: our job, our car, our family name. These can make us feel big or small next to others. At Hajj, the labels are set aside. People look at each other simply as people.",
+        "ur": "روزمرہ زندگی میں ہم لیبل اٹھائے پھرتے ہیں: ہماری نوکری، ہماری گاڑی، ہمارے خاندان کا نام۔ یہ لیبل ہمیں دوسروں کے مقابلے میں بڑا یا چھوٹا محسوس کروا سکتے ہیں۔ حج میں یہ لیبل ایک طرف رکھ دیے جاتے ہیں۔ لوگ ایک دوسرے کو بس انسان کی نظر سے دیکھتے ہیں۔",
+        "fr": "Dans la vie de tous les jours, nous portons des étiquettes : notre métier, notre voiture, notre nom de famille. Elles peuvent nous faire sentir grands ou petits face aux autres. Pendant le Hajj, les étiquettes sont mises de côté. Les gens se regardent simplement comme des êtres humains.",
+        "es": "En la vida diaria llevamos etiquetas: nuestro trabajo, nuestro coche, nuestro apellido. Pueden hacernos sentir grandes o pequeños frente a los demás. En el Hajj, las etiquetas se dejan a un lado. Las personas se miran simplemente como personas."
       }
     },
     {
-      "id": "dress-code",
+      "id": "simple-clothes",
       "title": {
-        "arabic": "الـ Dress Code (كود اللبس الموحد)",
-        "english": "The Dress Code (Unified Dress Code)"
+        "arabic": "نفس الهدوم البسيطة",
+        "english": "The Same Simple Clothes",
+        "ur": "ایک جیسے سادہ کپڑے",
+        "fr": "Les mêmes vêtements simples",
+        "es": "La misma ropa sencilla"
       },
       "content": {
-        "arabic": "عشان كدة، 'المصمم' فرض عليك المؤتمر العالمي ده مرة واحدة في العمر كحد أدنى.\n\nأول قاعدة في المؤتمر ده: 'ممنوع الدخول بالشخصية الافتراضية بتاعك'.\n\nعشان تدخل منطقة الحرم، لازم تقلع كل هدومك (اللي بتعبر عن رصيدك في البنك ومكانتك الاجتماعية)، وتلبس حتتين قماش بيض مش متخيطين (الإحرام).\n\nالملياردير بيلبس نفس الحتتين اللي بيلبسهم عامل النظافة. والوزير بيمشي حافي الكتف جنب الفلاح.\n\nالمنظر ده بيعمل صدمة لعقلك الباطن: 'كل الألقاب دي كانت وهم! إحنا في الحقيقة زي بعض بالملي'.",
-        "english": "That's why 'The Designer' imposed this global conference on you at least once in a lifetime.\n\nFirst rule in this conference: 'Entry with your Avatar is prohibited'.\n\nTo enter the Haram area, you must remove all your clothes (which express your bank balance and social status), and wear two pieces of unsewn white cloth (Ihram).\n\nThe billionaire wears the same two pieces that the cleaner wears. And the minister walks bare-shouldered next to the farmer.\n\nThis scene shocks your subconscious: 'All these titles were an illusion! We're actually exactly the same'."
+        "arabic": "الرجالة بتدخل حالة اسمها الإحرام، بلبس قطعتين من القماش الأبيض البسيط. والستات بتلبس لبسها المحتشم المعتاد. الغني ومش غني بيقفوا جنب بعض بنفس البساطة. حجاج كتير بيقولوا إن ده بيخليهم يحسوا قد إيه إحنا مشتركين.",
+        "english": "Men enter a state called ihram, wearing two pieces of plain white cloth. Women wear their usual modest clothing. The rich and the not-so-rich stand side by side in the same simple way. Many pilgrims say it makes them feel how much we share.",
+        "ur": "مرد احرام کی حالت میں داخل ہوتے ہیں اور سفید سادہ کپڑے کے دو ٹکڑے پہنتے ہیں۔ خواتین اپنا معمول کا باوقار لباس پہنتی ہیں۔ امیر اور کم امیر ایک ہی سادگی کے ساتھ ساتھ کھڑے ہوتے ہیں۔ بہت سے حاجی کہتے ہیں کہ اس سے انہیں احساس ہوتا ہے کہ ہم کتنا کچھ ایک جیسا رکھتے ہیں۔",
+        "fr": "Les hommes entrent dans un état appelé ihram, en portant deux pièces de tissu blanc tout simple. Les femmes portent leur tenue pudique habituelle. Les riches et les moins riches se tiennent côte à côte, dans la même simplicité. Beaucoup de pèlerins disent que cela leur fait sentir tout ce que nous avons en commun.",
+        "es": "Los hombres entran en un estado llamado ihram, con dos piezas de tela blanca sencilla. Las mujeres llevan su ropa modesta habitual. Ricos y no tan ricos están lado a lado, de la misma manera sencilla. Muchos peregrinos dicen que les hace sentir cuánto compartimos."
       }
     },
     {
-      "id": "final-rehearsal",
+      "id": "most-honoured",
       "title": {
-        "arabic": "بروفة النهاية (The Rehearsal)",
-        "english": "The Final Rehearsal"
+        "arabic": "مين الأكرم؟",
+        "english": "Who Is Most Honoured?",
+        "ur": "سب سے معزز کون؟",
+        "fr": "Qui est le plus honoré ?",
+        "es": "¿Quién es el más honrado?"
       },
       "content": {
-        "arabic": "لبس الإحرام ده مش مجرد يونيفورم، ده حرفياً 'كفن'.\n\nالحج هو بروفة ليوم القيامة.\n\nالكتالوج بياخدك من بيتك، وسريرك المريح (منطقة الراحة)، وبيحطك في زحمة وسط ملايين البشر في حر الشمس، وأنت متجرد من كل حاجة.. عشان يوريك 'اللقطة الأخيرة' في حياتك هتبقى عاملة إزاي.\n\nاللقطة اللي هتقف فيها قدام ربنا مفيش معاك غير 'البرنامج' بتاعك (قلبك وعملك). مفيش واسطة، مفيش برستيج.",
-        "english": "The Ihram clothing isn't just a uniform, it's literally a 'shroud'.\n\nHajj is a Rehearsal for Judgement Day.\n\nThe Catalogue takes you from your home and comfortable bed (Comfort Zone), and places you in a crowd amongst millions of people in the sun's heat, whilst you're stripped of everything.. to show you what 'the final scene' of your life will look like.\n\nThe scene where you'll stand before your Lord with nothing except your 'software' (your heart and deeds). No connections, no prestige."
+        "arabic": "ربنا قال: 'يا أيها الناس إنا خلقناكم من ذكر وأنثى وجعلناكم شعوباً وقبائل لتعارفوا إن أكرمكم عند الله أتقاكم.' الأكرم مش صاحب الفلوس أو اللقب. الأكرم هو الأكثر يقظة وقرباً لربنا.",
+        "english": "Allah says: 'O people, We created you from a male and a female, and made you into peoples and tribes so that you may know one another. Indeed, the most honoured of you in the sight of Allah is the most mindful of you.' (Quran 49:13) Honour is not about money or titles. It is about a heart that is mindful of Allah.",
+        "ur": "اللہ فرماتا ہے: 'اے لوگو، ہم نے تمہیں ایک مرد اور ایک عورت سے پیدا کیا، اور تمہیں قوموں اور قبیلوں میں بنایا تاکہ تم ایک دوسرے کو پہچانو۔ بے شک اللہ کے نزدیک تم میں سب سے معزز وہ ہے جو تم میں سب سے زیادہ پرہیزگار ہے۔' (قرآن 49:13) عزت پیسوں یا القاب کی نہیں۔ عزت اس دل کی ہے جو اللہ کو یاد رکھتا ہے۔",
+        "fr": "Allah dit : « Ô gens, Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des peuples et des tribus pour que vous vous connaissiez. Le plus honoré d'entre vous auprès d'Allah est le plus attentif à Lui. » (Coran 49:13) L'honneur ne vient ni de l'argent ni des titres. Il vient d'un cœur attentif à Allah.",
+        "es": "Allah dice: «Oh, gentes, os creamos de un varón y una mujer, y os hicimos pueblos y tribus para que os conozcáis. El más honrado de vosotros ante Allah es el más consciente de Él». (Corán 49:13) El honor no viene del dinero ni de los títulos. Viene de un corazón consciente de Allah."
       }
     },
     {
-      "id": "lesson-no-travel-needed",
+      "id": "spirit-anywhere",
       "title": {
-        "arabic": "الدرس: مش لازم تسافر عشان تحج!",
-        "english": "The Lesson: You don't have to travel to perform Hajj!"
+        "arabic": "روح الحج في أي مكان",
+        "english": "The Spirit of Hajj, Anywhere",
+        "ur": "حج کی روح، کہیں بھی",
+        "fr": "L'esprit du Hajj, partout",
+        "es": "El espíritu del Hajj, en cualquier lugar"
       },
       "content": {
-        "arabic": "طب لو أنا شاب لسه ببدأ حياتي ومش معايا فلوس الحج؟ هل الركن ده ملوش لازمة في حياتي دلوقتي؟ أكيد لأ.\n\nالحج 'رحلة'، بس قبل ما يكون رحلة هو 'فلسفة حياة'.\n\nفلسفة الحج بتقولك:\n- ماتحكمش على حد بشكله\n- ماتتكبرش على عامل البنزينة ولا الجرسون\n- ماتخليش الماركات هي اللي تديك قيمتك\n\nقيمتك الحقيقية في 'تقواك' ونضافة قلبك، مش في الشخصية الافتراضية اللي أنت مستخبي وراها.",
-        "english": "But what if I'm a young person just starting life and don't have money for Hajj? Is this pillar useless in my life right now? Definitely not.\n\nHajj is a 'journey', but before being a journey it's a 'life philosophy'.\n\nThe philosophy of Hajj tells you:\n- Don't judge anyone by their appearance\n- Don't be arrogant towards the petrol station worker or the waiter\n- Don't let brands give you your value\n\nYour real value is in your 'taqwa' and purity of heart, not in the Avatar you're hiding behind."
+        "arabic": "مش كل الناس تقدر تسافر للحج، وده عادي. ربنا مبيطلبش اللي مش بنقدر عليه. بس روحه للجميع: متحكمش على حد من لبسه أو شغله، واشكر اللي بيساعدك، وافتكر إن قيمتك في قلبك.",
+        "english": "Not everyone can travel for Hajj, and that is fine. Allah does not ask for what we cannot do. But its spirit is for everyone: do not judge people by their clothes or jobs, thank the people who help us, and remember that our worth is in the heart.",
+        "ur": "ہر کوئی حج کے لیے سفر نہیں کر سکتا، اور یہ ٹھیک ہے۔ اللہ وہ نہیں مانگتا جو ہم کر ہی نہیں سکتے۔ مگر اس کی روح سب کے لیے ہے: لوگوں کو ان کے کپڑوں یا کام سے نہ پرکھیں، مدد کرنے والوں کا شکریہ ادا کریں، اور یاد رکھیں کہ ہماری قدر دل میں ہے۔",
+        "fr": "Tout le monde ne peut pas voyager pour le Hajj, et ce n'est pas grave. Allah ne demande pas ce que nous ne pouvons pas faire. Mais son esprit est pour tous : ne juge pas les gens sur leurs vêtements ou leur métier, remercie celles et ceux qui t'aident, et souviens-toi que notre valeur est dans le cœur.",
+        "es": "No todo el mundo puede viajar para el Hajj, y está bien. Allah no pide lo que no podemos hacer. Pero su espíritu es para todos: no juzgues a la gente por su ropa o su trabajo, da las gracias a quienes te ayudan, y recuerda que nuestro valor está en el corazón."
       }
     }
   ],
-  "conclusion": {
-    "arabic": "الحج هو أكبر عملية مسح للغرور والعنصرية والطبقية في تاريخ البشرية. رحلة بتكسر منطقة راحتك، عشان تعلمك إنك أغنى بكتير من غير الأشياء اللي أنت فاكر إنك ماتقدرش تعيش من غيرها.",
-    "english": "Hajj is the biggest Format operation for arrogance, racism, and classism in human history. A journey that breaks your comfort zone to teach you that you're much richer without the things you think you can't live without."
-  },
-  "challenge": {
-    "title": {
-      "arabic": "تحدي اليوم (Action Plan)",
-      "english": "Today's Challenge (Action Plan)"
+  "keyTakeaways": [
+    {
+      "arabic": "الحج رحلة بساطة ومساواة، للقادرين",
+      "english": "Hajj is a journey of simplicity and equality, for those who are able",
+      "ur": "حج سادگی اور برابری کا سفر ہے، استطاعت رکھنے والوں کے لیے",
+      "fr": "Le Hajj est un voyage de simplicité et d'égalité, pour celles et ceux qui le peuvent",
+      "es": "El Hajj es un viaje de sencillez e igualdad, para quienes pueden"
     },
-    "description": {
-      "arabic": "عايزين نعيش 'روح الإحرام' والتجرد النهاردة في الشارع، ونكسر الـ Ego بتاعنا بحاجة عملية.",
-      "english": "We want to live the 'spirit of Ihram' and detachment today in the street, and break our Ego with something practical."
+    {
+      "arabic": "الأكرم هو الأكثر يقظة لربنا",
+      "english": "The most honoured is the most mindful of Allah",
+      "ur": "سب سے معزز وہ ہے جو اللہ کو سب سے زیادہ یاد رکھتا ہے",
+      "fr": "Le plus honoré est le plus attentif à Allah",
+      "es": "El más honrado es el más consciente de Allah"
     },
-    "action": {
-      "arabic": "التحدي (تحدي كسر الأنا):\n\nالنهاردة، اختار شخص من 'الجنود المجهولين' اللي بنشوفهم كل يوم وبنتعامل معاهم كأنهم آلات (عامل النظافة في الشارع، فرد الأمن على البوابة، عامل الدليفري، أو عامل البوفيه في الشغل).\n\nروحله مخصوص، بص في عينه مباشرة، وابتسم ابتسامة حقيقية، وقوله: 'أنا بس حبيت أقولك شكراً على تعبك، ربنا يباركلك ويديك الصحة.'\n\n(ولو تقدر تديله عيدية بسيطة في إيده من غير ما تحسسه بتفضل، يبقى عظيم).\n\nاللحظة اللي هتنزل فيها من 'برجك العاجي' وتتواصل معاه كـ 'إنسان لإنسان' (ند لند).. هي دي اللحظة اللي الأنا بتاعك هيتكسر فيها، وهتحس بـ 'خفة' التجرد كأنك لابس الإحرام بالظبط.",
-      "english": "The Challenge (The Ego-Drop Challenge):\n\nToday, choose a person from the 'unknown soldiers' we see every day and treat like machines (street cleaner, security guard at the gate, delivery worker, or cafeteria worker at work).\n\nGo to them specifically, make direct eye contact, smile a genuine smile, and tell them: 'I just wanted to thank you for your effort, may Allah bless you and give you health.'\n\n(And if you can give them a simple gift in their hand without making them feel patronised, that's great).\n\nThe moment you descend from your 'ivory tower' and connect with them as 'human to human' (peer to peer).. that's the moment your Ego will break, and you'll feel the 'lightness' of detachment as if you're wearing Ihram exactly."
+    {
+      "arabic": "روحه مفتوحة للجميع كل يوم",
+      "english": "Its spirit is open to everyone, every day",
+      "ur": "اس کی روح ہر کسی کے لیے ہر دن کھلی ہے",
+      "fr": "Son esprit est ouvert à tous, chaque jour",
+      "es": "Su espíritu está abierto a todos, cada día"
     }
+  ],
+  "dailyAction": {
+    "arabic": "النهاردة اشكر واحد بيشتغل في هدوء عشانك: عامل نظافة أو حارس أو دليفري. بص في عينه، وابتسم وقول: 'شكراً على مجهودك. ربنا يبارك فيك.' ولو حسيتها طبيعية، هدية صغيرة بلطف مرحب بيها.",
+    "english": "Today, thank one person who works quietly for you: a cleaner, a guard, a delivery worker. Look them in the eye, smile and say: 'Thank you for your effort. May Allah bless you.' If it feels natural, a small gift, given kindly, is welcome.",
+    "ur": "آج کسی ایک ایسے شخص کا شکریہ ادا کریں جو خاموشی سے آپ کے لیے کام کرتا ہے: صفائی کرنے والا، گارڈ، ڈیلیوری والا۔ ان کی آنکھوں میں دیکھیں، مسکرائیں اور کہیں: 'آپ کی محنت کا شکریہ۔ اللہ آپ کو برکت دے۔' اگر مناسب لگے تو نرمی سے دیا گیا ایک چھوٹا سا تحفہ بھی اچھا ہے۔",
+    "fr": "Aujourd'hui, remercie une personne qui travaille discrètement pour toi : agent d'entretien, gardien, livreur. Regarde-la dans les yeux, souris et dis : « Merci pour votre effort. Qu'Allah vous bénisse. » Si cela te semble naturel, un petit cadeau offert avec gentillesse est le bienvenu.",
+    "es": "Hoy, da las gracias a una persona que trabaja en silencio para ti: alguien de limpieza, un guardia, un repartidor. Mírala a los ojos, sonríe y di: «Gracias por tu esfuerzo. Que Allah te bendiga». Si te sale natural, un pequeño regalo hecho con cariño es bienvenido."
   },
-  "hashtags": [
-    "#الكتالوج",
-    "#اليوم_الثاني_والعشرون",
-    "#الحج",
-    "#Avatar",
-    "#Ego_Death",
-    "#منطقة_الراحة",
-    "#المساواة_العالمية"
-  ]
+  "conclusion": {
+    "arabic": "محدش أكتر أو أقل بسبب لبسه. القلب هو المكان اللي كلنا فيه زي بعض.",
+    "english": "No one is more or less because of what they wear. The heart is where we are all the same.",
+    "ur": "کوئی اپنے لباس کی وجہ سے زیادہ یا کم نہیں۔ دل وہ جگہ ہے جہاں ہم سب ایک جیسے ہیں۔",
+    "fr": "Personne n'est plus ou moins à cause de ce qu'il porte. Le cœur est l'endroit où nous sommes tous pareils.",
+    "es": "Nadie es más ni menos por lo que viste. El corazón es el lugar donde todos somos iguales."
+  },
+  "prevEntry": "day-21-laylat-al-qadr",
+  "nextEntry": "day-23-prohibitions-firewall"
 }

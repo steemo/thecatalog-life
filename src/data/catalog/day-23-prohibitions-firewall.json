@@ -1,123 +1,172 @@
 {
-  "id": "day-23",
-  "day": 23,
+  "id": "day-23-prohibitions-firewall",
   "slug": "day-23-prohibitions-firewall",
+  "day": 23,
+  "theme": "gentle",
+  "illustration": "fence",
   "title": {
-    "arabic": "المحرمات (درع الحماية الإلهي)",
-    "english": "Prohibitions (Divine Protection Shield)"
+    "arabic": "ليه الإسلام بيقول لأ لبعض الحاجات؟",
+    "english": "Why Does Islam Say No to Some Things?",
+    "ur": "اسلام کچھ چیزوں کو منع کیوں کرتا ہے؟",
+    "fr": "Pourquoi l'islam dit-il non à certaines choses ?",
+    "es": "¿Por qué el islam dice no a algunas cosas?"
   },
   "subtitle": {
-    "arabic": "ليه ربنا قال 'لأ'؟ (أنت محمي.. مش محروم)",
-    "english": "Why did Allah say 'No'? (You are protected.. not deprived)"
+    "arabic": "السور حوالين الجنينة رعاية، مش قفص",
+    "english": "A fence around a garden is care, not a cage",
+    "ur": "باغ کے گرد باڑ حفاظت ہے، پنجرہ نہیں",
+    "fr": "Une clôture autour d'un jardin est un soin, pas une cage",
+    "es": "Una valla alrededor de un jardín es cuidado, no una jaula"
   },
   "metadata": {
     "day": 23,
-    "type": "pillar",
-    "pillar": "prohibitions",
-    "week": 4,
-    "readTime": 12,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "arabic": "المحرمات", "english": "prohibitions" },
-      { "arabic": "الحماية", "english": "protection" },
-      { "arabic": "الفص الجبهي", "english": "prefrontal-cortex" },
-      { "arabic": "نظام الحماية", "english": "firewall" },
-      { "arabic": "الثقة", "english": "trust" }
+      {
+        "arabic": "الحدود",
+        "english": "boundaries",
+        "ur": "حدود",
+        "fr": "limites",
+        "es": "límites"
+      },
+      {
+        "arabic": "الرعاية",
+        "english": "care",
+        "ur": "نگہداشت",
+        "fr": "soin",
+        "es": "cuidado"
+      },
+      {
+        "arabic": "الثقة",
+        "english": "trust",
+        "ur": "بھروسا",
+        "fr": "confiance",
+        "es": "confianza"
+      }
     ]
   },
   "hook": {
-    "arabic": "كلمة 'حرام' مش سجن.. كلمة 'حرام' معناها منطقة خطر. لما ربنا يحرم عليك 3 أو 4 حاجات، ويحللك ملايين الحاجات التانية.. يبقى هو بيوجهك لبر الأمان",
-    "english": "The word 'forbidden' is not a prison.. the word 'forbidden' means danger zone. When Allah forbids you 3 or 4 things and permits you millions of others.. He's guiding you to safety"
+    "arabic": "لما نسمع كلمة 'حرام' ممكن تبان كباب مقفول. بس فكّر في السور حوالين الجنينة. هو موجود عشان الورد يفضل في أمان. ومعظم الجنينة مفتوحة لنا نستمتع بيها.",
+    "english": "When we hear the word 'forbidden', it can sound like a closed door. But think of a fence around a garden. It is there to keep the flowers safe. Most of the garden is open for us to enjoy.",
+    "ur": "جب ہم 'حرام' کا لفظ سنتے ہیں تو وہ بند دروازے کی طرح لگ سکتا ہے۔ مگر باغ کے گرد باڑ کے بارے میں سوچیں۔ وہ پھولوں کو محفوظ رکھنے کے لیے ہوتی ہے۔ باغ کا زیادہ تر حصہ ہمارے لطف اٹھانے کے لیے کھلا ہے۔",
+    "fr": "Quand nous entendons le mot « interdit », il peut sonner comme une porte fermée. Mais pense à une clôture autour d'un jardin. Elle est là pour protéger les fleurs. La plus grande partie du jardin est ouverte pour que nous en profitions.",
+    "es": "Cuando oímos la palabra «prohibido», puede sonar como una puerta cerrada. Pero piensa en una valla alrededor de un jardín. Está ahí para proteger las flores. La mayor parte del jardín está abierta para que la disfrutemos."
   },
   "mainConcept": {
-    "arabic": "المحرمات ليست تقييداً للحرية، بل هي درع حماية يحمي الإنسان من الأذى والسموم. كل تحريم هو تحذير من منطقة خطر، وليس سجن للحرية.",
-    "english": "Prohibitions are not restrictions on freedom, but a protection shield that guards humans from harm and toxins. Every prohibition is a warning from a danger zone, not a prison for freedom."
-  },
-  "introduction": {
-    "arabic": "تخيل إنك اشتريت عربية غالية جداً، وفتحت كتالوج العربية لقيت الشركة كاتبة بالبنط العريض: 'تحذير: ممنوع استخدام بنزين أقل من 95، وإلا الموتور هيتدمر'. هل في اللحظة دي هتغضب وتقول: 'إيه الشركة المعقدة دي؟ بيقيدوا حريتي ليه؟' أكيد لأ. أنت متأكد 100% إن المنع ده مش 'تقييد لحريتك'، ده 'حماية لعربيتك' عشان تعيش معاك أطول فترة بأعلى كفاءة.",
-    "english": "Imagine you bought an expensive car and opened the car manual to find the company wrote in bold: 'Warning: Do not use fuel below 95 octane, or the engine will be destroyed'. Would you get angry and say: 'What a complicated company? Why are they restricting my freedom?' Of course not. You're 100% sure that this prohibition isn't 'restricting your freedom', it's 'protecting your car' so it lasts with you for the longest time at peak efficiency."
+    "arabic": "الإسلام بيسمح بحاجات أكتر بكتير مما بيمنع. القليل اللي بيطلب منا نبعد عنه زي حواجز الأمان على طريق جبلي: موجودة عشان الطريق مهم، ولأن ربنا بيحبنا.",
+    "english": "Islam allows far more than it forbids. The few things it asks us to avoid are like guardrails on a mountain road: they are there because the road matters, and because Allah cares about us.",
+    "ur": "اسلام جتنا منع کرتا ہے اس سے کہیں زیادہ اجازت دیتا ہے۔ جن چند چیزوں سے بچنے کو کہتا ہے وہ پہاڑی سڑک کی حفاظتی رکاوٹوں جیسی ہیں: وہ اس لیے ہیں کہ سڑک اہم ہے، اور اس لیے کہ اللہ ہماری پرواہ کرتا ہے۔",
+    "fr": "L'islam permet bien plus qu'il n'interdit. Les quelques choses qu'il nous demande d'éviter sont comme les garde-fous d'une route de montagne : ils sont là parce que la route compte, et parce qu'Allah prend soin de nous.",
+    "es": "El islam permite mucho más de lo que prohíbe. Las pocas cosas que nos pide evitar son como las barandillas de una carretera de montaña: están ahí porque el camino importa y porque Allah se preocupa por nosotros."
   },
   "sections": [
     {
-      "id": "firewall-concept",
+      "id": "fence-is-care",
       "title": {
-        "arabic": "درع الحماية الإلهي",
-        "english": "The Divine Protection Shield"
+        "arabic": "السور رعاية",
+        "english": "A Fence Is Care",
+        "ur": "باڑ حفاظت ہے",
+        "fr": "Une clôture, c'est du soin",
+        "es": "Una valla es cuidado"
       },
       "content": {
-        "arabic": "ولله المثل الأعلى.. أوامر التحريم في الإسلام (لا تشرب، لا تأكل، لا تفعل) مش معمولة عشان تخنقك أو تكدر عليك عيشتك. دي عبارة عن درع حماية وموانع أمان، الخالق حطهالك عشان يمنع الأذى والسموم إنها تدمر جسمك وعقلك وحياتك.\n\nالقاعدة الذهبية: نحن نطيع المُصمّم أولاً. قبل ما ندخل في التفاصيل العلمية، لازم نحط قاعدة مريحة جداً لقلبك: 'إحنا بنبعد عن الحرام عشان ربنا قال لأ (نقطة).' الأمر 'تعبدي'. يعني إيه؟ يعني لو العلم بكرة اخترع حباية بتلغي تأثير الخمر، برضه مش هنشرب خمر! لأننا بنثق في حكمة 'الخالق' أكتر من ثقتنا في المعمل.",
-        "english": "And to Allah belongs the highest example.. the commands of prohibition in Islam (do not drink, do not eat, do not do) are not made to suffocate you or ruin your life. They are a protection shield and safety barriers that the Creator placed for you to prevent harm and toxins from destroying your body, mind, and life.\n\nThe golden rule: We obey the Designer first. Before we dive into scientific details, we must establish a rule that's very comfortable for your heart: 'We avoid the forbidden because Allah said no (period).' The command is 'worshipful obedience'. What does that mean? It means if science tomorrow invents a shield that eliminates the effects of alcohol, we still won't drink it! Because we trust the wisdom of the 'Creator' more than we trust the lab."
+        "arabic": "ربنا وصف النبي ﷺ فقال: 'ويحل لهم الطيبات ويحرم عليهم الخبائث.' (القرآن ٧: ١٥٧) الفكرة بسيطة: الطيب مرحب بيه، واللي بيأذي بيتبعد عننا.",
+        "english": "Allah describes the Prophet ﷺ: 'He makes lawful for them what is good, and forbids for them what is bad.' (Quran 7:157) The idea is simple: what is good is welcome, and what harms is kept away from us.",
+        "ur": "اللہ نبی ﷺ کے بارے میں فرماتا ہے: 'وہ ان کے لیے پاکیزہ چیزیں حلال کرتے ہیں اور ان پر ناپاک چیزیں حرام کرتے ہیں۔' (قرآن 7:157) بات سادہ ہے: جو اچھا ہے اس کا خیر مقدم ہے، اور جو نقصان دیتا ہے وہ ہم سے دور رکھا جاتا ہے۔",
+        "fr": "Allah décrit le Prophète ﷺ : « Il leur rend licites les bonnes choses et leur interdit les mauvaises. » (Coran 7:157) L'idée est simple : ce qui est bon est bienvenu, et ce qui fait du mal est tenu à distance de nous.",
+        "es": "Allah describe al Profeta ﷺ: «Les hace lícitas las cosas buenas y les prohíbe las malas». (Corán 7:157) La idea es sencilla: lo bueno es bienvenido, y lo que hace daño se mantiene lejos de nosotros."
       }
     },
     {
-      "id": "processor-protection",
+      "id": "mostly-open",
       "title": {
-        "arabic": "حماية البوصلة (ليه الخمر حرام؟)",
-        "english": "Protecting the Compass (Why is alcohol forbidden?)"
+        "arabic": "معظم الحاجات مفتوحة",
+        "english": "Most Things Are Open",
+        "ur": "زیادہ تر چیزیں کھلی ہیں",
+        "fr": "La plupart des choses sont ouvertes",
+        "es": "La mayoría de las cosas están abiertas"
       },
       "content": {
-        "arabic": "أهم وأغلى نعمة في الإنسان هي 'العقل'. العقل هو بوصلتك، هو اللي بيخليك إنسان متحكم في قراراتك ومش كائن بيمشي ورا غريزته.\n\nالخمر (وأي مخدرات) بتعمل إيه؟\n\nعلمياً: الكحول بيعمل تخدير وإطفاء لجزء في المخ اسمه الفص الجبهي. الجزء ده هو المسؤول عن اتخاذ القرار والتحكم في الانفعالات والأخلاق. لما الجزء ده بيطفي، الإنسان بيفقد فرامله، وممكن يؤذي نفسه أو غيره، أو يضيع شقى عمره في ليلة.\n\nالكتالوج: ربنا بيقولك: 'أنا كرمتك بالعقل ده، إزاي تروح تدفع فلوس عشان تلغيه وتهين إنسانيتك؟' التحريم هنا حماية لوعيك ولإنسانيتك.",
-        "english": "The most important and most valuable blessing in a human is 'the mind'. The mind is your compass, it's what makes you a human in control of your decisions and not a creature following its instincts.\n\nWhat does alcohol (and any drugs) do?\n\nScientifically: Alcohol causes numbness and shutdown of a part of the brain called the prefrontal cortex. This part is responsible for decision-making, emotional control, and morality. When this part shuts down, a person loses their brakes, and might harm themselves or others, or waste their life in one night.\n\nThe Catalogue: Allah is telling you: 'I honored you with this mind, how can you go pay money to disable it and humiliate your humanity?' The prohibition here is protection for your consciousness and your humanity."
+        "arabic": "تقريباً كل الأكل والشرب والشغل واللعب والصداقة حلال. الحاجات اللي بنتطلب نبعد عنها قليلة، زي الخمر والمخدرات اللي بتغشّي العقل، وزي اللي بيجرح القلوب والبيوت. فكّر قد إيه المفتوح مقابل القليل المقفول.",
+        "english": "Almost all food, drink, work, play and friendship are allowed. The things we are asked to avoid are few, such as alcohol and drugs that cloud the mind, and things that hurt hearts and families. Think of how much is open compared with how little is closed.",
+        "ur": "تقریباً تمام کھانا پینا، کام، کھیل اور دوستی جائز ہے۔ جن چیزوں سے بچنے کو کہا گیا ہے وہ کم ہیں، جیسے شراب اور نشہ جو عقل کو دھندلا دیتے ہیں، اور وہ باتیں جو دلوں اور گھروں کو زخمی کرتی ہیں۔ سوچیں کتنا کچھ کھلا ہے اور کتنا کم بند ہے۔",
+        "fr": "Presque toute la nourriture, les boissons, le travail, les jeux et l'amitié sont permis. Les choses qu'on nous demande d'éviter sont peu nombreuses, comme l'alcool et les drogues qui embrument l'esprit, et ce qui blesse les cœurs et les familles. Pense à tout ce qui est ouvert comparé au peu qui est fermé.",
+        "es": "Casi toda la comida, bebida, trabajo, juego y amistad están permitidos. Las cosas que se nos pide evitar son pocas, como el alcohol y las drogas que nublan la mente, y lo que hiere corazones y familias. Piensa en cuánto está abierto comparado con lo poco que está cerrado."
       }
     },
     {
-      "id": "hardware-protection",
+      "id": "trust",
       "title": {
-        "arabic": "حماية البدن (ليه لحم الخنزير حرام؟)",
-        "english": "Protecting the Hardware (Why is pork forbidden?)"
+        "arabic": "ثقة حتى لما منشوفش السبب",
+        "english": "Trust, Even When We Do Not See Why",
+        "ur": "بھروسا، چاہے وجہ نظر نہ آئے",
+        "fr": "La confiance, même quand nous ne voyons pas pourquoi",
+        "es": "Confianza, aunque no veamos el porqué"
       },
       "content": {
-        "arabic": "كتير مننا فاكر إن السبب هو 'الدودة الشريطية'، وبيقول: 'طب ما إحنا دلوقتي بنطبخه كويس وبنموت الدودة!'. الحقيقة إن الموضوع في 'تصميم' الحيوان نفسه:\n\nعلمياً: الخنزير حيوان بيعيش على القمامة والفضلات. جهاز الهضمي سريع جداً، بيهضم الأكل في 4 ساعات بس (مقارنة بالبقرة اللي بتاخد 24 ساعة). السرعة دي بتخلي جسم الخنزير مايلحقش يفلتر السموم، فبتتخزن كلها في 'الدهون' بتاعته. غير إنه بيحتوي على مستويات مرعبة من مسببات الالتهابات والسموم اللي بتتنقل للي بياكله.\n\nالكتالوج: ربنا وصفه بكلمة واحدة عبقرية (فَإِنَّهُ رِجْسٌ). يعني نجس ومضر من الجذور. التحريم هنا حماية لصحتك ومناعتك.",
-        "english": "Many of us remember that the reason is 'tapeworm', and say: 'But we cook it well now and kill the worm!'. The truth is that it's about the 'design' of the animal itself:\n\nScientifically: The pig is a 'scavenger' animal. Its digestive system is very fast, digesting food in just 4 hours (compared to a cow that takes 24 hours). This speed means the pig's body can't filter out toxins, so they all get stored in its 'fat'. Plus it contains terrifying levels of inflammatory agents (Inflammation) and toxins that transfer to whoever eats it.\n\nThe Catalogue: Allah described it with one brilliant word (فَإِنَّهُ رِجْسٌ). Meaning filthy and harmful from the roots. The prohibition here is protection for your health and immunity."
+        "arabic": "أحياناً بنشوف الحكمة ورا حكم، وأحياناً لأ. الثقة زي ثقتنا في دكتور كويس أو أب أو أم بيقولوا 'مش من الطريق ده'. بنثق لأننا عارفين إنهم بيحبونا. وربنا أعلم بينا من نفسنا، وبيحبنا ويريد لنا اليسر.",
+        "english": "Sometimes we can see the reason behind a rule, and sometimes we cannot. Trust is like trusting a good doctor or a parent who says 'not that road'. We trust because we know they care. Allah knows us better than we know ourselves, and He is kind to us.",
+        "ur": "کبھی ہم کسی حکم کے پیچھے وجہ دیکھ لیتے ہیں اور کبھی نہیں۔ بھروسا ایسا ہی ہے جیسے کسی اچھے ڈاکٹر یا ماں باپ پر جو کہیں 'اس راستے سے نہیں'۔ ہم اس لیے بھروسا کرتے ہیں کہ ہم جانتے ہیں انہیں ہماری فکر ہے۔ اللہ ہمیں ہم سے بہتر جانتا ہے، اور وہ ہم پر مہربان ہے۔",
+        "fr": "Parfois nous voyons la raison derrière une règle, et parfois non. La confiance, c'est comme faire confiance à un bon médecin ou à un parent qui dit « pas par cette route ». Nous faisons confiance parce que nous savons qu'ils tiennent à nous. Allah nous connaît mieux que nous-mêmes, et Il est bon envers nous.",
+        "es": "A veces vemos la razón detrás de una norma, y a veces no. La confianza es como confiar en un buen médico o en un padre o una madre que dicen «por ese camino no». Confiamos porque sabemos que se preocupan por nosotros. Allah nos conoce mejor que nosotros mismos, y es bondadoso con nosotros."
       }
     },
     {
-      "id": "network-protection",
+      "id": "when-hard",
       "title": {
-        "arabic": "حماية الشبكة الاجتماعية (ليه الزنا والعلاقات المحرمة؟)",
-        "english": "Protecting the Social Network (Why are adultery and forbidden relationships prohibited?)"
+        "arabic": "لما يكون صعب",
+        "english": "When It Is Hard",
+        "ur": "جب مشکل لگے",
+        "fr": "Quand c'est difficile",
+        "es": "Cuando es difícil"
       },
       "content": {
-        "arabic": "لو سيبنا الغريزة من غير فرامل، المجتمع هيتحول لغابة.\n\nنفسياً ومجتمعياً: الزنا مش بس 'علاقة جسدية'. ده تدمير للأنساب، ونشر لأمراض قاتلة، وكسر لقلوب، وإنتاج أطفال من غير بيئة آمنة (أسرة) تحضنهم. الكتالوج قفل الباب ده، وفتحلك الباب البديل النضيف والأمن (الزواج) عشان تبني سكن ومودة.\n\nالتحريم هنا حماية للنسيج الاجتماعي والصحة النفسية والجسدية.",
-        "english": "If we left instinct without brakes, society would turn into a jungle.\n\nPsychologically and socially: Adultery is not just a 'physical relationship'. It's the destruction of lineages, the spread of deadly diseases, the breaking of hearts, and the production of children without a safe environment (Families) to nurture them. The Catalogue closed that door and opened you the alternative clean and safe door (marriage) so you can build a home and affection.\n\nThe prohibition here is protection for the social fabric, mental health, and physical health."
-      }
-    },
-    {
-      "id": "trust-in-designer",
-      "title": {
-        "arabic": "الثقة في المصمم",
-        "english": "Trust in the Designer"
-      },
-      "content": {
-        "arabic": "يعني إيه 'تعبدي'؟ يعني لو العلم بكرة اخترع حباية بتلغي تأثير الخمر، برضه مش هنشرب خمر! لأننا بنثق في 'المدبر' أكتر من ثقتنا في المعمل.\n\nبس من رحمة ربنا بينا، إنه خلى 'الحكمة' من أغلب المحرمات واضحة زي الشمس، عشان يطبطب على قلوبنا ويقولنا: 'شفتوا إني كنت خايف عليكم؟'\n\nالثقة في المصمم أعمق من الفهم العلمي. العلم يتطور، لكن الحكمة الإلهية ثابتة.",
-        "english": "What does 'worshipful obedience' mean? It means if science tomorrow invents a shield that eliminates the effects of alcohol, we still won't drink it! Because we trust the 'Manager' more than we trust the lab.\n\nBut from Allah's mercy upon us, He made the 'wisdom' behind most prohibitions clear as the sun, so He could comfort our hearts and tell us: 'See how I was protecting you?'\n\nTrust in the Designer goes deeper than scientific understanding. Science evolves, but divine wisdom is eternal."
+        "arabic": "كل واحد بيلاقي حاجة صعبة. لو زلّيت أو تعبت، إنت مش شخص وحش. رحمة ربنا أكبر من أي غلطة. ارجع، واطلب المساعدة، وخد خطوة صغيرة. متشيلش العار لوحدك، واتكلم مع حد تثق فيه لو محتاج سند.",
+        "english": "Everyone finds something hard. If you slip or struggle, you are not a bad person. Allah's mercy is bigger than any mistake. Come back, ask for help, take one small step. Do not carry shame alone, and talk to someone you trust if you need support.",
+        "ur": "ہر کسی کو کوئی نہ کوئی چیز مشکل لگتی ہے۔ اگر آپ پھسل جائیں یا جدوجہد کریں تو آپ برے انسان نہیں ہیں۔ اللہ کی رحمت کسی بھی غلطی سے بڑی ہے۔ لوٹ آئیں، مدد مانگیں، ایک چھوٹا قدم اٹھائیں۔ شرمندگی کا بوجھ اکیلے نہ اٹھائیں، اور سہارا چاہیے ہو تو کسی بھروسے مند سے بات کریں۔",
+        "fr": "Tout le monde trouve quelque chose de difficile. Si tu trébuches ou si tu luttes, tu n'es pas une mauvaise personne. La miséricorde d'Allah est plus grande que n'importe quelle erreur. Reviens, demande de l'aide, fais un petit pas. Ne porte pas la honte sans soutien, et parle à une personne de confiance si tu as besoin de soutien.",
+        "es": "A todo el mundo algo le resulta difícil. Si tropiezas o te cuesta, no eres una mala persona. La misericordia de Allah es más grande que cualquier error. Vuelve, pide ayuda, da un pequeño paso. No cargues con la vergüenza a solas, y habla con alguien de confianza si necesitas apoyo."
       }
     }
   ],
-  "conclusion": {
-    "arabic": "كلمة 'حرام' مش سجن.. كلمة 'حرام' معناها منطقة خطر. لما ربنا يحرم عليك 3 أو 4 حاجات، ويحللك ملايين الحاجات التانية (كل الأكل التاني حلال، كل المشروبات التانية حلال).. يبقى هو بيوجهك لبر الأمان اللي الماكينة بتاعتك هتشتغل فيها بأعلى كفاءة وأطول عمر.",
-    "english": "The word 'forbidden' is not a prison.. the word 'forbidden' means (Keep Out - danger zone). When Allah forbids you 3 or 4 things and permits you millions of others (all other food is permissible, all other drinks are permissible).. then He's guiding you to the (Safe Zone) or the safe area where your machine will operate at maximum efficiency and longest lifespan."
-  },
-  "challenge": {
-    "title": {
-      "arabic": "تحدي اليوم (Action Plan)",
-      "english": "Today's Challenge (Action Plan)"
+  "keyTakeaways": [
+    {
+      "arabic": "السور حوالين الجنينة رعاية مش قفص",
+      "english": "A fence around a garden is care, not a cage",
+      "ur": "باغ کے گرد باڑ حفاظت ہے، پنجرہ نہیں",
+      "fr": "Une clôture autour d'un jardin est un soin, pas une cage",
+      "es": "Una valla alrededor de un jardín es cuidado, no una jaula"
     },
-    "description": {
-      "arabic": "مشكلتنا إننا بنبص للحرام بنظرة 'المحروم' (يا بختهم بيعملوا كذا وإحنا لأ!). النهاردة عايزين نغير 'البرمجة اللغوية' دي.",
-      "english": "Our problem is that we look at the forbidden with the eyes of the 'deprived' (lucky them doing this while we can't!). Today we want to change this 'linguistic programming'."
+    {
+      "arabic": "المسموح أكتر بكتير من الممنوع",
+      "english": "Far more is allowed than forbidden",
+      "ur": "جو جائز ہے وہ ممنوع سے کہیں زیادہ ہے",
+      "fr": "Bien plus est permis qu'interdit",
+      "es": "Se permite mucho más de lo que se prohíbe"
     },
-    "action": {
-      "arabic": "النهاردة، لما تفتكر أي حاجة حرام كان نفسك فيها أو بتجاهد عشان تبطلها (سواء ذنب كبير أو حتى عادة سيئة ربنا مابيحبهاش)، استبدل كلمة 'أنا محروم من كذا' بكلمة 'أنا محمي من كذا'.\n\nارفع إيدك وقول: 'يا رب، أنا سايب الذنب ده عشان واثق في درع الحماية بتاعك، أنا عارف إنك منعتني عشان بتحبني وبتحميني، فارزقني الحلال اللي يغنيني عنه.'\n\nاليقين ده هينزل على قلبك برد وسلام، وهيخليك تبطل الذنب وأنت حاسس بـ 'عزة' مش بـ 'نقص'.",
-      "english": "Today, when you remember any forbidden thing you wanted or are struggling to stop (whether a major sin or even a bad habit Allah doesn't love), replace the phrase 'I am deprived of this' with 'I am protected from this'.\n\nRaise your hand and say: 'O Lord, I'm leaving this sin because I trust in Your Firewall, I know You forbade it because You love me and protect me, so grant me the permissible that suffices me from it.'\n\nThis certainty will descend upon your heart with coolness and peace, and will make you stop the sin while feeling 'dignity' not 'deficiency'."
+    {
+      "arabic": "لما يصعب، الرحمة أكبر من الغلطات",
+      "english": "When it is hard, mercy is bigger than mistakes",
+      "ur": "جب مشکل لگے تو رحمت غلطیوں سے بڑی ہے",
+      "fr": "Quand c'est difficile, la miséricorde est plus grande que les erreurs",
+      "es": "Cuando es difícil, la misericordia es más grande que los errores"
     }
+  ],
+  "dailyAction": {
+    "arabic": "النهاردة لو حسيت 'أنا بتحرم من حاجة'، جرّب تقول بدلها: 'ده رعاية.' وبعدين قول دعاء قصير بكلامك، زي: 'يا رب ساعدني، وعوّضني بحاجة حلوة.' كن لطيف مع نفسك. الخطوة الصغيرة خطوة كويسة.",
+    "english": "Today, if you feel 'I am missing out', try saying instead: 'This is care.' Then say a short du'aa in your own words, such as: 'O Allah, help me, and give me something good in its place.' Be kind to yourself. A small step is a good step.",
+    "ur": "آج اگر آپ کو لگے 'مجھ سے کچھ چھوٹ رہا ہے'، تو اس کی جگہ کہنے کی کوشش کریں: 'یہ حفاظت ہے۔' پھر اپنے الفاظ میں ایک مختصر دعا کریں، جیسے: 'اے اللہ، میری مدد کر، اور اس کی جگہ مجھے کوئی اچھی چیز دے۔' اپنے ساتھ نرم رہیں۔ چھوٹا قدم بھی اچھا قدم ہے۔",
+    "fr": "Aujourd'hui, si tu ressens « je passe à côté de quelque chose », essaie de dire plutôt : « C'est du soin. » Puis fais une courte du'aa avec tes mots, par exemple : « Ô Allah, aide-moi, et donne-moi quelque chose de bon à la place. » Prends soin de toi. Un petit pas est un bon pas.",
+    "es": "Hoy, si sientes «me estoy perdiendo algo», prueba a decir en su lugar: «Esto es cuidado». Luego di una du'a corta con tus palabras, por ejemplo: «Oh Allah, ayúdame y dame algo bueno en su lugar». Sé amable contigo. Un paso pequeño es un buen paso."
   },
-  "hashtags": [
-    "#الكتالوج",
-    "#اليوم_الثالث_والعشرون",
-    "#المحرمات",
-    "#Firewall",
-    "#الفص_الجبهي",
-    "#منطقة_خطر",
-    "#أنا_محمي_مش_محروم"
-  ]
+  "conclusion": {
+    "arabic": "السور حوالين الجنينة مبيقفلش عليك. هو بيحافظ على الورد عشان تستمتع بيه.",
+    "english": "A fence around a garden does not shut you out. It keeps the flowers safe so that you can enjoy them.",
+    "ur": "باغ کے گرد باڑ آپ کو باہر نہیں رکھتی۔ وہ پھولوں کو محفوظ رکھتی ہے تاکہ آپ ان سے لطف اٹھا سکیں۔",
+    "fr": "Une clôture autour d'un jardin ne te laisse pas dehors. Elle protège les fleurs pour que tu puisses en profiter.",
+    "es": "Una valla alrededor de un jardín no te deja fuera. Protege las flores para que puedas disfrutarlas."
+  },
+  "prevEntry": "day-22-hajj-comfort-zone",
+  "nextEntry": "day-24-read-critical-thinking"
 }
