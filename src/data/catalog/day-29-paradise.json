@@ -2,202 +2,170 @@
   "id": "day-29-paradise",
   "slug": "day-29-paradise",
   "day": 29,
+  "theme": "gentle",
+  "illustration": "paradise",
   "title": {
-    "ar": "الجنة - المعنى والأمل",
-    "en": "Paradise - Meaning and Hope"
+    "arabic": "إيه هي الجنة، وليه بتدّينا أمل؟",
+    "english": "What Is Paradise, and Why Does It Give Us Hope?",
+    "ur": "جنت کیا ہے، اور یہ ہمیں امید کیوں دیتی ہے؟",
+    "fr": "Qu'est-ce que le Paradis, et pourquoi nous donne-t-il de l'espoir ?",
+    "es": "¿Qué es el Paraíso y por qué nos da esperanza?"
   },
   "subtitle": {
-    "ar": "ليه الدنيا مابتكملش لحد؟ (سر خط النهاية)",
-    "en": "Why Does Life Never Feel Complete? (The Secret of the Finish Line)"
+    "arabic": "البيت اللي قلوبنا بتدوّر عليه",
+    "english": "The home our hearts are looking for",
+    "ur": "وہ گھر جسے ہمارے دل ڈھونڈتے ہیں",
+    "fr": "La maison que cherche notre cœur",
+    "es": "El hogar que busca nuestro corazón"
   },
   "metadata": {
     "day": 29,
-    "type": "core",
-    "readTime": 15,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "ar": "الجنة", "en": "paradise" },
-      { "ar": "المعنى", "en": "meaning" },
-      { "ar": "الأمل", "en": "hope" },
-      { "ar": "الفردوس-الأعلى", "en": "highest-paradise" }
+      {
+        "arabic": "الجنة",
+        "english": "Paradise",
+        "ur": "جنت",
+        "fr": "Paradis",
+        "es": "Paraíso"
+      },
+      {
+        "arabic": "الأمل",
+        "english": "hope",
+        "ur": "امید",
+        "fr": "espoir",
+        "es": "esperanza"
+      },
+      {
+        "arabic": "السلام",
+        "english": "peace",
+        "ur": "سکون",
+        "fr": "paix",
+        "es": "paz"
+      }
     ]
   },
   "hook": {
-    "ar": "تخيل إنك اشتركت في ماراثون جري قاسي جداً. بتجري بقالك ساعات، عضلاتك بتتقطع، ونفسك بيروح، والعرق مغرقك. فجأة، وقفت وسألت المنظمين: هو خط النهاية فين؟ وإيه الجايزة لما أوصل؟ فردوا عليك ببرود: مفيش خط نهاية، ومفيش جايزة.. أنت هتفضل تجري وتتعب لحد ما تقع تموت، والسباق يخلص على كده! في اللحظة دي، أنت هيجيلك انهيار عصبي، وهترمي نفسك على الأرض وتقول: يبقى إيه لزمة التعب ده كله؟ دي عبثية وظلم!",
-    "en": "Imagine you entered a very difficult marathon. You've been running for hours, your muscles are tearing, your breath is gone, and sweat is drowning you. Suddenly, you stop and ask the organisers: Where is the finish line? And what's the prize when I reach it? They reply coldly: There's no finish line, and no prize... you'll keep running and suffering until you collapse and die, and the race ends like that! At that moment, you'd have a nervous breakdown, throw yourself on the ground and say: What's the point of all this suffering? This is absurdity and injustice!"
+    "arabic": "حسيت قبل كده إن في حاجة ناقصة شوية، حتى في أحسن أيامك؟ ناس كتير بتحس كده. القرآن بيتكلم عن مكان سلام فيه الأمل بيتحقق، اسمه الجنة.",
+    "english": "Have you ever felt that something is a little unfinished, even on your best days? Many people feel this. The Quran speaks about a place of peace where hope is fulfilled, called Paradise (Jannah).",
+    "ur": "کیا آپ نے کبھی محسوس کیا کہ کچھ ادھورا ہے، اپنے بہترین دنوں میں بھی؟ بہت سے لوگ یہ محسوس کرتے ہیں۔ قرآن سکون کی ایک ایسی جگہ کی بات کرتا ہے جہاں امید پوری ہوتی ہے، جسے جنت کہتے ہیں۔",
+    "fr": "As-tu déjà senti que quelque chose reste un peu inachevé, même lors de tes meilleurs jours ? Beaucoup de gens le ressentent. Le Coran parle d'un lieu de paix où l'espoir se réalise, appelé le Paradis (Janna).",
+    "es": "¿Alguna vez has sentido que algo queda un poco inacabado, incluso en tus mejores días? Mucha gente lo siente. El Corán habla de un lugar de paz donde la esperanza se cumple, llamado el Paraíso (Yanna)."
   },
   "mainConcept": {
-    "ar": "ولله المثل الأعلى.. الحياة من غير آخرة ومن غير جنة هي ماراثون عبثي ملوش أي معنى. بنتولد، بنشقى في المذاكرة، بنطحن في الشغل، بنمرض، بنفقد حبايبنا، بنعجز.. ولو القصة خلصت تحت التراب، يبقى الدنيا دي أكبر مقلب شربناه. عشان كده، الكتالوج نزل بقاعدة بتوزن العقل البشري: الدنيا دي مجرد ممر، والجنة هي المستقر.",
-    "en": "And the highest example belongs to the Creator... Life without an afterlife and without paradise is a meaningless marathon with no purpose. We're born, we struggle in studies, we toil at work, we get sick, we lose loved ones, we become helpless... and if the story ends under the soil, then this world is the biggest scam we've fallen for. That's why the Catalog came with a rule that balances the human mind: This world is just a passage, and paradise is the destination."
+    "arabic": "الجنة هي الوعد إن مجهودنا وصبرنا ودموعنا مش ضايعة. بتدّي الحياة اتجاه وأمل. هي هدية من رحمة ربنا، مش جايزة بنكسبها بإننا نكون كاملين.",
+    "english": "Paradise is the promise that our efforts, our patience and our tears are not lost. It gives life a direction and a hope. It is a gift of Allah's mercy, not a prize to earn by being perfect.",
+    "ur": "جنت اس بات کا وعدہ ہے کہ ہماری کوششیں، ہمارا صبر اور ہمارے آنسو ضائع نہیں ہوتے۔ یہ زندگی کو سمت اور امید دیتی ہے۔ یہ اللہ کی رحمت کا تحفہ ہے، ایسا انعام نہیں جو کامل ہو کر کمایا جائے۔",
+    "fr": "Le Paradis est la promesse que nos efforts, notre patience et nos larmes ne sont pas perdus. Il donne à la vie une direction et un espoir. C'est un cadeau de la miséricorde d'Allah, pas un prix à gagner par la perfection.",
+    "es": "El Paraíso es la promesa de que nuestros esfuerzos, nuestra paciencia y nuestras lágrimas no se pierden. Da a la vida una dirección y una esperanza. Es un regalo de la misericordia de Allah, no un premio que se gana por ser perfectos."
   },
   "sections": [
     {
-      "id": "ultimate-upgrade",
+      "id": "place-of-peace",
       "title": {
-        "ar": "التحديث الأخير",
-        "en": "The Ultimate Upgrade"
+        "arabic": "مكان سلام",
+        "english": "A Place of Peace",
+        "ur": "سکون کی جگہ",
+        "fr": "Un lieu de paix",
+        "es": "Un lugar de paz"
       },
       "content": {
-        "ar": "فاكرين لما اتكلمنا في اليوم التاني عن الجسم والروح بتوع الإنسان؟ في الدنيا، الإنسان بتاعنا مليان عيوب مقصودة عشان تناسب طبيعة الاختبار: الجسم: بيمرض، بيعجز، بيتعب من أقل مجهود، ومحتاج صيانة كل يوم (نوم وأكل). الروح: بتعاني من القلق، الخوف من بكرة، الحزن على اللي فات، والاكتئاب. في الجنة، المصمم بيعملك تحديث نهائي وجذري لطبيعتك كلها: أنت بتاخد جسم مابيعجزش، مابيمرضش، ومابينامش (لأن النوم أخو الموت ومفيش تعب عشان ترتاح منه). وبتاخد روح خالية تماماً من أي توتر! مفيش ذرة قلق، مفيش غل، مفيش خوف من بكرة ولا حزن على امبارح. أنت بتعيش حالة من السلام النفسي المطلق اللي مستحيل عقلك البشري الحالي يتخيلها.",
-        "en": "Remember when we talked on Day Two about the body and soul of humans? In this world, our human is full of intentional flaws to suit the nature of the test: The body: gets sick, becomes helpless, gets tired from the slightest effort, and needs maintenance every day (sleep and food). The soul: suffers from anxiety, fear of tomorrow, sadness about the past, and depression. In paradise, the Designer gives you a final and radical update to your entire nature: You get a body that doesn't become helpless, doesn't get sick, and doesn't sleep (because sleep is the brother of death and there's no fatigue to rest from). And you get a soul completely free from any stress! Not a trace of anxiety, no grudge, no fear of tomorrow or sadness about yesterday. You live in a state of absolute psychological peace that your current human mind can't even imagine."
+        "arabic": "ربنا قال في الحديث القدسي: 'أعددت لعبادي الصالحين ما لا عين رأت، ولا أذن سمعت، ولا خطر على قلب بشر.' (البخاري ومسلم) أي حاجة تتخيلها، هي أجمل منها.",
+        "english": "Allah says in a hadith qudsi: 'I have prepared for My righteous servants what no eye has seen, no ear has heard, and no human heart has imagined.' (Bukhari and Muslim) Whatever you imagine, it is more beautiful.",
+        "ur": "اللہ حدیثِ قدسی میں فرماتا ہے: 'میں نے اپنے نیک بندوں کے لیے وہ تیار کیا ہے جو کسی آنکھ نے نہیں دیکھا، کسی کان نے نہیں سنا، اور کسی انسانی دل میں نہیں آیا۔' (بخاری اور مسلم) آپ جو بھی تصور کریں، وہ اس سے زیادہ خوبصورت ہے۔",
+        "fr": "Allah dit dans un hadith qoudsi : « J'ai préparé pour Mes serviteurs vertueux ce qu'aucun œil n'a vu, qu'aucune oreille n'a entendu et qu'aucun cœur humain n'a imaginé. » (Boukhari et Mouslim) Tout ce que tu imagines, c'est encore plus beau.",
+        "es": "Allah dice en un hadiz qudsi: «He preparado para Mis siervos justos lo que ningún ojo ha visto, ningún oído ha oído y ningún corazón humano ha imaginado». (Bujari y Muslim) Todo lo que imagines, es aún más hermoso."
       }
     },
     {
-      "id": "missing-piece",
+      "id": "justice-comfort",
       "title": {
-        "ar": "ليه الدنيا مابتكملش؟",
-        "en": "Why Does Life Never Feel Complete? (The Missing Piece)"
+        "arabic": "العدل والعزاء",
+        "english": "Justice and Comfort",
+        "ur": "انصاف اور تسلی",
+        "fr": "Justice et réconfort",
+        "es": "Justicia y consuelo"
       },
       "content": {
-        "ar": "عمرك سألت نفسك ليه مهما حققت نجاح أو فلوس أو اتجوزت الشخص اللي بتحبه، بيفضل جواك حتة ناقصة وإحساس خفي بعدم الرضا؟ السبب إن روحك مخلوقة على إنها تتمنى الكمال والخلود. بس الدنيا طبيعتها النقص والزوال. فبيحصل صدام. ربنا خلى الدنيا ناقصة قاصد، عشان قلبك مايتعلقش بيها وينسى بيته الحقيقي. لو الدنيا كملت لك، مكنتش هتشتاق للجنة! الوجع والنقص اللي في الدنيا هو التنبيه اللي بيفكرك إنك مغترب وإنك لسه ماوصلتش.",
-        "en": "Have you ever asked yourself why no matter what success you achieve, or money you earn, or marry the person you love, there's still something incomplete inside you and a subtle feeling of dissatisfaction? The reason is that your soul is created to desire perfection and eternity. But the nature of this world is imperfection and decay. So there's a clash. The Creator intentionally made this world incomplete, so your heart doesn't attach to it and forgets its true home. If this world were complete for you, you wouldn't long for paradise! The pain and incompleteness in this world is the reminder that tells you that you're a stranger and that you haven't arrived yet."
+        "arabic": "ناس كتير اتظلمت في الدنيا، أو عاشت مرض طويل أو فقد. القرآن بيقول: 'ولا يظلم ربك أحداً.' (القرآن ١٨: ٤٩) الجنة جزء من وعد ربنا إن كل جرح مرئي، وكل حزن ليه عزاء.",
+        "english": "Many people were treated unfairly in this life, or lived through long illness or loss. The Quran says: 'Your Lord does not wrong anyone.' (Quran 18:49) Paradise is part of Allah's promise that every hurt is seen and every sadness is answered with comfort.",
+        "ur": "بہت سے لوگوں کے ساتھ اس زندگی میں ناانصافی ہوئی، یا انہوں نے لمبی بیماری یا جدائی دیکھی۔ قرآن کہتا ہے: 'اور تمہارا رب کسی پر ظلم نہیں کرتا۔' (قرآن 18:49) جنت اللہ کے اس وعدے کا حصہ ہے کہ ہر زخم دیکھا جاتا ہے اور ہر غم کا جواب تسلی سے دیا جاتا ہے۔",
+        "fr": "Beaucoup de gens ont été traités injustement dans cette vie, ou ont traversé une longue maladie ou une perte. Le Coran dit : « Ton Seigneur ne fait de tort à personne. » (Coran 18:49) Le Paradis fait partie de la promesse d'Allah que chaque blessure est vue et que chaque tristesse reçoit une consolation.",
+        "es": "Mucha gente fue tratada injustamente en esta vida, o vivió una larga enfermedad o una pérdida. El Corán dice: «Tu Señor no oprime a nadie». (Corán 18:49) El Paraíso forma parte de la promesa de Allah de que cada herida es vista y cada tristeza recibe consuelo."
       }
     },
     {
-      "id": "absolute-justice",
+      "id": "greatest-gift",
       "title": {
-        "ar": "قانون العدالة المطلقة",
-        "en": "The Law of Absolute Justice"
+        "arabic": "أعظم هدية",
+        "english": "The Greatest Gift",
+        "ur": "سب سے بڑا تحفہ",
+        "fr": "Le plus grand cadeau",
+        "es": "El mayor regalo"
       },
       "content": {
-        "ar": "الجنة مش بس مكان للرفاهية، الجنة هي الإجابة الوحيدة على سؤال الظلم في الدنيا. الناس اللي اتظلمت وماتت من غير ما تاخد حقها.. الناس اللي اتولدت بمرض مزمن عاشت بيه طول عمرها.. الناس اللي تعبت ومحدش قدرها. الجنة هي اللحظة اللي الميزان بيتظبط فيها بالملي، والتعويض بيكون أكبر بكتير من حجم الوجع، لدرجة إن المبتلى هيتمنى لو كان اتوجع أكتر في الدنيا لما يشوف حجم التعويض هناك.",
-        "en": "Paradise is not just a place of luxury, paradise is the only answer to the question of injustice in this world. People who were wronged and died without getting their rights... people who were born with chronic illness and lived with it their whole lives... people who suffered and no one appreciated them. Paradise is the moment when the scales are perfectly balanced, and the compensation is far greater than the size of the pain, to the point that the afflicted will wish they had suffered more in this world when they see the size of the compensation there."
+        "arabic": "'وجوه يومئذ ناضرة. إلى ربها ناظرة.' (القرآن ٧٥: ٢٢-٢٣) علماء كتير فهموا ده إنه أعظم فرحة في الجنة: لقاء ربنا، اللي دعيناه في أصعب لحظاتنا.",
+        "english": "'Some faces on that Day will be radiant, looking at their Lord.' (Quran 75:22-23) Many scholars understand this as the greatest joy of Paradise: meeting Allah, the One we called on in our hardest moments.",
+        "ur": "'اس دن کچھ چہرے تروتازہ ہوں گے، اپنے رب کی طرف دیکھ رہے ہوں گے۔' (قرآن 75:22-23) بہت سے علماء اسے جنت کی سب سے بڑی خوشی سمجھتے ہیں: اللہ سے ملاقات، جسے ہم نے اپنے مشکل ترین لمحوں میں پکارا۔",
+        "fr": "« Ce Jour-là, des visages seront radieux, regardant leur Seigneur. » (Coran 75:22-23) Beaucoup de savants y voient la plus grande joie du Paradis : rencontrer Allah, Celui que nous avons appelé dans nos moments les plus difficiles.",
+        "es": "«Ese Día habrá rostros radiantes, que miran a su Señor». (Corán 75:22-23) Muchos eruditos lo entienden como la mayor alegría del Paraíso: encontrarse con Allah, a Quien llamamos en nuestros momentos más difíciles."
       }
     },
     {
-      "id": "greatest-moment",
+      "id": "hope-no-pressure",
       "title": {
-        "ar": "أعظم لحظة في الكتالوج",
-        "en": "The Greatest Moment in the Catalog (The VIP Access)"
+        "arabic": "أمل من غير ضغط",
+        "english": "Hope Without Pressure",
+        "ur": "بغیر دباؤ کے امید",
+        "fr": "L'espoir sans pression",
+        "es": "Esperanza sin presión"
       },
       "content": {
-        "ar": "كل متع الجنة من (أكل، شرب، قصور، أنهار) في كفة، وفيه لقطة واحدة في كفة تانية خالص. تخيل اللحظة اللي يتكشف فيها الحجاب، وتشوف المصمم الأعظم اللي عبدته طول عمرك من غير ما تشوفه. اللي دعيته في عز ضيقتك وسمعك، اللي سترك لما عصيته، اللي جبرك لما اتكسرت. لحظة رؤية الله هي النشوة الكبرى اللي بتنسي أهل الجنة أي نعيم تاني هما فيه.",
-        "en": "All the pleasures of paradise (food, drink, palaces, rivers) on one side, and there's one scene on the other side entirely. Imagine the moment when the veil is lifted, and you see the Greatest Designer whom you worshipped your whole life without seeing Him. The One you called to in your darkest moments and He heard you, the One who concealed your sins when you disobeyed, the One who mended you when you broke. The moment of seeing the Creator is the greatest ecstasy that makes the people of paradise forget any other blessing they're in."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "marathon-finish-line",
-      "title": {
-        "ar": "الماراثون وخط النهاية",
-        "en": "The Marathon and the Finish Line"
-      },
-      "description": {
-        "ar": "الحياة بدون جنة هي ماراثون بدون خط نهاية ولا جايزة.",
-        "en": "Life without paradise is a marathon without a finish line or a prize."
-      },
-      "example": {
-        "ar": "الجنة هي خط النهاية والجايزة الكبرى اللي بتخليك تتحمل تعب الماراثون كله.",
-        "en": "Paradise is the finish line and the grand prize that makes you endure all the suffering of the marathon."
-      }
-    },
-    {
-      "id": "soul-upgrade",
-      "title": {
-        "ar": "التحديث النهائي للروح",
-        "en": "The Final Soul Upgrade"
-      },
-      "description": {
-        "ar": "في الدنيا، روحك مليانة عيوب (قلق، خوف، حزن).",
-        "en": "In this world, your soul is full of flaws (anxiety, fear, sadness)."
-      },
-      "example": {
-        "ar": "في الجنة، بتاخد تحديث نهائي يمسح كل العيوب ويخليك في سلام مطلق.",
-        "en": "In paradise, you get a final upgrade that erases all flaws and puts you in absolute peace."
-      }
-    },
-    {
-      "id": "incomplete-puzzle",
-      "title": {
-        "ar": "اللغز الناقص",
-        "en": "The Incomplete Puzzle"
-      },
-      "description": {
-        "ar": "الدنيا هي لغز ناقص مهما حققت فيها، بيفضل فيها قطعة ناقصة.",
-        "en": "This world is an incomplete puzzle - no matter what you achieve, there's always a missing piece."
-      },
-      "example": {
-        "ar": "الجنة هي القطعة الأخيرة اللي بتكمل اللغز وتخليه صورة كاملة.",
-        "en": "Paradise is the final piece that completes the puzzle and makes it a complete picture."
+        "arabic": "الأمل في الجنة المفروض يخلي القلب أخف، مش أتقل. إنت مش بتدخلها بإنك تكون كامل، لكن برحمة ربنا. كمّل المحاولة، وكمّل الرجوع، واسأله الأفضل.",
+        "english": "Hope for Paradise should make the heart lighter, not heavier. You do not enter by being perfect, but by Allah's mercy. Keep trying, keep returning, and ask Him for the best.",
+        "ur": "جنت کی امید دل کو ہلکا کرنی چاہیے، بھاری نہیں۔ آپ کامل ہو کر داخل نہیں ہوتے، بلکہ اللہ کی رحمت سے۔ کوشش کرتے رہیں، لوٹتے رہیں، اور اس سے بہترین مانگیں۔",
+        "fr": "L'espoir du Paradis devrait alléger le cœur, pas l'alourdir. On n'y entre pas par la perfection, mais par la miséricorde d'Allah. Continue d'essayer, continue de revenir, et demande-Lui le meilleur.",
+        "es": "La esperanza del Paraíso debería aligerar el corazón, no hacerlo más pesado. No se entra por ser perfectos, sino por la misericordia de Allah. Sigue intentándolo, sigue volviendo y pídele lo mejor."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "ar": "الحياة بدون جنة عبثية - الجنة هي اللي بتعطي معنى لكل تعب الدنيا",
-      "en": "Life without paradise is meaningless - paradise is what gives meaning to all the suffering of this world"
+      "arabic": "الجنة بتدّي الحياة أمل واتجاه",
+      "english": "Paradise gives life hope and direction",
+      "ur": "جنت زندگی کو امید اور سمت دیتی ہے",
+      "fr": "Le Paradis donne à la vie de l'espoir et une direction",
+      "es": "El Paraíso da a la vida esperanza y dirección"
     },
     {
-      "ar": "الدنيا ناقصة قاصد - عشان تفتكرك إنك مغترب وتشتاق للبيت الحقيقي",
-      "en": "This world is intentionally incomplete - to remind you that you're a stranger and to make you long for your true home"
+      "arabic": "هي هدية من رحمة ربنا",
+      "english": "It is a gift of Allah's mercy",
+      "ur": "یہ اللہ کی رحمت کا تحفہ ہے",
+      "fr": "C'est un cadeau de la miséricorde d'Allah",
+      "es": "Es un regalo de la misericordia de Allah"
     },
     {
-      "ar": "في الجنة، بتاخد تحديث نهائي: جسم مابيمرضش وروح مابتقلق",
-      "en": "In paradise, you get a final upgrade: a body that doesn't get sick and a soul that doesn't worry"
-    },
-    {
-      "ar": "الجنة هي إجابة الظلم - كل اللي اتظلموا في الدنيا هيلاقوا تعويض أكبر هناك",
-      "en": "Paradise is the answer to injustice - everyone who was wronged in this world will find greater compensation there"
-    },
-    {
-      "ar": "أعظم نعيم في الجنة مش الأكل والشرب، بل رؤية الله والسلام المطلق",
-      "en": "The greatest blessing in paradise is not food and drink, but seeing the Creator and absolute peace"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "ask-highest",
-      "title": {
-        "ar": "اطلب الأعلى",
-        "en": "Ask for the Highest"
-      },
-      "action": {
-        "ar": "النبي ﷺ علمنا: فإذا سألتم الله فسلوه الفردوس الأعلى. لما تدعي، ماتدعيش باستحياء - اطلب الفردوس الأعلى من غير ما تحس إنك ماتستاهلش.",
-        "en": "The Prophet taught us: When you ask the Creator, ask Him for the Highest Paradise. When you pray, don't pray with hesitation - ask for the Highest Paradise without feeling you don't deserve it."
-      },
-      "benefit": {
-        "ar": "تحويل الدعاء من طلب خجول إلى طلب واثق بكرم الله",
-        "en": "Transform your prayer from a timid request into a confident request based on the Creator's generosity"
-      }
-    },
-    {
-      "id": "pray-with-details",
-      "title": {
-        "ar": "ادعي بالتفاصيل",
-        "en": "Pray with Details"
-      },
-      "action": {
-        "ar": "ماتدعيش بشكل عام - ادعي بتفاصيل: يا رب اجمعني بأمي وأبويا في المكان الفلاني.. يا رب أنا نفسي في كذا وكذا في الجنة.",
-        "en": "Don't pray in general terms - pray with specifics: O Creator, gather me with my parents in this place... O Creator, I want this and that in paradise."
-      },
-      "benefit": {
-        "ar": "تحويل الدعاء من كلام عام إلى رؤية واضحة وحلم محدد",
-        "en": "Transform your prayer from vague words into a clear vision and specific dream"
-      }
-    },
-    {
-      "id": "visualize-arrival",
-      "title": {
-        "ar": "تخيل اللحظة",
-        "en": "Visualise the Moment"
-      },
-      "action": {
-        "ar": "تخيل اللحظة اللي هتقابل فيها النبي ﷺ على الحوض، وتخيل إحساس الأمان لما رجلك اليمين تخطي أول خطوة جوه الباب.",
-        "en": "Imagine the moment you'll meet the Prophet at the Fountain, and imagine the feeling of safety when your right foot takes the first step through the gate."
-      },
-      "benefit": {
-        "ar": "ربط قلبك بالهدف النهائي وتقوية الدافع للاستمرار",
-        "en": "Connect your heart to the ultimate goal and strengthen your motivation to continue"
-      }
+      "arabic": "أعظم فرحة هي لقاء ربنا",
+      "english": "The greatest joy is meeting Allah",
+      "ur": "سب سے بڑی خوشی اللہ سے ملاقات ہے",
+      "fr": "La plus grande joie est de rencontrer Allah",
+      "es": "La mayor alegría es encontrarse con Allah"
     }
   ],
   "dailyAction": {
-    "ar": "⚡ تحدي اليوم (الروشتة العملية):\n\nكتير مننا لما بيدعي بالجنة، بيدعي باستحياء، كأنه بيقول: يا رب دخلني الجنة حتى لو ورا الباب. ده سوء ظن بكرم الخالق!\n\nالتحدي (صمم حلمك - Vision Board):\n\nالنهاردة وأنت بتفطر، أو في سجودك:\n\n1. اطلب الفردوس الأعلى (أعلى نقطة في الجنة) من غير ما تحس إنك ماتستاهلش.. أنت مابتطلبش بعملك، أنت بتطلب بكرمه هو.\n\n2. ادعي بـ التفاصيل: يا رب اجمعني بأمي وأبويا في المكان الفلاني.. يا رب أنا نفسي في كذا وكذا في الجنة.\n\n3. تخيل اللحظة اللي هتقابل فيها النبي ﷺ على الحوض، وتخيل إحساس الأمان لما رجلك اليمين تخطي أول خطوة جوه الباب.\n\nعلق قلبك بخط النهاية، عشان هانت جداً، وتعب الماراثون كله هيتنسي مع أول نظرة هناك.",
-    "en": "⚡ Today's Challenge (The Prescription):\n\nMany of us when we pray for paradise, we pray with hesitation, as if we're saying: O Creator, let me enter paradise even if it's behind the door. This is a lack of trust in the Creator's generosity!\n\nThe Challenge (Design Your Dream - Vision Board):\n\nToday, while you're breaking your fast, or in your prostration:\n\n1. Ask for the Highest Paradise (the highest point in paradise) without feeling you don't deserve it... you're not asking based on your deeds, you're asking based on His generosity.\n\n2. Pray with details: O Creator, gather me with my parents in this place... O Creator, I want this and that in paradise.\n\n3. Imagine the moment you'll meet the Prophet at the Fountain, and imagine the feeling of safety when your right foot takes the first step through the gate.\n\nAttach your heart to the finish line, because it's so close, and all the suffering of the marathon will be forgotten with the first glance there."
+    "arabic": "النهاردة، في لحظة هدوء، اسأل ربنا الفردوس الأعلى. النبي ﷺ قال: 'إذا سألتم الله فاسألوه الفردوس، فإنه أوسط الجنة وأعلى الجنة.' (البخاري) اسأل بكلامك، واسأل إن الناس اللي بتحبهم يكونوا معاك. اسأل بثقة في كرمه.",
+    "english": "Today, in a quiet moment, ask Allah for the highest Paradise, Al-Firdaus. The Prophet ﷺ said: 'When you ask Allah, ask Him for Al-Firdaus, for it is the middle of Paradise and the highest part of Paradise.' (Bukhari) Ask in your own words, and ask for the people you love to be with you. Ask with trust in His generosity.",
+    "ur": "آج کسی پرسکون لمحے میں اللہ سے جنت الفردوس مانگیں۔ نبی ﷺ نے فرمایا: 'جب تم اللہ سے مانگو تو اس سے فردوس مانگو، کیونکہ وہ جنت کا درمیانہ اور بلند ترین حصہ ہے۔' (بخاری) اپنے الفاظ میں مانگیں، اور یہ بھی مانگیں کہ جن سے آپ محبت کرتے ہیں وہ آپ کے ساتھ ہوں۔ اس کی سخاوت پر بھروسے کے ساتھ مانگیں۔",
+    "fr": "Aujourd'hui, dans un moment de calme, demande à Allah le Paradis le plus élevé, Al-Firdaws. Le Prophète ﷺ a dit : « Quand vous demandez à Allah, demandez-Lui Al-Firdaws, car c'est le milieu du Paradis et sa partie la plus haute. » (Boukhari) Demande avec tes mots, et demande que les personnes que tu aimes soient avec toi. Demande avec confiance en Sa générosité.",
+    "es": "Hoy, en un momento de calma, pide a Allah el Paraíso más alto, Al-Firdaws. El Profeta ﷺ dijo: «Cuando pidáis a Allah, pedidle Al-Firdaws, pues es el centro del Paraíso y su parte más alta». (Bujari) Pide con tus palabras, y pide que las personas que quieres estén contigo. Pide con confianza en Su generosidad."
   },
   "conclusion": {
-    "ar": "الخلاصة: الجنة مش صفقة تجارية.. الجنة هي المعنى اللي بيخلينا نتحمل مشقة الدنيا وإحنا مبتسمين. هي حضن الوصول بعد سفر طويل ومتعب.\n\nموعدنا بكره مع اليوم الثلاثين والأخير.. إزاي نحافظ على النظام شغال وميقعش مننا بعد رمضان: اليوم الثلاثون: التحديث المستمر (خطة ما بعد رمضان).",
-    "en": "Conclusion: Paradise is not a business deal... paradise is the meaning that allows us to endure the hardship of this world while smiling. It's the embrace of arrival after a long and tiring journey.\n\nOur meeting tomorrow is with Day Thirty, the final day... how to keep the system running and not let it crash after Ramadan: Day Thirty: The Continuous Update (The Post-Ramadan Plan)."
+    "arabic": "الأمل في الجنة بيساعدنا نشيل اليوم بقلب أخف، لأن الحكاية لسه مخلصتش.",
+    "english": "Hope in Paradise helps us carry the day with a lighter heart, because the story is not over.",
+    "ur": "جنت کی امید ہمیں دن کو ہلکے دل کے ساتھ گزارنے میں مدد دیتی ہے، کیونکہ کہانی ابھی ختم نہیں ہوئی۔",
+    "fr": "L'espoir du Paradis nous aide à porter la journée avec un cœur plus léger, car l'histoire n'est pas terminée.",
+    "es": "La esperanza del Paraíso nos ayuda a llevar el día con el corazón más ligero, porque la historia no ha terminado."
   },
   "prevEntry": "day-28-repentance",
   "nextEntry": "day-30-continuous-update"

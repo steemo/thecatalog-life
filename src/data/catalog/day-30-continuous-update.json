@@ -2,202 +2,170 @@
   "id": "day-30-continuous-update",
   "slug": "day-30-continuous-update",
   "day": 30,
+  "theme": "gentle",
+  "illustration": "stones",
   "title": {
-    "ar": "التحديث المستمر - كيف تحافظ على النظام من الانهيار؟",
-    "en": "The Continuous Update - How to Keep the System from Crashing?"
+    "arabic": "إزاي أكمّل بعد كده؟",
+    "english": "How Do I Keep Going After This?",
+    "ur": "اس کے بعد میں کیسے چلتا رہوں؟",
+    "fr": "Comment continuer après tout cela ?",
+    "es": "¿Cómo sigo después de esto?"
   },
   "subtitle": {
-    "ar": "ليه بنرجع لنقطة الصفر؟ (فخ الحماس المؤقت)",
-    "en": "Why Do We Return to Square One? (The Trap of Temporary Enthusiasm)"
+    "arabic": "خطوات صغيرة على طريق طويل",
+    "english": "Small steps on a long path",
+    "ur": "ایک لمبے راستے پر چھوٹے قدم",
+    "fr": "De petits pas sur un long chemin",
+    "es": "Pequeños pasos en un camino largo"
   },
   "metadata": {
     "day": 30,
-    "type": "core",
-    "readTime": 16,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "ar": "الاستمرارية", "en": "consistency" },
-      { "ar": "الحد-الأدنى", "en": "minimum-viable" },
-      { "ar": "قليل-دائم", "en": "little-consistent" },
-      { "ar": "التحديث-المستمر", "en": "continuous-update" }
+      {
+        "arabic": "الاستمرار",
+        "english": "consistency",
+        "ur": "تسلسل",
+        "fr": "régularité",
+        "es": "constancia"
+      },
+      {
+        "arabic": "الصحبة",
+        "english": "good company",
+        "ur": "اچھی صحبت",
+        "fr": "bonne compagnie",
+        "es": "buena compañía"
+      },
+      {
+        "arabic": "العودة",
+        "english": "coming back",
+        "ur": "لوٹ آنا",
+        "fr": "revenir",
+        "es": "volver"
+      }
     ]
   },
   "hook": {
-    "ar": "تخيل إنك قررت تنظف الجهاز بتاعك، نزّلت تحديث قوي جداً، وسطبت أحدث برامج الحماية، ونظفت القرص بالكامل. الجهاز بقى طيارة! فجأة، بعد أسبوع واحد، رجعت تفتح نفس المواقع المضروبة، وتحمل ملفات عشوائية، ومبقتش تعمل فحص للجهاز. النتيجة؟ النظام هيقع تاني، وهيرجع أبطأ من الأول، وهتحس بإحباط مضاعف لأنك دُقت طعم النظافة والسرعة وضيعتهم.",
-    "en": "Imagine you decided to clean your laptop, downloaded a powerful update, installed the latest antivirus programs, and cleaned the hard disk completely. The device became a rocket! Suddenly, after just one week, you went back to opening the same infected websites, downloading random files, and stopped scanning the device. The result? The system will crash again, become slower than before, and you'll feel double the frustration because you tasted cleanliness and speed and lost them."
+    "arabic": "يمكن حسيت في الأيام دي بقرب وهدوء وأمل. وبعدين بييجي أسبوع مزحوم والإحساس بيخف. ده طبيعي. طاقة كل واحد بتطلع وتنزل. السؤال مش إزاي تفضل فوق، لكن إزاي تفضل ماشي.",
+    "english": "You may have felt close, calm and full of hope over these days. Then a busy week comes, and the feeling fades. That is normal. Everyone's energy goes up and down. The question is not how to stay at the top, but how to keep walking.",
+    "ur": "ہو سکتا ہے ان دنوں میں آپ نے قربت، سکون اور امید محسوس کی ہو۔ پھر ایک مصروف ہفتہ آتا ہے اور وہ احساس مدھم ہو جاتا ہے۔ یہ فطری ہے۔ ہر کسی کی توانائی اوپر نیچے ہوتی ہے۔ سوال یہ نہیں کہ اوپر کیسے رہیں، بلکہ یہ کہ چلتے کیسے رہیں۔",
+    "fr": "Tu as peut-être ressenti de la proximité, du calme et de l'espoir pendant ces jours. Puis arrive une semaine chargée, et le sentiment s'estompe. C'est normal. L'énergie de chacun monte et descend. La question n'est pas de rester au sommet, mais de continuer à marcher.",
+    "es": "Quizá has sentido cercanía, calma y esperanza estos días. Luego llega una semana ocupada y el sentimiento se desvanece. Es normal. La energía de todos sube y baja. La pregunta no es cómo mantenerse arriba, sino cómo seguir caminando."
   },
   "mainConcept": {
-    "ar": "دي بالظبط قصة أغلبنا مع الدين. بنسمع موعظة، أو بنقعد نقرأ كتاب زي الكتالوج ده، أو بنمر بأزمة.. فـ نتحمس جداً. نقرر فجأة نصلي كل الفرايض والسنن، ونبطل كل الذنوب، ونقرأ قرآن كل يوم. نفضل ماشيين بأقصى سرعة لمدة أسبوع أو اتنين، وفجأة.. البنزين يخلص، الحماس يطفي، والنظام ينهار، فنرجع أسوأ من الأول ونقول لنفسنا: أنا مفيش مني فايدة!",
-    "en": "This is exactly the story of most of us with religion. We hear a sermon, or sit and read a book like this Catalog, or go through a crisis... so we get very enthusiastic. We suddenly decide to pray all obligatory and voluntary prayers, stop all sins, and read Quran every day. We keep going at maximum speed for a week or two, and suddenly... the fuel runs out, the enthusiasm fades, and the system crashes, so we return worse than before and tell ourselves: I'm hopeless!"
+    "arabic": "الإيمان طريق طويل، مش سباق سرعة. الأهم خطوات صغيرة ثابتة تقدر تكمّل عليها. ربنا بيحب الاستمرار أكتر من الحماس الكبير المؤقت.",
+    "english": "Faith is a long path, not a sprint. What matters most is small, steady steps that you can keep. Allah loves consistency more than big bursts.",
+    "ur": "ایمان ایک لمبا راستہ ہے، دوڑ نہیں۔ سب سے اہم وہ چھوٹے مستقل قدم ہیں جنہیں آپ جاری رکھ سکیں۔ اللہ کو بڑے عارضی جوش سے زیادہ تسلسل پسند ہے۔",
+    "fr": "La foi est un long chemin, pas un sprint. Ce qui compte le plus, ce sont de petits pas réguliers que tu peux tenir. Allah aime la régularité plus que les grands élans passagers.",
+    "es": "La fe es un camino largo, no una carrera de velocidad. Lo que más importa son pasos pequeños y constantes que puedas mantener. A Allah le gusta la constancia más que los grandes arranques."
   },
   "sections": [
     {
-      "id": "all-or-nothing-trap",
+      "id": "all-or-nothing",
       "title": {
-        "ar": "فخ الأبيض يا أسود",
-        "en": "The All or Nothing Trap"
+        "arabic": "الكل أو لا شيء مبينفعش",
+        "english": "All or Nothing Does Not Work",
+        "ur": "سب یا کچھ نہیں، یہ نہیں چلتا",
+        "fr": "Tout ou rien, ça ne marche pas",
+        "es": "Todo o nada no funciona"
       },
       "content": {
-        "ar": "الكتالوج بيحذرك من أكبر فيروس بيدمر التغيير: المثالية الزايدة. الدين مش سباق سرعة هنجري فيه 100 متر ونقف. الدين ماراثون طويل جداً بيمتد لحد آخر يوم في عمرك. الماراثون مش محتاج سرعة حرق، الماراثون محتاج توزيع طاقة.\n\nعشان تحافظ على النظام اللي بنيناه وفهمناه في الرحلة دي شغال طول السنة، لازم تطبق الـ 3 قواعد دول بصرامة.",
-        "en": "The Catalog warns you about the biggest virus that destroys change: excessive perfectionism. Religion is not a sprint where we run 100 meters and stop. Religion is a very long marathon that extends until the last day of your life. The marathon doesn't need burning speed, the marathon needs energy distribution.\n\nTo keep the system we built and understood in this journey running all year long, you must strictly apply these 3 rules."
+        "arabic": "ناس كتير بتبدأ بخطط ضخمة، وبتوقف أول ما يوم يبوظ، وبعدين تحس إنها فشلت. الطريق مكوّن من خطوات صغيرة كتير. يوم فات مش النهاية. تقدر تبدأ من جديد النهاردة.",
+        "english": "Many people start with huge plans, stop when one day goes wrong, and then feel they have failed. A path is made of many small steps. A missed day is not the end. You can start again today.",
+        "ur": "بہت سے لوگ بڑے منصوبوں سے شروع کرتے ہیں، ایک دن بگڑ جائے تو رک جاتے ہیں، اور پھر محسوس کرتے ہیں کہ وہ ناکام ہو گئے۔ راستہ بہت سے چھوٹے قدموں سے بنتا ہے۔ ایک دن چھوٹ جانا آخر نہیں ہے۔ آپ آج پھر شروع کر سکتے ہیں۔",
+        "fr": "Beaucoup de gens commencent avec d'énormes projets, s'arrêtent dès qu'un jour tourne mal, puis ont l'impression d'avoir échoué. Un chemin est fait de nombreux petits pas. Un jour manqué n'est pas la fin. Tu peux recommencer aujourd'hui.",
+        "es": "Mucha gente empieza con planes enormes, se detiene cuando un día sale mal y luego siente que ha fracasado. Un camino está hecho de muchos pasos pequeños. Un día perdido no es el final. Puedes empezar de nuevo hoy."
       }
     },
     {
-      "id": "minimum-viable-worship",
+      "id": "small-steady",
       "title": {
-        "ar": "الحد الأدنى للتشغيل",
-        "en": "The Minimum Viable Worship (MVW Rule)"
+        "arabic": "صغير وثابت",
+        "english": "Small and Steady",
+        "ur": "چھوٹا اور مستقل",
+        "fr": "Petit et régulier",
+        "es": "Pequeño y constante"
       },
       "content": {
-        "ar": "في عالم البيزنس والشركات الناشئة، فيه مبدأ اسمه الحد الأدنى للمنتج يعني الحد الأدنى للمنتج اللي يخليه يشتغل وميخسرش. في الكتالوج، إحنا محتاجين نعمل الحد الأدنى للعبادة.\n\nالنبي ﷺ حط القاعدة الذهبية دي وقال: أحَبُّ الأعمالِ إلى اللهِ أدْوَمُها وإنْ قَلَّ. يعني ربنا بيحب الاستمرارية أكتر من الكمية.\n\nحدد لنفسك خط أحمر مستحيل تنزل عنه، مهما كنت مضغوط أو مكتئب أو مشغول. مثلاً: الـ 5 صلوات في وقتهم + صفحة واحدة قرآن. مهما حصل، الخط ده مش هيتكسر. الخط ده هو وضع توفير الطاقة اللي بيمنع الجهاز إنه يفصل شحن تماماً.",
-        "en": "In the business world and startups, there's a principle called Minimum Viable Product (MVP) - the minimum product that makes it work without losing. In the Catalog, we need to create Minimum Viable Worship.\n\nThe Prophet set this golden rule and said: The most beloved deeds to Allah are those that are continuous, even if they are small. This means the Creator loves consistency more than quantity.\n\nSet yourself a red line that's impossible to go below, no matter how stressed, depressed, or busy you are. For example: the 5 prayers on time + one page of Quran. Whatever happens, this line won't be broken. This line is the power saving mode that prevents the device from completely losing charge."
+        "arabic": "النبي ﷺ قال: 'أحب الأعمال إلى الله أدومها وإن قلّ.' (البخاري ومسلم) اختار قدر صغير تقدر تكمّل عليه حتى في اليوم الصعب: ممكن صلواتك وكام سطر من القرآن، أو دعاء قصير.",
+        "english": "The Prophet ﷺ said: 'The most beloved deeds to Allah are the most regular, even if they are small.' (Bukhari and Muslim) Choose a small amount you can keep even on a hard day: perhaps your prayers and a few lines of the Quran, or a short du'aa.",
+        "ur": "نبی ﷺ نے فرمایا: 'اللہ کو سب سے پسندیدہ عمل وہ ہے جو سب سے زیادہ مسلسل ہو، چاہے تھوڑا ہو۔' (بخاری اور مسلم) ایک چھوٹی مقدار چنیں جسے آپ مشکل دن میں بھی جاری رکھ سکیں: شاید آپ کی نمازیں اور قرآن کی چند سطریں، یا ایک مختصر دعا۔",
+        "fr": "Le Prophète ﷺ a dit : « Les actes les plus aimés d'Allah sont les plus réguliers, même s'ils sont petits. » (Boukhari et Mouslim) Choisis une petite quantité que tu peux tenir même un jour difficile : peut-être tes prières et quelques lignes du Coran, ou une courte du'aa.",
+        "es": "El Profeta ﷺ dijo: «Las obras más amadas por Allah son las más constantes, aunque sean pequeñas». (Bujari y Muslim) Elige una cantidad pequeña que puedas mantener incluso en un día difícil: quizá tus oraciones y unas líneas del Corán, o una du'a corta."
       }
     },
     {
-      "id": "safe-network",
+      "id": "good-company",
       "title": {
-        "ar": "حماية الشبكة",
-        "en": "The Safe Network"
+        "arabic": "صحبة طيبة",
+        "english": "Good Company",
+        "ur": "اچھی صحبت",
+        "fr": "Bonne compagnie",
+        "es": "Buena compañía"
       },
       "content": {
-        "ar": "أي نظام نظيف، لو دخلته على بيئة مليانة مشاكل، هيتضرب في ثواني. أنت اتغيرت وقناعاتك نضفت، بس لو فضلت في نفس البيئة السامة، ومع نفس الصحبة اللي بتشدك لتحت، ولنفس الأماكن اللي بتوقعك في الغلط.. هترجع للنسخة القديمة.\n\nالمرء على دين خليله.. البيئة بتغلب الإرادة. حوّط نفسك بناس بتفكر زيك، ناس بتجري على الصلاة، ناس عندها طموح في الدنيا وماشية على الكتالوج.",
-        "en": "Any clean system, if you connect it to a network full of viruses, will be infected in seconds. You've changed and your beliefs have been cleaned, but if you stay in the same toxic environment, with the same friends pulling you down, and in the same places that make you fall into mistakes... you'll return to the old version.\n\nA person follows the religion of their close friend... the environment overcomes willpower. Surround yourself with people who think like you, people who rush to prayer, people who have ambition in this world and follow the Catalog."
+        "arabic": "النبي ﷺ قال: 'الرجل على دين خليله، فلينظر أحدكم من يخالل.' (أبو داود والترمذي) الناس الطيبة المشجعة بتسهّل الطريق. دوّر عليهم، وكن زيهم لغيرك.",
+        "english": "The Prophet ﷺ said: 'A person follows the way of their close friend, so let each of you look at who they befriend.' (Abu Dawud and Tirmidhi) Kind, encouraging people make the path easier. Look for them, and be that for others.",
+        "ur": "نبی ﷺ نے فرمایا: 'آدمی اپنے گہرے دوست کے طریقے پر ہوتا ہے، اس لیے تم میں سے ہر ایک دیکھ لے کہ وہ کس سے دوستی کر رہا ہے۔' (ابو داؤد اور ترمذی) مہربان اور حوصلہ دینے والے لوگ راستہ آسان کر دیتے ہیں۔ انہیں ڈھونڈیں، اور دوسروں کے لیے خود ایسے بنیں۔",
+        "fr": "Le Prophète ﷺ a dit : « Une personne suit la voie de son ami proche, alors que chacun de vous regarde qui il prend pour ami. » (Abou Dawoud et At-Tirmidhi) Des personnes bienveillantes et encourageantes rendent le chemin plus facile. Cherche-les, et sois-le pour les autres.",
+        "es": "El Profeta ﷺ dijo: «Una persona sigue el camino de su amigo cercano, así que que cada uno de vosotros mire con quién se hace amigo». (Abu Dawud y At-Tirmidhi) Las personas amables y que animan hacen el camino más fácil. Búscalas, y sé eso para los demás."
       }
     },
     {
-      "id": "fast-recovery",
+      "id": "come-back-quickly",
       "title": {
-        "ar": "سرعة التعافي",
-        "en": "The Fast Recovery"
+        "arabic": "ارجع بسرعة",
+        "english": "Come Back Quickly",
+        "ur": "جلد لوٹ آئیں",
+        "fr": "Reviens vite",
+        "es": "Vuelve pronto"
       },
       "content": {
-        "ar": "هل هتقع تاني؟ آه هتقع، وهتضعف، وممكن تعمل ذنوب كنت بطلتها. إحنا بشر ودي طبيعتنا. الفرق بين الإنسان الناجح والفاشل مش إن الناجح مابيقعش.. الفرق في سرعة النهوض.\n\nالناجح أول ما بيقع، مابيجلسش يندب حظه ويلعن نفسه. بيدوس على زرار البداية من جديد فوراً بالتوبة ويرجع يكمل جري. كل ما سرعتك في الرجوع زادت، كل ما يأس الشيطان منك زاد.",
-        "en": "Will you fall again? Yes, you will fall, weaken, and might commit sins you had stopped. We're human and this is our nature. The difference between a successful person and a failed one isn't that the successful one doesn't fall... the difference is in the recovery speed.\n\nThe successful person, as soon as they fall, doesn't sit lamenting their fate and cursing themselves. They press the reset button immediately with repentance and return to continue running. The faster your return speed, the more the devil despairs of you."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "laptop-maintenance",
-      "title": {
-        "ar": "صيانة الجهاز",
-        "en": "Device Maintenance"
-      },
-      "description": {
-        "ar": "جهاز نظيف ومحدث، لكن رجعت للمواقع المضروبة والملفات العشوائية.",
-        "en": "A clean and updated device, but you returned to infected websites and random files."
-      },
-      "example": {
-        "ar": "كذلك الدين: التحمس المؤقت بدون صيانة مستمرة يؤدي للانهيار.",
-        "en": "Similarly with religion: temporary enthusiasm without continuous maintenance leads to collapse."
-      }
-    },
-    {
-      "id": "marathon-vs-sprint",
-      "title": {
-        "ar": "الماراثون مش سباق سرعة",
-        "en": "Marathon Not a Sprint"
-      },
-      "description": {
-        "ar": "الدين ماراثون طويل، مش سباق 100 متر.",
-        "en": "Religion is a long marathon, not a 100-meter race."
-      },
-      "example": {
-        "ar": "الماراثون محتاج توزيع طاقة واستمرارية، مش سرعة حرق.",
-        "en": "The marathon needs energy distribution and consistency, not burning speed."
-      }
-    },
-    {
-      "id": "power-saving-mode",
-      "title": {
-        "ar": "وضع توفير الطاقة",
-        "en": "Power Saving Mode"
-      },
-      "description": {
-        "ar": "الحد الأدنى للعبادة هو وضع توفير الطاقة للجهاز.",
-        "en": "The minimum viable worship is the power saving mode for the device."
-      },
-      "example": {
-        "ar": "بيمنع الجهاز إنه يفصل شحن تماماً حتى في أصعب الظروف.",
-        "en": "It prevents the device from completely losing charge even in the toughest circumstances."
+        "arabic": "هتزلّ، وده جزء من إنك إنسان. المهم إنك ترجع. لما تزلّ، قول آسف، وخد خطوة صغيرة، وكمّل. ربنا دايماً قريب ودايماً مستني.",
+        "english": "You will slip, and that is part of being human. What matters is coming back. When you slip, say sorry, take one small step, and keep walking. Allah is always near and always waiting.",
+        "ur": "آپ پھسلیں گے، اور یہ انسان ہونے کا حصہ ہے۔ اہم بات لوٹ آنا ہے۔ جب آپ پھسلیں تو معافی مانگیں، ایک چھوٹا قدم اٹھائیں، اور چلتے رہیں۔ اللہ ہمیشہ قریب ہے اور ہمیشہ انتظار میں ہے۔",
+        "fr": "Tu trébucheras, et cela fait partie d'être humain. Ce qui compte, c'est de revenir. Quand tu trébuches, dis pardon, fais un petit pas, et continue de marcher. Allah est toujours proche et toujours en attente.",
+        "es": "Tropezarás, y eso forma parte de ser humano. Lo que importa es volver. Cuando tropieces, pide perdón, da un pequeño paso y sigue caminando. Allah siempre está cerca y siempre espera."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "ar": "الدين ماراثون طويل، مش سباق سرعة - محتاج استمرارية مش حماس مؤقت",
-      "en": "Religion is a long marathon, not a sprint - it needs consistency not temporary enthusiasm"
+      "arabic": "الخطوات الصغيرة الثابتة هي الأهم",
+      "english": "Small, steady steps matter most",
+      "ur": "چھوٹے مستقل قدم سب سے اہم ہیں",
+      "fr": "Les petits pas réguliers comptent le plus",
+      "es": "Los pasos pequeños y constantes importan más"
     },
     {
-      "ar": "أحب الأعمال إلى الله أدومها وإن قل - الاستمرارية أهم من الكمية",
-      "en": "The most beloved deeds to Allah are those that are continuous even if small - consistency is more important than quantity"
+      "arabic": "الصحبة الطيبة بتسهّل الطريق",
+      "english": "Good company makes the path easier",
+      "ur": "اچھی صحبت راستہ آسان کرتی ہے",
+      "fr": "La bonne compagnie rend le chemin plus facile",
+      "es": "La buena compañía hace el camino más fácil"
     },
     {
-      "ar": "حدد الحد الأدنى للعبادة - خط أحمر مستحيل تنزل عنه مهما حصل",
-      "en": "Set your minimum viable worship - a red line impossible to go below no matter what happens"
-    },
-    {
-      "ar": "البيئة بتغلب الإرادة - حوط نفسك بناس بتفكر زيك",
-      "en": "Environment overcomes willpower - surround yourself with people who think like you"
-    },
-    {
-      "ar": "الفرق بين الناجح والفاشل في سرعة النهوض - ادوس زرار البداية من جديد فوراً",
-      "en": "The difference between success and failure is in recovery speed - press reset immediately"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "define-mvw",
-      "title": {
-        "ar": "حدد الحد الأدنى للعبادة",
-        "en": "Define Your Minimum Viable Worship"
-      },
-      "action": {
-        "ar": "اكتب 2 أو 3 عبادات كحد أدنى مستحيل تنزل عنهم: الـ 5 صلوات في وقتهم + صفحة واحدة قرآن. مهما كنت مضغوط أو مشغول، الخط ده مش هيتكسر.",
-        "en": "Write 2 or 3 acts of worship as a minimum impossible to go below: the 5 prayers on time + one page of Quran. No matter how stressed or busy, this line won't be broken."
-      },
-      "benefit": {
-        "ar": "ضمان استمرارية العبادة حتى في أصعب الظروف",
-        "en": "Guarantee worship continuity even in the toughest circumstances"
-      }
-    },
-    {
-      "id": "build-safe-network",
-      "title": {
-        "ar": "ابني شبكة آمنة",
-        "en": "Build a Safe Network"
-      },
-      "action": {
-        "ar": "حوط نفسك بناس بتفكر زيك: انضم لمجموعة قرآن، صاحب ناس بتجري على الصلاة، ابعد عن البيئات السامة اللي بتشدك لتحت.",
-        "en": "Surround yourself with people who think like you: join a Quran group, befriend people who rush to prayer, distance yourself from toxic environments that pull you down."
-      },
-      "benefit": {
-        "ar": "البيئة الصالحة بتدعم الاستمرارية وبتغلب ضعف الإرادة",
-        "en": "A righteous environment supports consistency and overcomes weak willpower"
-      }
-    },
-    {
-      "id": "fast-reset",
-      "title": {
-        "ar": "سرعة الرجوع",
-        "en": "Fast Reset"
-      },
-      "action": {
-        "ar": "كل ما تقع في ذنب، ادوس زرار البداية من جديد فوراً: توبة فورية، حسنة تمحي السيئة، ورجوع للمسار. ماتجلسش تندب حظك.",
-        "en": "Every time you fall into sin, press reset immediately: instant repentance, a good deed to erase the bad, and return to the path. Don't sit lamenting your fate."
-      },
-      "benefit": {
-        "ar": "تقليل وقت الانقطاع وزيادة يأس الشيطان منك",
-        "en": "Reduce downtime and increase the devil's despair of you"
-      }
+      "arabic": "لما تزلّ، ارجع",
+      "english": "When you slip, come back",
+      "ur": "جب پھسلیں تو لوٹ آئیں",
+      "fr": "Quand tu trébuches, reviens",
+      "es": "Cuando tropieces, vuelve"
     }
   ],
   "dailyAction": {
-    "ar": "⚡ تحدي اليوم (وثيقة العهد):\n\nالنهاردة، مفيش تحدي جديد.. النهاردة فيه توقيع عقد مع نفسك ومع المصمم.\n\nالتحدي:\n\nافتح الملاحظات على موبايلك، واكتب الوثيقة دي:\n\nأنا (اسمك)، عاهدت نفسي وربي إن هذا هو الحد الأدنى الذي لن أتنازل عنه في حياتي، في الفرح والحزن، في الزحمة والفراغ:\n\n(اكتب 2 أو 3 حاجات بس كحد أدنى).\n\nخلي الملاحظة دي في المفضلة عندك، وكل ما تحس إنك بتغرق، افتحها وافتكر عهدك.",
-    "en": "⚡ Today's Challenge (The Covenant Document):\n\nToday, there's no new challenge... today there's signing a contract with yourself and with the Designer.\n\nThe Challenge:\n\nOpen the notes on your phone, and write this document:\n\nI (your name), have made a covenant with myself and my Lord that this is the minimum I will not compromise on in my life, in joy and sorrow, in busyness and free time:\n\n(Write only 2 or 3 things as a minimum).\n\nKeep this note in your favorites, and whenever you feel like you're drowning, open it and remember your covenant."
+    "arabic": "النهاردة اكتب تنين أو تلاتة حاجات صغيرة بتوعد نفسك تكمّل عليها حتى في اليوم الصعب. خليها صغيرة ولطيفة. احفظها في ملاحظات موبايلك وافتحها لما تحتاج تفتكر. ده وعد لطيف لنفسك ولربنا، وتقدر تغيّره مع تغيّر حياتك.",
+    "english": "Today, write two or three small things you promise yourself you will keep, even on a hard day. Keep them small and kind. Save them in your phone notes and open them when you need a reminder. This is a gentle promise to yourself and to Allah, and you can change it as life changes.",
+    "ur": "آج دو یا تین چھوٹی چیزیں لکھیں جنہیں آپ خود سے وعدہ کرتے ہیں کہ مشکل دن میں بھی جاری رکھیں گے۔ انہیں چھوٹا اور نرم رکھیں۔ انہیں اپنے فون کے نوٹس میں محفوظ کریں اور یاد دہانی کی ضرورت ہو تو کھولیں۔ یہ اپنے آپ سے اور اللہ سے ایک نرم وعدہ ہے، اور زندگی بدلنے کے ساتھ آپ اسے بدل سکتے ہیں۔",
+    "fr": "Aujourd'hui, note deux ou trois petites choses que tu te promets de garder, même un jour difficile. Garde-les petites et douces. Enregistre-les dans les notes de ton téléphone et ouvre-les quand tu as besoin d'un rappel. C'est une promesse douce à toi-même et à Allah, et tu peux la changer quand ta vie change.",
+    "es": "Hoy, escribe dos o tres cosas pequeñas que te prometes mantener, incluso en un día difícil. Que sean pequeñas y amables. Guárdalas en las notas de tu móvil y ábrelas cuando necesites un recordatorio. Es una promesa suave contigo y con Allah, y puedes cambiarla cuando cambie tu vida."
   },
   "conclusion": {
-    "ar": "الخلاصة والوداع: سواء قرأت الكتالوج ده في 30 يوم، أو في قعدة واحدة.. الرحلة مكنتش مجرد معلومات بنجمعها، دي كانت محاولة عشان نغير النظارة اللي بنبص بيها لديننا ولحياتنا. عشان نعرف إن الخالق مانزلش الدين عشان يقيدنا، هو نزله عشان يحررنا. عشان نعبد عن حب وفهم، مش عن خوف وعادة.\n\nلو السطور دي نورت في قلبك ولو لمبة واحدة صغيرة، افتكر اللي كتبها واللي ساعد في نشرها بدعوة في ظهر الغيب. الكتالوج بين إيديك دلوقتي.. عيش بيه، وافهمه، وخليه دليلك لحد ما تقابل المصمم وهو راضي عنك.\n\nفي أمان الله.. وإلى لقاء دائم على خط النهاية.",
-    "en": "Conclusion and Farewell: Whether you read this Catalog in 30 days, or in one sitting... the journey wasn't just information we collected, it was an attempt to change the glasses through which we look at our religion and our lives. To know that the Creator didn't send religion to restrict us, He sent it to free us. To worship out of love and understanding, not out of fear and habit.\n\nIf these lines lit even one small lamp in your heart, remember the one who wrote it and those who helped spread it with a prayer in their absence. The Catalog is in your hands now... live by it, understand it, and make it your guide until you meet the Designer and He is pleased with you.\n\nIn the safety of Allah... and to an eternal meeting at the finish line."
+    "arabic": "شكراً إنك قرأت الأيام دي. الطريق مبينتهيش هنا. امشي بسرعتك، واسأل أسئلتك، وارجع لما تزلّ، واعرف إن ربنا قريب. اللهم اهدنا جميعاً ويسّر لنا الطريق وارضَ عنا. السلام عليكم.",
+    "english": "Thank you for reading these days. The path does not end here. Walk at your own pace, ask your questions, come back when you slip, and know that Allah is near. May He guide us all, ease our way, and be pleased with us. Peace be with you.",
+    "ur": "ان دنوں کو پڑھنے کا شکریہ۔ راستہ یہاں ختم نہیں ہوتا۔ اپنی رفتار سے چلیں، اپنے سوال پوچھیں، پھسل جائیں تو لوٹ آئیں، اور جان لیں کہ اللہ قریب ہے۔ اللہ ہم سب کو ہدایت دے، ہمارا راستہ آسان کرے، اور ہم سے راضی ہو۔ السلام علیکم۔",
+    "fr": "Merci d'avoir lu ces jours. Le chemin ne s'arrête pas ici. Marche à ton rythme, pose tes questions, reviens quand tu trébuches, et sache qu'Allah est proche. Qu'Il nous guide tous, facilite notre chemin et soit satisfait de nous. Que la paix soit sur vous.",
+    "es": "Gracias por leer estos días. El camino no termina aquí. Camina a tu ritmo, haz tus preguntas, vuelve cuando tropieces y sabe que Allah está cerca. Que Él nos guíe a todos, nos facilite el camino y esté complacido con nosotros. La paz sea con vosotros."
   },
   "prevEntry": "day-29-paradise",
   "nextEntry": ""

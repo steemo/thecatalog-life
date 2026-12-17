@@ -2,191 +2,170 @@
   "id": "day-28-repentance",
   "slug": "day-28-repentance",
   "day": 28,
+  "theme": "gentle",
+  "illustration": "door",
   "title": {
-    "ar": "التوبة - زرار إعادة التشغيل",
-    "en": "Repentance - The Reset Button"
+    "arabic": "لو غلطت نفس الغلطة تاني؟",
+    "english": "What If I Make the Same Mistake Again?",
+    "ur": "اگر میں وہی غلطی پھر کر بیٹھوں؟",
+    "fr": "Et si je refais la même erreur ?",
+    "es": "¿Y si cometo el mismo error otra vez?"
   },
   "subtitle": {
-    "ar": "عكيت الدنيا؟.. لسه مفيش نهاية (كسر دائرة الذنب)",
-    "en": "Did You Mess Up? There's Still No Game Over (Breaking the Cycle of Sin)"
+    "arabic": "باب الرجوع مفتوح دايماً",
+    "english": "The door back is always open",
+    "ur": "واپسی کا دروازہ ہمیشہ کھلا ہے",
+    "fr": "La porte du retour est toujours ouverte",
+    "es": "La puerta de vuelta siempre está abierta"
   },
   "metadata": {
     "day": 28,
-    "type": "core",
-    "readTime": 14,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "ar": "التوبة", "en": "repentance" },
-      { "ar": "الذنب", "en": "sin" },
-      { "ar": "الخزي", "en": "shame" },
-      { "ar": "البداية-من-الصفر", "en": "fresh-start" }
+      {
+        "arabic": "التوبة",
+        "english": "repentance",
+        "ur": "توبہ",
+        "fr": "repentir",
+        "es": "arrepentimiento"
+      },
+      {
+        "arabic": "الرحمة",
+        "english": "mercy",
+        "ur": "رحمت",
+        "fr": "miséricorde",
+        "es": "misericordia"
+      },
+      {
+        "arabic": "البداية من جديد",
+        "english": "fresh start",
+        "ur": "نئی شروعات",
+        "fr": "nouveau départ",
+        "es": "nuevo comienzo"
+      }
     ]
   },
   "hook": {
-    "ar": "تخيل إنك بتلعب لعبة فيديو صعبة جداً، ووصلت لمرحلة متقدمة، وفجأة عملت غلطة تافهة وخسرت. هل هتقوم تكسر الشاشة وترمي اللعبة وتقول أنا فاشل ومستحيل ألعب تاني؟ أكيد لأ. أنت بتدوس على زرار البداية من جديد أو تلعب مرة أخرى، وبتبدأ المحاولة من جديد، بس المرة دي أنت أذكى وعارف مكان الفخ.",
-    "en": "Imagine you're playing a very difficult video game, you've reached an advanced level, and suddenly you make a silly mistake and lose. Would you break the screen and throw the game away saying I'm a failure and can never play again? Of course not. You press the Restart or Play Again button, and start the attempt again, but this time you're smarter and know where the trap is."
+    "arabic": "كلنا بنزلّ. بتحاول قد ما تقدر، وبعدين تعمل نفس الغلطة تاني. وصوت جواك بيقول: 'شفت؟ ميأوس منك.' الصوت ده مش صوت ربنا. النهاردة عن الباب اللي دايماً مفتوح.",
+    "english": "Everyone slips. You try your best, and then you make the same mistake again. A voice says: 'See? You are hopeless.' That voice is not Allah's voice. Today is about the door that is always open.",
+    "ur": "ہر کوئی پھسلتا ہے۔ آپ پوری کوشش کرتے ہیں، اور پھر وہی غلطی دوبارہ ہو جاتی ہے۔ ایک آواز کہتی ہے: 'دیکھا؟ تم سے کچھ نہیں ہوگا۔' وہ آواز اللہ کی آواز نہیں۔ آج اس دروازے کی بات ہے جو ہمیشہ کھلا رہتا ہے۔",
+    "fr": "Tout le monde trébuche. Tu fais de ton mieux, puis tu refais la même erreur. Une voix dit : « Tu vois ? Tu es sans espoir. » Cette voix n'est pas celle d'Allah. Aujourd'hui, il s'agit de la porte qui est toujours ouverte.",
+    "es": "Todos tropezamos. Lo intentas con todas tus fuerzas y luego cometes el mismo error otra vez. Una voz dice: «¿Ves? No tienes remedio». Esa voz no es la voz de Allah. Hoy hablamos de la puerta que siempre está abierta."
   },
   "mainConcept": {
-    "ar": "ولله المثل الأعلى.. الكتالوج بتاعنا بيتعامل مع النفس البشرية بواقعية شديدة. المصمم عارف إن الماكينة دي بتعطل وبتغلط، وإن روحها بتضعف قدام الشهوات. عشان كدة، الخالق ماصممش الإنسان عشان يكون ملاك مبيغلطش.. هو صممه عشان يكون إنسان بيغلط، بس عنده زرار سحري اسمه التوبة.",
-    "en": "And the highest example belongs to the Creator... Our Catalog deals with human nature with extreme realism. The Designer knows that this machine breaks down and makes mistakes, and that its soul weakens in the face of desires. That's why the Creator didn't design humans to be angels who never make mistakes... He designed them to be humans who make mistakes, but have a magical button called Repentance."
+    "arabic": "التوبة معناها الرجوع لربنا. ومفيش حد أقصى لعدد المرات. ربنا مش مستني منا الكمال. هو بيحب لما نرجع.",
+    "english": "Repentance (tawbah) means turning back to Allah. There is no limit to how many times. Allah does not expect us to be perfect. He loves it when we come back.",
+    "ur": "توبہ کا مطلب ہے اللہ کی طرف لوٹ آنا۔ اس کی کوئی حد نہیں کہ کتنی بار۔ اللہ ہم سے کامل ہونے کی توقع نہیں رکھتا۔ اسے ہمارا لوٹ آنا پسند ہے۔",
+    "fr": "Le repentir (tawba) veut dire revenir vers Allah. Il n'y a pas de limite au nombre de fois. Allah n'attend pas de nous la perfection. Il aime quand nous revenons.",
+    "es": "El arrepentimiento (tawba) significa volver a Allah. No hay límite de veces. Allah no espera que seamos perfectos. Le gusta que volvamos."
   },
   "sections": [
     {
-      "id": "perfection-trap",
+      "id": "everyone-errs",
       "title": {
-        "ar": "أخطر فخ: وهم المثالية",
-        "en": "The Deadliest Trap: The Perfection Illusion"
+        "arabic": "كلنا بنغلط",
+        "english": "Everyone Makes Mistakes",
+        "ur": "ہر کوئی غلطی کرتا ہے",
+        "fr": "Tout le monde fait des erreurs",
+        "es": "Todos nos equivocamos"
       },
       "content": {
-        "ar": "أكبر انتصار للشيطان مش إنه يخليك تعمل الذنب.. أكبر انتصار ليه هو اللي بيحصل بعد الذنب. بيدخلك في حاجة في علم النفس اسمها تأثير الانهيار. يعني إيه؟ يعني واحد عامل دايت، وضعف وأكل حتة شيكولاتة. عقله يقوله: خلاص الدايت باظ، وأنت فاشل، فيقوم واكل التورتة كلها! الشيطان بيعمل معاك كدة بالظبط: يخليك تضعف وتعمل ذنب، وبعدين يلبس عباية الواعظ ويقولك: أنت منافق! إزاي بتصلي وتقرأ قرآن وأنت لسه بتعمل الذنب ده؟ سيب الصلاة بقى لحد ما تنضف وتبقى كويس.",
-        "en": "The devil's greatest victory is not making you commit sin... his greatest victory is what happens after the sin. He puts you in something psychology calls the Abstinence Violation Effect. What does that mean? It means someone is on a diet, weakens and eats a piece of chocolate. Their mind tells them: the diet is ruined, you're a failure, so they eat the whole cake! The devil does exactly this to you: he makes you weaken and commit a sin, then he puts on the robe of a preacher and tells you: You're a hypocrite! How can you pray and read the Quran while you're still committing this sin? Stop praying until you clean up and become good."
+        "arabic": "النبي ﷺ قال: 'كل ابن آدم خطّاء، وخير الخطّائين التوابون.' (الترمذي) الغلطة مش آخر الدنيا. الأحسن هم اللي بيرجعوا.",
+        "english": "The Prophet ﷺ said: 'Every child of Adam makes mistakes, and the best of those who make mistakes are those who repent.' (Tirmidhi) A mistake is not the end. The best are the ones who come back.",
+        "ur": "نبی ﷺ نے فرمایا: 'ہر آدم کا بیٹا خطا کار ہے، اور خطا کاروں میں سب سے بہتر وہ ہیں جو توبہ کرتے ہیں۔' (ترمذی) غلطی آخر نہیں ہے۔ سب سے بہتر وہ ہیں جو لوٹ آتے ہیں۔",
+        "fr": "Le Prophète ﷺ a dit : « Tout fils d'Adam commet des erreurs, et les meilleurs de ceux qui commettent des erreurs sont ceux qui se repentent. » (At-Tirmidhi) Une erreur n'est pas la fin. Les meilleurs sont celles et ceux qui reviennent.",
+        "es": "El Profeta ﷺ dijo: «Todo hijo de Adán se equivoca, y los mejores de quienes se equivocan son los que se arrepienten». (At-Tirmidhi) Un error no es el final. Los mejores son quienes vuelven."
       }
     },
     {
-      "id": "sin-is-part-of-plan",
+      "id": "do-not-despair",
       "title": {
-        "ar": "الكتالوج: الذنب جزء من الخطة!",
-        "en": "The Catalog: Sin is Part of the Plan!"
+        "arabic": "متيأسش",
+        "english": "Do Not Despair",
+        "ur": "مایوس نہ ہوں",
+        "fr": "Ne désespère pas",
+        "es": "No desesperes"
       },
       "content": {
-        "ar": "النبي ﷺ قال جملة بتنسف الفخ ده تماماً: والذي نفسي بيده، لو لم تذنبوا، لذهب الله بكم، ولجاء بقوم يذنبون، فيستغفرون الله فيغفر لهم. الحديث ده مش دعوة للذنب، ده إعلان رحمة. ربنا بيقولك: أنا مش مستني منك مثالية الأنبياء، أنا مستني منك رجوع المحب. أنا بحب أسمع كلمة سامحني يا رب، وبحب أشوفك وأنت بتقاوم ضعفك وتقوم تاني.",
-        "en": "The Prophet said a statement that completely destroys this trap: By the One in Whose hand is my soul, if you did not commit sin, Allah would replace you with people who would commit sin and then seek forgiveness from Allah, and He would forgive them. This hadith is not an invitation to sin, it's an announcement of mercy. The Creator is telling you: I'm not waiting for you to have the perfection of the prophets, I'm waiting for you to return like a lover. I love to hear the words forgive me O Lord, and I love to see you resisting your weakness and standing up again."
+        "arabic": "ربنا قال: 'قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعاً.' (القرآن ٣٩: ٥٣) لاحظ إنهم متنادين، مش مبعدين.",
+        "english": "Allah says: 'Say: O My servants who have wronged themselves, do not despair of Allah's mercy. Indeed, Allah forgives all sins.' (Quran 39:53) Notice they are called closer, not pushed away.",
+        "ur": "اللہ فرماتا ہے: 'کہہ دو: اے میرے بندو جنہوں نے اپنی جانوں پر زیادتی کی، اللہ کی رحمت سے مایوس نہ ہو۔ بے شک اللہ سب گناہ معاف کر دیتا ہے۔' (قرآن 39:53) غور کریں، انہیں قریب بلایا جا رہا ہے، دور نہیں کیا جا رہا۔",
+        "fr": "Allah dit : « Dis : Ô Mes serviteurs qui avez été injustes envers vous-mêmes, ne désespérez pas de la miséricorde d'Allah. Allah pardonne tous les péchés. » (Coran 39:53) Remarque : ils sont appelés à venir plus près, pas repoussés.",
+        "es": "Allah dice: «Di: Oh, siervos Míos que habéis sido injustos con vosotros mismos, no desesperéis de la misericordia de Allah. En verdad, Allah perdona todos los pecados». (Corán 39:53) Fíjate: se les llama para que se acerquen, no se les aparta."
       }
     },
     {
-      "id": "guilt-vs-shame",
+      "id": "guilt-shame",
       "title": {
-        "ar": "الفرق بين الذنب البنّاء والخزي المدمر",
-        "en": "The Difference Between Constructive Guilt and Destructive Shame"
+        "arabic": "الذنب والعار مختلفين",
+        "english": "Guilt and Shame Are Different",
+        "ur": "احساسِ ندامت اور شرمندگی الگ ہیں",
+        "fr": "La culpabilité et la honte sont différentes",
+        "es": "La culpa y la vergüenza son distintas"
       },
       "content": {
-        "ar": "الخزي: إنك تقول أنا إنسان سيء ومقرف ومستحيل أتصلح. ده إحساس مدمر بيجيب اكتئاب وبيخليك تغرق في الذنب أكتر. الشعور بالذنب الإيجابي: إنك تقول أنا إنسان كويس، بس عملت فعل سيء، ومحتاج أصلحه. ده الإحساس اللي الكتالوج بيشجعه، لأنه بيحركك لقدام. التوبة مش معناها إنك توعد ربنا إنك عمرك ما هتعمل الذنب ده تاني أبداً لأنك ممكن تضعف وتقع تاني. التوبة الحقيقية هي إنك كل ما تقع، تدوس زرار البداية من جديد فوراً وترجعله. لو وقعت 100 مرة، ارجع 101 مرة. الباب مابيقفلش غير بطلوع الروح.",
-        "en": "Shame: You say I'm a bad and disgusting person and I can never fix myself. This is a destructive feeling that brings depression and makes you sink deeper into sin. Positive Guilt: You say I'm a good person, but I did something wrong, and I need to fix it. This is the feeling the Catalog encourages, because it moves you forward. Repentance doesn't mean you promise the Creator you'll never commit this sin again ever because you might weaken and fall again. True repentance is that every time you fall, you press Reset immediately and return to Him. If you fall 100 times, return 101 times. The door doesn't close except when the soul departs."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "video-game-restart",
-      "title": {
-        "ar": "زرار إعادة التشغيل",
-        "en": "The Restart Button"
-      },
-      "description": {
-        "ar": "في لعبة الفيديو، لما تخسر، بتدوس على زرار البداية من جديد وتبدأ من جديد بدون ما تحس بخزي.",
-        "en": "In a video game, when you lose, you press Restart and start again without feeling shame."
-      },
-      "example": {
-        "ar": "كذلك التوبة: كل ما تقع في ذنب، بتدوس على زرار التوبة وتبدأ من جديد، بس المرة دي أذكى وأقوى.",
-        "en": "Similarly with repentance: every time you fall into sin, you press the repentance button and start again, but this time smarter and stronger."
+        "arabic": "الشعور بالذنب بيقول: 'عملت حاجة غلط وعايز أصلحها.' ده ممكن يساعدنا نكبر. أما العار فبيقول: 'أنا وحش ومفيش حاجة هتتغير.' ده بيخلينا نستخبى ونغرق. ربنا بيدعونا للأول وبياخدنا بلطف بعيد عن التاني. إنت شخص كويس غلط.",
+        "english": "Guilt says: 'I did something wrong, and I want to put it right.' That can help us grow. Shame says: 'I am a bad person and nothing will change.' That makes us hide and sink. Allah invites us to the first, and gently draws us away from the second. You are a good person who made a mistake.",
+        "ur": "ندامت کہتی ہے: 'مجھ سے کچھ غلط ہوا، اور مجھے اسے ٹھیک کرنا ہے۔' یہ ہمیں بڑھنے میں مدد دے سکتی ہے۔ شرمندگی کہتی ہے: 'میں برا انسان ہوں اور کچھ نہیں بدلے گا۔' یہ ہمیں چھپنے اور ڈوبنے پر مجبور کرتی ہے۔ اللہ ہمیں پہلی کی طرف بلاتا ہے اور نرمی سے دوسری سے دور کرتا ہے۔ آپ ایک اچھے انسان ہیں جس سے غلطی ہو گئی۔",
+        "fr": "La culpabilité dit : « J'ai fait quelque chose de mal, et je veux réparer. » Cela peut nous aider à grandir. La honte dit : « Je suis une mauvaise personne et rien ne changera. » Cela nous fait nous cacher et nous enfoncer. Allah nous invite vers la première, et nous éloigne doucement de la seconde. Tu es une bonne personne qui a fait une erreur.",
+        "es": "La culpa dice: «Hice algo mal y quiero repararlo». Eso puede ayudarnos a crecer. La vergüenza dice: «Soy una mala persona y nada va a cambiar». Eso nos hace escondernos y hundirnos. Allah nos invita a la primera y nos aparta con suavidad de la segunda. Eres una buena persona que cometió un error."
       }
     },
     {
-      "id": "diet-mistake",
+      "id": "come-back",
       "title": {
-        "ar": "الدايت والشيكولاتة",
-        "en": "The Diet and the Chocolate"
+        "arabic": "ارجع تاني",
+        "english": "Come Back Again",
+        "ur": "پھر لوٹ آئیں",
+        "fr": "Reviens encore",
+        "es": "Vuelve otra vez"
       },
-      "description": {
-        "ar": "واحد على دايت أكل حتة شيكولاتة، فقال الدايت باظ وأكل التورتة كلها.",
-        "en": "Someone on a diet ate a piece of chocolate, so they said the diet is ruined and ate the whole cake."
-      },
-      "example": {
-        "ar": "الشيطان بيعمل معاك كدة: يخليك تعمل ذنب صغير، بعدين يقولك أنت فاشل فتعمل ذنوب أكبر.",
-        "en": "The devil does this to you: he makes you commit a small sin, then tells you you're a failure so you commit bigger sins."
-      }
-    },
-    {
-      "id": "shower-after-mud",
-      "title": {
-        "ar": "الاستحمام بعد الطين",
-        "en": "Showering After Mud"
-      },
-      "description": {
-        "ar": "لما تتسخ من الطين، بتستحمي عشان تنضف، ماتقول سيب الاستحمام لحد ما أبقى نظيف.",
-        "en": "When you get dirty with mud, you shower to clean up, you don't say I'll skip showering until I'm clean."
-      },
-      "example": {
-        "ar": "كذلك الصلاة: هي الدش اللي بتغسل بيه الطين اللي نزل عليك من الذنب.",
-        "en": "Similarly prayer: it's the shower that washes away the mud that fell on you from sin."
+      "content": {
+        "arabic": "التوبة مش إنك تعد إنك عمرك ما هتزلّ تاني. هي إنك ترجع كل مرة، بكلام صادق، وبخطوة صغيرة تصلّح بيها لو حد اتأذى. متبطلش تصلي عشان حاسس بالخجل. الصلاة جزء من الرجوع. لو وقعت كتير، ارجع كتير. ولو الخجل تقيل قوي، اتكلم مع حد تثق فيه.",
+        "english": "Repentance does not mean promising you will never slip again. It means turning back each time, with honest words, and a small step to put it right if someone was hurt. Do not stop praying because you feel ashamed. Prayer is part of coming back. If you fall many times, come back many times. If shame feels very heavy, please talk to someone you trust.",
+        "ur": "توبہ کا مطلب یہ وعدہ نہیں کہ آپ کبھی دوبارہ نہیں پھسلیں گے۔ اس کا مطلب ہے ہر بار لوٹ آنا، سچے الفاظ کے ساتھ، اور اگر کسی کو تکلیف پہنچی ہو تو اسے ٹھیک کرنے کے لیے ایک چھوٹے قدم کے ساتھ۔ شرمندگی کی وجہ سے نماز نہ چھوڑیں۔ نماز لوٹنے کا حصہ ہے۔ اگر آپ کئی بار گریں تو کئی بار لوٹ آئیں۔ اگر شرمندگی بہت بھاری ہو تو کسی بھروسے مند شخص سے بات کریں۔",
+        "fr": "Le repentir ne veut pas dire promettre de ne plus jamais trébucher. Il veut dire revenir chaque fois, avec des mots sincères, et un petit pas pour réparer si quelqu'un a été blessé. N'arrête pas de prier parce que tu as honte. La prière fait partie du retour. Si tu tombes plusieurs fois, reviens plusieurs fois. Si la honte pèse très lourd, parles-en à une personne de confiance.",
+        "es": "El arrepentimiento no significa prometer que nunca volverás a tropezar. Significa volver cada vez, con palabras sinceras, y con un pequeño paso para reparar si alguien salió herido. No dejes de rezar por sentir vergüenza. La oración es parte de volver. Si caes muchas veces, vuelve muchas veces. Si la vergüenza pesa mucho, habla con alguien de confianza."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "ar": "الذنب جزء من التصميم البشري - الخالق عارف إنك هتغلط",
-      "en": "Sin is part of human design - the Creator knows you will make mistakes"
+      "arabic": "كلنا بنغلط، وأحسننا اللي بيرجع",
+      "english": "Everyone makes mistakes, and those who return are the best",
+      "ur": "ہر کوئی غلطی کرتا ہے، اور لوٹنے والے سب سے بہتر ہیں",
+      "fr": "Tout le monde fait des erreurs, et ceux qui reviennent sont les meilleurs",
+      "es": "Todos nos equivocamos, y los mejores son quienes vuelven"
     },
     {
-      "ar": "أكبر انتصار للشيطان مش الذنب نفسه، بل الخزي والاستسلام بعده",
-      "en": "The devil's greatest victory is not the sin itself, but the shame and surrender after it"
+      "arabic": "متيأسش، رحمة ربنا واسعة",
+      "english": "Do not despair, Allah's mercy is wide",
+      "ur": "مایوس نہ ہوں، اللہ کی رحمت وسیع ہے",
+      "fr": "Ne désespère pas, la miséricorde d'Allah est vaste",
+      "es": "No desesperes, la misericordia de Allah es amplia"
     },
     {
-      "ar": "الفرق بين الخزي المدمر والذنب البنّاء: الخزي يقول أنت سيء، الذنب يقول فعلك سيء",
-      "en": "The difference between destructive shame and constructive guilt: shame says you're bad, guilt says your action was bad"
-    },
-    {
-      "ar": "التوبة الحقيقية ليست وعد بعدم الذنب، بل رجوع فوري كل مرة تقع",
-      "en": "True repentance is not a promise never to sin, but an immediate return every time you fall"
-    },
-    {
-      "ar": "الصلاة ليست مكافأة للطاهرين، بل دش تطهير للمذنبين",
-      "en": "Prayer is not a reward for the pure, but a purifying shower for sinners"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "immediate-action",
-      "title": {
-        "ar": "الأكشن الفوري",
-        "en": "Immediate Action"
-      },
-      "action": {
-        "ar": "كل ما تقع في ذنب، اعمل حسنة فورية: صلاة، صدقة، قراءة قرآن، استغفار. ربط الوقعة بحسنة فورية بيكسر دائرة الخزي.",
-        "en": "Every time you fall into sin, do an immediate good deed: prayer, charity, read Quran, seek forgiveness. Linking the fall to an immediate good deed breaks the cycle of shame."
-      },
-      "benefit": {
-        "ar": "تحويل الذنب من دائرة مغلقة إلى حلقة مفتوحة نحو التحسن",
-        "en": "Transform sin from a closed cycle into an open loop toward improvement"
-      }
-    },
-    {
-      "id": "identify-pattern",
-      "title": {
-        "ar": "تحديد النمط المتكرر",
-        "en": "Identify the Recurring Pattern"
-      },
-      "action": {
-        "ar": "اختار أكتر ذنب بتكرره (عصبية، نظرة حرام، نميمة، تضييع وقت) وربط معاه حسنة محددة تعملها فوراً كل مرة.",
-        "en": "Choose the sin you repeat most (anger, forbidden glance, gossip, wasting time) and link it to a specific good deed you do immediately every time."
-      },
-      "benefit": {
-        "ar": "تحويل الذنب المتكرر إلى فرصة للحسنات المتكررة",
-        "en": "Transform repeated sin into an opportunity for repeated good deeds"
-      }
-    },
-    {
-      "id": "reset-mindset",
-      "title": {
-        "ar": "عقلية البداية من جديد",
-        "en": "The Reset Mindset"
-      },
-      "action": {
-        "ar": "كل مرة تقع، قول لنفسك: أنا إنسان كويس عملت فعل سيء، وأنا بدوس على زرار البداية من جديد دلوقتي. ماتقول أنا فاشل ومستحيل أتصلح.",
-        "en": "Every time you fall, tell yourself: I'm a good person who did something wrong, and I'm pressing Reset now. Don't say I'm a failure and can never fix myself."
-      },
-      "benefit": {
-        "ar": "الحفاظ على الثقة بالنفس والقدرة على المحاولة مرة أخرى",
-        "en": "Maintain self-confidence and the ability to try again"
-      }
+      "arabic": "الشعور بالذنب بيساعد على النمو، والعار لأ",
+      "english": "Guilt helps us grow, shame does not",
+      "ur": "ندامت بڑھنے میں مدد دیتی ہے، شرمندگی نہیں",
+      "fr": "La culpabilité aide à grandir, la honte non",
+      "es": "La culpa ayuda a crecer, la vergüenza no"
     }
   ],
   "dailyAction": {
-    "ar": "⚡ تحدي اليوم (الروشتة العملية):\n\nالنهاردة عايزين ندوس على زرار الـ Reset ونكسر الإحساس بالخزي.\n\nالتحدي (قاعدة المسح الفوري):\n\nالكتالوج حط قاعدة سحرية بتقول: إن الحسنات يذهبن السيئات. النهاردة، اختار أكتر ذنب مكسوف منه وبيتكرر معاك (عصبية زيادة، نظرة حرام، نميمة، تضييع وقت). وبدل ما تقعد تجلد في نفسك وتكتئب، اعمل أكشن فوري يمسح أثره.\n\nعملت ذنب؟ قم اتوضى وصلي ركعتين في ساعتها.\nاتعصبت وقلت كلمة وحشة؟ طلع 10 جنيه صدقة فوراً.\nضيعت وقتك في حاجة تافهة؟ اقرأ صفحة قرآن واحدة.\n\nاربط كل وقعة بـ حسنة فورية. هتلاقي الشيطان هو اللي بييأس منك وبيقول: أنا كل ما بخليه يغلط، بيروح يعمل حسنة أكبر! مجهودي بيروح على الفاضي.\n\nاليقين إن ربنا بيفرح برجوعك، هيردلك روحك ويخليك تنام وأنت خفيف وجاهز لبداية جديدة.",
-    "en": "⚡ Today's Challenge (The Prescription):\n\nToday we want to press the Reset button and break the feeling of shame.\n\nThe Challenge (The Immediate Cleansing Rule):\n\nThe Catalog has a magical rule that says: Good deeds erase bad deeds. Today, choose the sin you're most ashamed of and that repeats with you (excessive anger, forbidden glance, gossip, wasting time). Instead of beating yourself up and getting depressed, take immediate action to erase its effect.\n\nCommitted a sin? Get up, perform ablution and pray two units immediately.\nGot angry and said something harsh? Give 10 pounds to charity immediately.\nWasted your time on something trivial? Read one page of the Quran.\n\nLink every fall to an immediate good deed. You'll find the devil is the one who gives up on you saying: Every time I make him fall, he goes and does a bigger good deed! My effort is wasted.\n\nThe certainty that the Creator rejoices in your return will restore your soul and let you sleep light and ready for a fresh start."
+    "arabic": "النهاردة لو في حاجة على قلبك، قول لربنا آسف بكلامك. سمّيها ببساطة، وقول إنك آسف، واطلب مساعدة تكون أحسن. وبعدين اعمل حاجة طيبة صغيرة، زي رسالة لطيفة أو كباية ميّة لحد أو دقيقتين هدوء. ولو حد اتأذى، اعتذر له كمان. وبعدين اسيبها وكمّل بلطف.",
+    "english": "Today, if something is on your heart, say sorry to Allah in your own words. Name it simply, say you are sorry, and ask for help to do better. Then do one small good thing, such as a kind message, a glass of water for someone, or two quiet minutes. If someone was hurt, say sorry to them too. Then let it go and move on gently.",
+    "ur": "آج اگر دل پر کوئی بات ہو تو اپنے الفاظ میں اللہ سے معافی مانگیں۔ اسے سادگی سے بیان کریں، کہیں کہ آپ شرمندہ ہیں، اور بہتر ہونے کے لیے مدد مانگیں۔ پھر ایک چھوٹا سا اچھا کام کریں، جیسے کوئی نرم پیغام، کسی کو پانی کا گلاس، یا دو منٹ کی خاموشی۔ اگر کسی کو تکلیف پہنچی ہو تو ان سے بھی معذرت کریں۔ پھر اسے چھوڑ دیں اور نرمی سے آگے بڑھیں۔",
+    "fr": "Aujourd'hui, si quelque chose pèse sur ton cœur, dis pardon à Allah avec tes propres mots. Nomme-le simplement, dis que tu regrettes, et demande de l'aide pour faire mieux. Puis fais une petite bonne action, comme un message gentil, un verre d'eau pour quelqu'un, ou deux minutes de calme. Si quelqu'un a été blessé, présente-lui aussi tes excuses. Puis laisse aller et avance doucement.",
+    "es": "Hoy, si algo te pesa en el corazón, pide perdón a Allah con tus propias palabras. Nómbralo con sencillez, di que lo sientes y pide ayuda para hacerlo mejor. Luego haz una pequeña cosa buena, como un mensaje amable, un vaso de agua para alguien o dos minutos de calma. Si alguien salió herido, pídele perdón también. Luego suéltalo y sigue con suavidad."
   },
   "conclusion": {
-    "ar": "الخلاصة: التوبة هي زرار الرجوع بتاع حياتك. هي اللي بتطهر الأخطاء اللي دخلت النظام أول بأول. ماتخليش كسوفك من ذنبك يمنعك من الصلاة، لأن الصلاة هي الدش اللي بتغسل بيه الطين اللي نزل عليك من الذنب. هتبطل تستحمى عشان هدومك متطينة؟!\n\nموعدنا بكره مع الدافع الأكبر والمكافأة النهائية.. اليوم التاسع والعشرون: الجنة (أمل الوصول ومعنى الحياة).",
-    "en": "Conclusion: Repentance is the Undo button of your life. It's what purifies the errors that entered the system right away. Don't let your shame about your sin prevent you from praying, because prayer is the shower that washes away the mud that fell on you from sin. Will you stop showering because your clothes are muddy?!\n\nOur meeting tomorrow is with the greatest motivation and the ultimate reward... Day Twenty-Nine: Paradise (The Hope of Arrival and the Meaning of Life)."
+    "arabic": "الباب مفتوح النهاردة، وهيفضل مفتوح بكرة. ارجع قد ما تحتاج.",
+    "english": "The door is open today, and it will be open tomorrow. Come back as many times as you need.",
+    "ur": "دروازہ آج کھلا ہے، اور کل بھی کھلا رہے گا۔ جتنی بار ضرورت ہو لوٹ آئیں۔",
+    "fr": "La porte est ouverte aujourd'hui, et elle le sera demain. Reviens autant de fois que nécessaire.",
+    "es": "La puerta está abierta hoy, y lo estará mañana. Vuelve cuantas veces necesites."
   },
   "prevEntry": "day-27-trials-tribulations",
   "nextEntry": "day-29-paradise"
