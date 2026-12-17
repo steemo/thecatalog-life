@@ -6,77 +6,134 @@
   "illustration": "welcome",
   "title": {
     "arabic": "اتفضل.. مفيش استعجال",
-    "english": "Come In. There Is No Rush."
+    "english": "Come In. There Is No Rush.",
+    "ur": "تشریف لائیے، کوئی جلدی نہیں",
+    "fr": "Entre, rien ne presse.",
+    "es": "Pasa. No hay prisa."
   },
   "subtitle": {
     "arabic": "٣٠ يوم، خطوة صغيرة كل يوم، وأنت اللي بتحدد السرعة",
-    "english": "30 days, one small step a day, and you set the pace"
+    "english": "30 days, one small step a day, and you set the pace",
+    "ur": "30 دن، روزانہ ایک چھوٹا قدم، اور رفتار آپ خود طے کرتے ہیں",
+    "fr": "30 jours, un petit pas par jour, et c'est toi qui choisis le rythme",
+    "es": "30 días, un pequeño paso cada día, y tú marcas el ritmo"
   },
   "metadata": {
     "day": 0,
     "type": "teaser",
     "readTime": 2,
     "tags": [
-      { "arabic": "مقدمة", "english": "introduction" },
-      { "arabic": "دعوة", "english": "invitation" },
-      { "arabic": "بداية", "english": "beginning" }
+      {
+        "arabic": "مقدمة",
+        "english": "introduction",
+        "ur": "تعارف",
+        "fr": "introduction",
+        "es": "introducción"
+      },
+      {
+        "arabic": "دعوة",
+        "english": "invitation",
+        "ur": "دعوت",
+        "fr": "invitation",
+        "es": "invitación"
+      },
+      {
+        "arabic": "بداية",
+        "english": "beginning",
+        "ur": "آغاز",
+        "fr": "début",
+        "es": "comienzo"
+      }
     ]
   },
   "hook": {
     "arabic": "فكّر في حد صنعك بعناية كبيرة، وبيحبك. تفتكر كان عايزك تعرف إيه؟",
-    "english": "Think of someone who made you with great care, and who loves you. What would they want you to know?"
+    "english": "Think of someone who made you with great care, and who loves you. What would they want you to know?",
+    "ur": "ایسے شخص کے بارے میں سوچیں جس نے آپ کو بڑی توجہ سے بنایا اور جو آپ سے محبت کرتا ہے۔ وہ آپ کو کیا بتانا چاہے گا؟",
+    "fr": "Pense à quelqu'un qui t'a fait avec beaucoup de soin et qui t'aime. Qu'aimerait-il que tu saches ?",
+    "es": "Piensa en alguien que te hizo con mucho cuidado y que te quiere. ¿Qué le gustaría que supieras?"
   },
   "mainConcept": {
     "arabic": "دي رحلة ٣٠ يوم، خطوة صغيرة كل يوم. مش امتحان، ومفيش حد بيقيّمك. تقدر توقف، وتسأل أي سؤال، وتقول: 'لسه مش مقتنع'. الإيمان اللي بتختاره بنفسك بيفضل أطول من اللي بيتفرض عليك.",
-    "english": "This is a 30-day walk, one small step a day. It is not a test, and nobody is grading you. You can pause, ask anything, and say: 'I don't agree yet'. Faith you choose lasts longer than faith you are pushed into."
+    "english": "This is a 30-day walk, one small step a day. It is not a test, and nobody is grading you. You can pause, ask anything, and say: 'I don't agree yet'. Faith you choose lasts longer than faith you are pushed into.",
+    "ur": "یہ 30 دن کا سفر ہے، روزانہ ایک چھوٹا قدم۔ یہ امتحان نہیں ہے اور کوئی آپ کو نمبر نہیں دے رہا۔ آپ رک سکتے ہیں، کوئی بھی سوال پوچھ سکتے ہیں، اور کہہ سکتے ہیں: 'ابھی میں متفق نہیں ہوں۔' جو ایمان آپ خود چنتے ہیں وہ اس ایمان سے زیادہ دیر قائم رہتا ہے جو آپ پر تھوپا جائے۔",
+    "fr": "C'est une marche de 30 jours, un petit pas par jour. Ce n'est pas un examen et personne ne te note. Tu peux faire une pause, poser toutes les questions et dire : « Je ne suis pas encore d'accord ». Une foi que tu choisis dure plus longtemps qu'une foi qu'on t'impose.",
+    "es": "Este es un camino de 30 días, un pequeño paso cada día. No es un examen y nadie te está evaluando. Puedes hacer una pausa, preguntar lo que quieras y decir: «Todavía no estoy de acuerdo». La fe que eliges dura más que la fe que te imponen."
   },
   "sections": [
     {
       "id": "what-this-is",
       "title": {
         "arabic": "إيه هي الرحلة دي؟",
-        "english": "What Is This?"
+        "english": "What Is This?",
+        "ur": "یہ کیا ہے؟",
+        "fr": "Qu'est-ce que c'est ?",
+        "es": "¿Qué es esto?"
       },
       "content": {
         "arabic": "كل يوم قراءة قصيرة، حوالي ٥ دقايق. فكرة واحدة بسيطة، وحكاية، وحاجة صغيرة تجربها. من غير خطب طويلة، ومن غير كلام صعب.",
-        "english": "Every day is a short read, about five minutes. One simple idea, one story, and one tiny thing to try. No long sermons and no hard words."
+        "english": "Every day is a short read, about five minutes. One simple idea, one story, and one tiny thing to try. No long sermons and no hard words.",
+        "ur": "ہر دن ایک مختصر مطالعہ ہے، تقریباً پانچ منٹ کا۔ ایک سادہ خیال، ایک کہانی، اور آزمانے کے لیے ایک چھوٹی سی بات۔ نہ لمبے وعظ، نہ مشکل الفاظ۔",
+        "fr": "Chaque jour, une courte lecture d'environ cinq minutes. Une idée simple, une histoire et une toute petite chose à essayer. Pas de longs sermons, pas de mots difficiles.",
+        "es": "Cada día es una lectura corta, de unos cinco minutos. Una idea sencilla, una historia y algo pequeño para probar. Sin sermones largos ni palabras difíciles."
       }
     },
     {
       "id": "what-this-is-not",
       "title": {
         "arabic": "وإيه اللي مش هي؟",
-        "english": "What It Is Not"
+        "english": "What It Is Not",
+        "ur": "یہ کیا نہیں ہے",
+        "fr": "Ce que ce n'est pas",
+        "es": "Lo que no es"
       },
       "content": {
         "arabic": "مش قايمة قوانين، ومش هنا عشان تحس بالذنب. لو حاجة حسيتها تقيلة، وقّف، خد نفس، وارجع وقت ما تحب.",
-        "english": "It is not a list of rules, and it is not here to make you feel guilty. If something feels heavy, stop, take a breath, and come back whenever you like."
+        "english": "It is not a list of rules, and it is not here to make you feel guilty. If something feels heavy, stop, take a breath, and come back whenever you like.",
+        "ur": "یہ اصولوں کی فہرست نہیں ہے، اور اس کا مقصد آپ کو شرمندہ کرنا نہیں۔ اگر کوئی بات بھاری لگے تو رک جائیں، گہری سانس لیں، اور جب چاہیں واپس آ جائیں۔",
+        "fr": "Ce n'est pas une liste de règles et ce n'est pas là pour te faire culpabiliser. Si quelque chose te semble lourd, arrête-toi, respire, et reviens quand tu veux.",
+        "es": "No es una lista de reglas ni está aquí para hacerte sentir culpa. Si algo te resulta pesado, detente, respira y vuelve cuando quieras."
       }
     },
     {
       "id": "how-to-walk-it",
       "title": {
         "arabic": "نمشيها إزاي؟",
-        "english": "How to Walk It"
+        "english": "How to Walk It",
+        "ur": "اسے کیسے چلیں؟",
+        "fr": "Comment avancer ?",
+        "es": "¿Cómo recorrerlo?"
       },
       "content": {
         "arabic": "اقرأ يوم واحد. فكّر فيه شوية. اسأل عن اللي نفسك تفهمه. وبكرة خطوة صغيرة تانية. سواء عمرك ١٠ سنين أو ٩٠ سنة، الرحلة دي ليك.",
-        "english": "Read one day. Think about it for a while. Ask about whatever you wonder. Tomorrow is another small step. Whether you are ten years old or ninety, this is for you."
+        "english": "Read one day. Think about it for a while. Ask about whatever you wonder. Tomorrow is another small step. Whether you are ten years old or ninety, this is for you.",
+        "ur": "ایک دن پڑھیں۔ اس پر کچھ دیر سوچیں۔ جو جاننا چاہیں وہ پوچھیں۔ کل ایک اور چھوٹا قدم۔ آپ دس سال کے ہوں یا نوّے سال کے، یہ سفر آپ کے لیے ہے۔",
+        "fr": "Lis un jour. Prends le temps d'y penser. Pose tes questions. Demain, un autre petit pas. Que tu aies dix ans ou quatre-vingt-dix ans, ce parcours est pour toi.",
+        "es": "Lee un día. Piénsalo un rato. Pregunta lo que te intrigue. Mañana, otro pequeño paso. Tengas diez años o noventa, este camino es para ti."
       }
     }
   ],
   "keyTakeaways": [
     {
       "arabic": "أنت اتخلقت بعناية",
-      "english": "You were made with care"
+      "english": "You were made with care",
+      "ur": "آپ کو بڑی توجہ سے بنایا گیا ہے",
+      "fr": "Quelqu'un t'a fait avec soin",
+      "es": "Alguien te hizo con cuidado"
     },
     {
       "arabic": "مفيش امتحان، ومفيش استعجال",
-      "english": "There is no test and no rush"
+      "english": "There is no test and no rush",
+      "ur": "نہ امتحان ہے، نہ جلدی",
+      "fr": "Il n'y a ni examen ni urgence",
+      "es": "No hay examen ni prisa"
     },
     {
       "arabic": "الأسئلة مرحّب بيها دايماً",
-      "english": "Questions are always welcome"
+      "english": "Questions are always welcome",
+      "ur": "سوالات کا ہمیشہ خیرمقدم ہے",
+      "fr": "Les questions sont toujours bienvenues",
+      "es": "Las preguntas siempre son bienvenidas"
     }
   ],
   "practicalSteps": [
@@ -84,15 +141,24 @@
       "id": "first-step",
       "title": {
         "arabic": "خطوتك الأولى",
-        "english": "Your First Step"
+        "english": "Your First Step",
+        "ur": "آپ کا پہلا قدم",
+        "fr": "Ton premier pas",
+        "es": "Tu primer paso"
       },
       "action": {
         "arabic": "اقرأ اليوم الأول النهاردة. بس كده.",
-        "english": "Read Day 1 today. That is all."
+        "english": "Read Day 1 today. That is all.",
+        "ur": "آج پہلا دن پڑھ لیں۔ بس اتنا ہی۔",
+        "fr": "Lis le jour 1 aujourd'hui. C'est tout.",
+        "es": "Lee el día 1 hoy. Eso es todo."
       },
       "benefit": {
         "arabic": "خطوة صغيرة كفاية للبداية",
-        "english": "One small step is enough to begin"
+        "english": "One small step is enough to begin",
+        "ur": "شروع کرنے کے لیے ایک چھوٹا قدم کافی ہے",
+        "fr": "Un petit pas suffit pour commencer",
+        "es": "Un pequeño paso basta para empezar"
       }
     }
   ],

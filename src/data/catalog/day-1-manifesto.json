@@ -6,86 +6,149 @@
   "illustration": "seed",
   "title": {
     "arabic": "اتخلقت بقصد",
-    "english": "Someone Made You on Purpose"
+    "english": "Someone Made You on Purpose",
+    "ur": "آپ کو ایک مقصد کے ساتھ بنایا گیا",
+    "fr": "Quelqu'un t'a fait exprès",
+    "es": "Alguien te hizo a propósito"
   },
   "subtitle": {
     "arabic": "الإرشادات دي رعاية، مش قفص",
-    "english": "The guidance is care, not a cage"
+    "english": "The guidance is care, not a cage",
+    "ur": "یہ رہنمائی دیکھ بھال ہے، قید نہیں",
+    "fr": "Ces conseils sont du soin, pas une cage",
+    "es": "La guía es cuidado, no una jaula"
   },
   "metadata": {
     "day": 1,
     "type": "manifesto",
     "readTime": 5,
     "tags": [
-      { "arabic": "البداية", "english": "beginning" },
-      { "arabic": "الرحمة", "english": "mercy" },
-      { "arabic": "الأمان", "english": "safety" }
+      {
+        "arabic": "البداية",
+        "english": "beginning",
+        "ur": "آغاز",
+        "fr": "début",
+        "es": "comienzo"
+      },
+      {
+        "arabic": "الرحمة",
+        "english": "mercy",
+        "ur": "رحمت",
+        "fr": "miséricorde",
+        "es": "misericordia"
+      },
+      {
+        "arabic": "الأمان",
+        "english": "safety",
+        "ur": "امان",
+        "fr": "sécurité",
+        "es": "seguridad"
+      }
     ]
   },
   "hook": {
     "arabic": "بستاني زرع بذرة صغيرة، وساب جنبها ورقة صغيرة مكتوب فيها: 'أنا خلقتك عشان تكبر. أنت بتحب الشمس والمية ومساحة تتنفس فيها.' الورقة دي مش عشان يتحكم في البذرة، هو سابها عشان بيحبها وعايزها تكبر كويس.",
-    "english": "A gardener plants a tiny seed. Next to it he leaves a little note: 'I made you to grow. You like sunshine, water, and room to breathe.' The note is not there to control the seed. He leaves it because he loves it and wants it to grow well."
+    "english": "A gardener plants a tiny seed. Next to it he leaves a little note: 'I made you to grow. You like sunshine, water, and room to breathe.' The note is not there to control the seed. He leaves it because he loves it and wants it to grow well.",
+    "ur": "ایک باغبان ایک چھوٹا سا بیج بوتا ہے۔ اس کے پاس وہ ایک چھوٹا سا پرچہ چھوڑ دیتا ہے: 'میں نے تمہیں اس لیے بنایا کہ تم بڑھو۔ تمہیں دھوپ، پانی اور سانس لینے کی جگہ پسند ہے۔' یہ پرچہ بیج کو قابو کرنے کے لیے نہیں ہے۔ وہ اسے اس لیے چھوڑتا ہے کہ وہ اس سے محبت کرتا ہے اور چاہتا ہے کہ وہ اچھی طرح بڑھے۔",
+    "fr": "Un jardinier plante une minuscule graine. À côté, il laisse un petit mot : « Je t'ai fait pour que tu grandisses. Tu aimes le soleil, l'eau et de la place pour respirer. » Le mot n'est pas là pour contrôler la graine. Il le laisse parce qu'il l'aime et veut qu'elle grandisse bien.",
+    "es": "Un jardinero planta una semilla diminuta. Junto a ella deja una pequeña nota: «Te hice para que crezcas. Te gustan el sol, el agua y espacio para respirar». La nota no está ahí para controlar la semilla. La deja porque la quiere y desea que crezca bien."
   },
   "mainConcept": {
     "arabic": "أنت البذرة. والإرشادات اللي بعتها ربنا، القرآن والصلاة والمسموح والممنوع، هي الورقة دي. رعاية من اللي بيعرفك أكتر من أي حد.",
-    "english": "You are the seed. The guidance Allah sent, the Quran, prayer, and the do's and don'ts, is that note. It is care from the One who knows you best."
+    "english": "You are the seed. The guidance Allah sent, the Quran, prayer, and the do's and don'ts, is that note. It is care from the One who knows you best.",
+    "ur": "آپ وہ بیج ہیں۔ اللہ نے جو رہنمائی بھیجی، قرآن، نماز، جائز اور ناجائز، وہی وہ پرچہ ہے۔ یہ اس ذات کی دیکھ بھال ہے جو آپ کو سب سے بہتر جانتی ہے۔",
+    "fr": "Tu es la graine. Les conseils qu'Allah a envoyés, le Coran, la prière, ce qui est permis et ce qui est interdit, sont ce petit mot. C'est le soin de Celui qui te connaît mieux que quiconque.",
+    "es": "Tú eres la semilla. La guía que Allah envió, el Corán, la oración, lo permitido y lo prohibido, es esa nota. Es el cuidado de Quien mejor te conoce."
   },
   "sections": [
     {
       "id": "made-on-purpose",
       "title": {
         "arabic": "أنت هنا لسبب",
-        "english": "You Are Here for a Reason"
+        "english": "You Are Here for a Reason",
+        "ur": "آپ کسی وجہ سے یہاں ہیں",
+        "fr": "Tu es là pour une raison",
+        "es": "Estás aquí por una razón"
       },
       "content": {
         "arabic": "مفيش حاجة فيك جت بالصدفة. قلبك وعقلك وأسئلتك ومشاعرك، كلها اتخلقت بعناية. أنت هنا لأن ربنا أراد وجودك.",
-        "english": "Nothing about you is random. Your heart, your mind, your questions and your feelings were all made with care. You are here because Allah wanted you here."
+        "english": "Nothing about you is random. Your heart, your mind, your questions and your feelings were all made with care. You are here because Allah wanted you here.",
+        "ur": "آپ میں کچھ بھی اتفاق سے نہیں ہے۔ آپ کا دل، آپ کا ذہن، آپ کے سوالات اور آپ کے جذبات، سب کو بڑی توجہ سے بنایا گیا ہے۔ آپ یہاں اس لیے ہیں کہ اللہ نے چاہا کہ آپ یہاں ہوں۔",
+        "fr": "Rien en toi n'est le fruit du hasard. Ton cœur, ton esprit, tes questions et tes sentiments ont tous été faits avec soin. Tu es ici parce qu'Allah a voulu que tu sois là.",
+        "es": "Nada en ti es casualidad. Tu corazón, tu mente, tus preguntas y tus sentimientos fueron hechos con cuidado. Estás aquí porque Allah quiso que estuvieras."
       }
     },
     {
       "id": "when-faith-felt-heavy",
       "title": {
         "arabic": "لما الدين كان تقيل",
-        "english": "When Faith Felt Heavy"
+        "english": "When Faith Felt Heavy",
+        "ur": "جب ایمان بوجھ لگتا تھا",
+        "fr": "Quand la foi semblait lourde",
+        "es": "Cuando la fe se sentía pesada"
       },
       "content": {
         "arabic": "يمكن الدين كان بالنسبة لك تقيل أو مخيف. أحياناً الناس بتسلّمه لنا بالخوف بدل الحب. بس ده مش الحكاية كلها. تقريباً كل سورة في القرآن بتبدأ بـ 'الرحمن الرحيم': الأكثر لطفاً، والأكثر رحمة.",
-        "english": "Maybe religion felt heavy or scary to you. Sometimes people hand it over with fear instead of love. That is not the whole story. Nearly every chapter of the Quran opens with 'Ar-Rahman, Ar-Raheem': the Most Kind, the Most Merciful."
+        "english": "Maybe religion felt heavy or scary to you. Sometimes people hand it over with fear instead of love. That is not the whole story. Nearly every chapter of the Quran opens with 'Ar-Rahman, Ar-Raheem': the Most Kind, the Most Merciful.",
+        "ur": "شاید دین آپ کو بھاری یا ڈراؤنا لگا ہو۔ کبھی کبھی لوگ اسے محبت کے بجائے خوف کے ساتھ آگے پہنچاتے ہیں۔ مگر یہ پوری کہانی نہیں ہے۔ قرآن کی تقریباً ہر سورت 'الرحمٰن الرحیم' سے شروع ہوتی ہے: نہایت مہربان، بے حد رحم کرنے والا۔",
+        "fr": "Peut-être que la religion t'a semblé lourde ou effrayante. Parfois, on la transmet avec de la peur au lieu de l'amour. Ce n'est pas toute l'histoire. Presque chaque sourate du Coran commence par « Ar-Rahman, Ar-Rahim » : le Tout Miséricordieux, le Très Miséricordieux.",
+        "es": "Quizá la religión te pareció pesada o te dio miedo. A veces se transmite con miedo en lugar de con amor. Esa no es toda la historia. Casi todos los capítulos del Corán comienzan con «Ar-Rahman, Ar-Rahim»: el Compasivo, el Misericordioso."
       }
     },
     {
       "id": "our-promise",
       "title": {
         "arabic": "وعدنا ليك",
-        "english": "Our Promise"
+        "english": "Our Promise",
+        "ur": "ہمارا وعدہ",
+        "fr": "Notre promesse",
+        "es": "Nuestra promesa"
       },
       "content": {
         "arabic": "الأسئلة هنا مرحّب بيها. والشك مسموح. وأنت اللي بتحدد السرعة.",
-        "english": "Questions are welcome here. Doubt is allowed. You set the speed."
+        "english": "Questions are welcome here. Doubt is allowed. You set the speed.",
+        "ur": "یہاں سوالات کا خیرمقدم ہے۔ شک کی اجازت ہے۔ رفتار آپ خود طے کرتے ہیں۔",
+        "fr": "Les questions sont les bienvenues ici. Le doute est permis. Tu choisis le rythme.",
+        "es": "Aquí las preguntas son bienvenidas. Dudar está permitido. Tú marcas el ritmo."
       }
     }
   ],
   "keyTakeaways": [
     {
       "arabic": "أنت اتخلقت بقصد",
-      "english": "You were made on purpose"
+      "english": "You were made on purpose",
+      "ur": "آپ کو ایک مقصد کے ساتھ بنایا گیا",
+      "fr": "Quelqu'un t'a fait exprès",
+      "es": "Alguien te hizo a propósito"
     },
     {
       "arabic": "الإرشادات رعاية، مش قفص",
-      "english": "The guidance is care, not a cage"
+      "english": "The guidance is care, not a cage",
+      "ur": "رہنمائی دیکھ بھال ہے، قید نہیں",
+      "fr": "Ces conseils sont du soin, pas une cage",
+      "es": "La guía es cuidado, no una jaula"
     },
     {
       "arabic": "تقدر تمشي بالسرعة اللي تناسبك",
-      "english": "You can walk at your own pace"
+      "english": "You can walk at your own pace",
+      "ur": "آپ اپنی رفتار سے چل سکتے ہیں",
+      "fr": "Tu peux avancer à ton rythme",
+      "es": "Puedes avanzar a tu propio ritmo"
     }
   ],
   "dailyAction": {
     "arabic": "النهاردة قبل ما تنام، خد دقيقة واحدة. غمّض عينك وقول بكلامك الخاص: 'يا رب، أنا هنا. وريني.' مش محتاج كلمات مخصوصة. هو بيسمعك.",
-    "english": "Today before you sleep, take one minute. Close your eyes and say, in your own words: 'Allah, I am here. Show me.' You do not need special words. He hears you."
+    "english": "Today before you sleep, take one minute. Close your eyes and say, in your own words: 'Allah, I am here. Show me.' You do not need special words. He hears you.",
+    "ur": "آج سونے سے پہلے ایک منٹ نکالیں۔ آنکھیں بند کریں اور اپنے الفاظ میں کہیں: 'اے اللہ، میں یہاں ہوں۔ مجھے راستہ دکھا۔' آپ کو کوئی خاص الفاظ نہیں چاہییں۔ وہ آپ کو سنتا ہے۔",
+    "fr": "Aujourd'hui, avant de dormir, prends une minute. Ferme les yeux et dis, avec tes propres mots : « Allah, je suis là. Montre-moi. » Tu n'as pas besoin de mots spéciaux. Il t'entend.",
+    "es": "Hoy, antes de dormir, tómate un minuto. Cierra los ojos y di, con tus propias palabras: «Allah, aquí estoy. Muéstrame». No necesitas palabras especiales. Él te escucha."
   },
   "conclusion": {
     "arabic": "أنت ماتخلقتش بالصدفة، وأنت مش ماشي لوحدك. بكرة نخطو الخطوة الصغيرة اللي بعدها.",
-    "english": "You were not made by accident, and you are not walking alone. Tomorrow we take the next small step."
+    "english": "You were not made by accident, and you are not walking alone. Tomorrow we take the next small step.",
+    "ur": "آپ اتفاق سے نہیں بنے، اور آپ اکیلے نہیں چل رہے۔ کل ہم اگلا چھوٹا قدم اٹھائیں گے۔",
+    "fr": "Tu n'es pas là par accident, et tu n'es pas seul sur ce chemin. Demain, nous ferons le petit pas suivant.",
+    "es": "No estás aquí por accidente, y no estás a solas en este camino. Mañana daremos el siguiente pequeño paso."
   },
   "prevEntry": "teaser",
   "nextEntry": "day-2-hardware-software"

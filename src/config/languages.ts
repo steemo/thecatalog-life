@@ -42,7 +42,7 @@ export const LANGUAGES: Record<LanguageCode, LanguageConfig> = {
     nativeName: 'اردو',
     flag: '🇵🇰',
     direction: 'rtl',
-    available: false, // Paused temporarily
+    available: true,
   },
   fr: {
     code: 'fr',
@@ -50,7 +50,7 @@ export const LANGUAGES: Record<LanguageCode, LanguageConfig> = {
     nativeName: 'Français',
     flag: '🇫🇷',
     direction: 'ltr',
-    available: false, // Coming soon
+    available: true,
   },
   es: {
     code: 'es',
@@ -58,7 +58,7 @@ export const LANGUAGES: Record<LanguageCode, LanguageConfig> = {
     nativeName: 'Español',
     flag: '🇪🇸',
     direction: 'ltr',
-    available: false, // Coming soon
+    available: true,
   },
 };
 

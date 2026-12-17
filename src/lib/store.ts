@@ -84,18 +84,10 @@ export const useText = (text: MultilingualText | LegacyText | any): string => {
   
   if (!text) return '';
   
-  // Check if it's the new multilingual format with short codes
-  if ('ar' in text || 'en' in text || 'ur' in text) {
-    const multiText = text as any;
-    // Return text in selected language, fallback to English if not available
-    return multiText[language] || multiText.en || multiText.ar || '';
-  }
-  
-  // Legacy format support (arabic/english)
-  if ('arabic' in text || 'english' in text) {
-    const legacyText = text as LegacyText;
-    return language === 'ar' ? legacyText.arabic : legacyText.english;
-  }
-  
-  return '';
+  // Entries may use short codes (ar/en/ur/fr/es), the legacy arabic/english keys,
+  // or a mix of both once extra languages are added to a legacy entry.
+  const t = text as Record<string, string | undefined>;
+  const primary = language === 'ar' ? t.ar || t.arabic : t[language];
+  // Fall back to English, then Arabic, when the selected language is missing.
+  return primary || t.en || t.english || t.ar || t.arabic || '';
 };

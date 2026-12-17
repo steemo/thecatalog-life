@@ -20,14 +20,10 @@ import GentleEntry from '@/features/catalog/GentleEntry';
 function BilingualContent({ text }: { text: BilingualText }) {
   const language = useAppStore((state) => state.language);
   
-  // Support both old format (arabic/english) and new format (ar/en/ur/fr/es)
-  if ('ar' in text || 'en' in text || 'ur' in text) {
-    const multiText = text as any;
-    return <>{multiText[language] || multiText.en || multiText.ar || ''}</>;
-  }
-  
-  // Fallback to old format
-  return <>{language === 'ar' ? (text as any).arabic : (text as any).english}</>;
+  // Supports short codes, the legacy arabic/english keys, or a mix of both.
+  const t = text as Record<string, string | undefined>;
+  const primary = language === 'ar' ? t.ar || t.arabic : t[language];
+  return <>{primary || t.en || t.english || t.ar || t.arabic || ''}</>;
 }
 
 function StandardCatalogEntryPage() {

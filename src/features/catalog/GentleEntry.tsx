@@ -43,27 +43,28 @@ function resolve(text: BilingualText | undefined, lang: Lang): string {
   return primary || t.en || t.english || t.ar || t.arabic || '';
 }
 
-/** Small UI labels for this layout (ar / en / ur; other languages fall back to English). */
+/** Small UI labels for this layout. */
+type Label = Record<'ar' | 'en' | 'ur' | 'fr' | 'es', string>;
 const LABELS = {
-  welcome: { ar: 'أهلاً بك', en: 'Welcome', ur: 'خوش آمدید' },
-  day: {
-    ar: (n: number) => `اليوم ${n} من ٣٠`,
-    en: (n: number) => `Day ${n} of 30`,
-    ur: (n: number) => `دن ${n} از 30`,
-  },
-  minutes: { ar: 'دقائق قراءة', en: 'min read', ur: 'منٹ کا مطالعہ' },
-  takeaways: { ar: 'خلّي في بالك', en: 'Keep in mind', ur: 'یاد رکھیں' },
-  firstStep: { ar: 'خطوتك الأولى', en: 'Your first step', ur: 'آپ کا پہلا قدم' },
-  oneMinute: { ar: 'جرّب النهاردة', en: 'Try this today', ur: 'آج آزمائیں' },
-  next: { ar: 'التالي', en: 'Next', ur: 'اگلا' },
-  previous: { ar: 'السابق', en: 'Previous', ur: 'پچھلا' },
-  startDay1: { ar: 'ابدأ اليوم الأول', en: 'Start Day 1', ur: 'پہلا دن شروع کریں' },
-  allDays: { ar: 'كل الأيام', en: 'All days', ur: 'تمام دن' },
-} as const;
+  welcome: { ar: 'أهلاً بك', en: 'Welcome', ur: 'خوش آمدید', fr: 'Bienvenue', es: 'Bienvenido' },
+  minutes: { ar: 'دقائق قراءة', en: 'min read', ur: 'منٹ کا مطالعہ', fr: 'min de lecture', es: 'min de lectura' },
+  takeaways: { ar: 'خلّي في بالك', en: 'Keep in mind', ur: 'یاد رکھیں', fr: 'À retenir', es: 'Para recordar' },
+  oneMinute: { ar: 'جرّب النهاردة', en: 'Try this today', ur: 'آج آزمائیں', fr: "À essayer aujourd'hui", es: 'Prueba esto hoy' },
+  next: { ar: 'التالي', en: 'Next', ur: 'اگلا', fr: 'Suivant', es: 'Siguiente' },
+  previous: { ar: 'السابق', en: 'Previous', ur: 'پچھلا', fr: 'Précédent', es: 'Anterior' },
+  startDay1: { ar: 'ابدأ اليوم الأول', en: 'Start Day 1', ur: 'پہلا دن شروع کریں', fr: 'Commencer le jour 1', es: 'Empezar el día 1' },
+  allDays: { ar: 'كل الأيام', en: 'All days', ur: 'تمام دن', fr: 'Tous les jours', es: 'Todos los días' },
+} satisfies Record<string, Label>;
 
-type SimpleLabel = { ar: string; en: string; ur: string };
-const pickLabel = (label: SimpleLabel, lang: Lang) =>
-  lang === 'ar' ? label.ar : lang === 'ur' ? label.ur : label.en;
+const DAY_LABEL: Record<Lang, (n: number) => string> = {
+  ar: (n) => `اليوم ${n} من ٣٠`,
+  en: (n) => `Day ${n} of 30`,
+  ur: (n) => `دن ${n} از 30`,
+  fr: (n) => `Jour ${n} sur 30`,
+  es: (n) => `Día ${n} de 30`,
+};
+
+const pickLabel = (label: Label, lang: Lang) => label[lang] || label.en;
 
 /** Fades a block in as it scrolls into view. Static for reduced-motion users. */
 function Reveal({ children, className = '' }: { children: ReactNode; className?: string }) {
@@ -117,9 +118,7 @@ export default function GentleEntry({ entry }: { entry: CatalogEntry }) {
   const bodyLeading = lang === 'ar' || lang === 'ur' ? 'leading-[2.1]' : 'leading-8';
 
   const dayChip =
-    entry.day === 0
-      ? pickLabel(LABELS.welcome, lang)
-      : (lang === 'ar' ? LABELS.day.ar : lang === 'ur' ? LABELS.day.ur : LABELS.day.en)(entry.day);
+    entry.day === 0 ? pickLabel(LABELS.welcome, lang) : DAY_LABEL[lang](entry.day);
 
   const ILLUSTRATIONS = {
     welcome: WelcomeIllustration,
@@ -182,7 +181,7 @@ export default function GentleEntry({ entry }: { entry: CatalogEntry }) {
         </div>
       </header>
 
-      <main className={`container mx-auto px-4 sm:px-6 max-w-2xl pb-16 space-y-8 ${bodyFont}`}>
+      <main className={`container mx-auto px-4 sm:px-6 max-w-2xl pb-28 space-y-8 ${bodyFont}`}>
         {/* Hook: the story or opening question */}
         <Reveal>
           <blockquote className="relative rounded-3xl bg-white dark:bg-slate-800 shadow-lg border border-amber-100 dark:border-slate-700 px-7 py-8 sm:px-10">
