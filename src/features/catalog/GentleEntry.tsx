@@ -30,6 +30,7 @@ import type { BilingualText, CatalogEntry } from '@/types/catalog';
 import WelcomeIllustration from './illustrations/WelcomeIllustration';
 import SeedIllustration from './illustrations/SeedIllustration';
 import RootsIllustration from './illustrations/RootsIllustration';
+import BranchIllustration from './illustrations/BranchIllustration';
 import MoonIllustration from './illustrations/MoonIllustration';
 
 type Lang = 'ar' | 'en' | 'ur' | 'fr' | 'es';
@@ -124,6 +125,7 @@ export default function GentleEntry({ entry }: { entry: CatalogEntry }) {
     welcome: WelcomeIllustration,
     seed: SeedIllustration,
     roots: RootsIllustration,
+    branch: BranchIllustration,
   } as const;
   const Illustration = ILLUSTRATIONS[entry.illustration ?? 'welcome'];
 
