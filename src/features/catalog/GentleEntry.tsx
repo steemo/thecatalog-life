@@ -33,6 +33,8 @@ import RootsIllustration from './illustrations/RootsIllustration';
 import BranchIllustration from './illustrations/BranchIllustration';
 import PillarsIllustration from './illustrations/PillarsIllustration';
 import KiteIllustration from './illustrations/KiteIllustration';
+import PathIllustration from './illustrations/PathIllustration';
+import BoatIllustration from './illustrations/BoatIllustration';
 import MoonIllustration from './illustrations/MoonIllustration';
 
 type Lang = 'ar' | 'en' | 'ur' | 'fr' | 'es';
@@ -130,6 +132,8 @@ export default function GentleEntry({ entry }: { entry: CatalogEntry }) {
     branch: BranchIllustration,
     pillars: PillarsIllustration,
     kite: KiteIllustration,
+    path: PathIllustration,
+    boat: BoatIllustration,
   } as const;
   const Illustration = ILLUSTRATIONS[entry.illustration ?? 'welcome'];
 

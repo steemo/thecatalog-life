@@ -2,231 +2,170 @@
   "id": "day-6-prophet-role-model",
   "slug": "day-6-prophet-role-model",
   "day": 6,
+  "theme": "gentle",
+  "illustration": "path",
   "title": {
-    "arabic": "ليه الرسول مش سوبرمان؟",
-    "english": "Why Isn't the Prophet Superman?"
+    "arabic": "ليه النبي واحد مننا؟",
+    "english": "Why Is the Prophet One of Us?",
+    "ur": "نبی کریم ﷺ ہم میں سے کیوں ہیں؟",
+    "fr": "Pourquoi le Prophète est-il l'un des nôtres ?",
+    "es": "¿Por qué el Profeta es uno de los nuestros?"
   },
   "subtitle": {
-    "arabic": "القدوة - العرض الحي للكتالوج",
-    "english": "The Role Model - Live Demo of the Catalog"
+    "arabic": "دليل مشي الطريق قبلنا بنفسه",
+    "english": "A guide who walked the road himself",
+    "ur": "ایک رہنما جو خود اس راستے پر چلا",
+    "fr": "Un guide qui a lui-même parcouru la route",
+    "es": "Un guía que recorrió el camino él mismo"
   },
   "metadata": {
     "day": 6,
     "type": "concept",
-    "readTime": 9,
+    "readTime": 6,
     "tags": [
-      { "arabic": "النبي", "english": "prophet" },
-      { "arabic": "القدوة", "english": "role-model" },
-      { "arabic": "السنة", "english": "sunnah" },
-      { "arabic": "الإنسان", "english": "human" },
-      { "arabic": "العملي", "english": "practical" },
-      { "arabic": "النموذج", "english": "demo" }
+      {
+        "arabic": "القدوة",
+        "english": "example",
+        "ur": "نمونہ",
+        "fr": "exemple",
+        "es": "ejemplo"
+      },
+      {
+        "arabic": "الصبر",
+        "english": "patience",
+        "ur": "صبر",
+        "fr": "patience",
+        "es": "paciencia"
+      },
+      {
+        "arabic": "الامتنان",
+        "english": "gratitude",
+        "ur": "شکر",
+        "fr": "gratitude",
+        "es": "gratitud"
+      }
     ]
   },
   "hook": {
-    "arabic": "تخيل إنك اشتريت برنامج معقد جداً للتصميم أو المونتاج. الشركة بعتتلك معاه 'ملف PDF' فيه 600 صفحة بيشرحلك الزراير بتعمل إيه. مهما كنت ذكي، هتتوه. بس لو الشركة بعتتلك مع الملف ده فيديو تعليمي أو خبير قعد جنبك يفتح البرنامج ويقولك: 'بص، أنا بستخدم الأداة دي كدة عشان أطلع النتيجة دي'.. ساعتها الموضوع بيتحول من 'نظري معقد' لـ 'تطبيق عملي' سهل التقليد.",
-    "english": "Imagine you bought a very complex design or editing software. The company sent you a 'PDF file' with 600 pages explaining what the buttons do. No matter how smart you are, you'll get lost. But if the company sent you with that file a video tutorial or an expert who sat next to you, opened the program and said: 'Look, I use this tool like this to get this result'... then the matter transforms from 'complex theory' to 'practical application' easy to imitate."
+    "arabic": "تخيل إنك بتتعلم الطبخ من وصفة مكتوبة طويلة. وبعدين تخيل حد واقف جنبك بيطبخ وبيقول: 'بص، أنا بعملها كده.' أنهي أسهل في المتابعة؟",
+    "english": "Imagine learning to cook from a long written recipe. Now imagine someone cooking beside you, saying: 'Watch, I do it like this.' Which one is easier to follow?",
+    "ur": "تصور کریں کہ آپ ایک لمبی تحریری ترکیب سے کھانا پکانا سیکھ رہے ہیں۔ اب تصور کریں کہ کوئی آپ کے ساتھ کھڑا پکا رہا ہے اور کہہ رہا ہے: 'دیکھو، میں اسے ایسے کرتا ہوں۔' کس کی پیروی آسان ہے؟",
+    "fr": "Imagine que tu apprends à cuisiner avec une longue recette écrite. Imagine maintenant quelqu'un qui cuisine à côté de toi et dit : « Regarde, je fais comme ça. » Laquelle est la plus facile à suivre ?",
+    "es": "Imagina que aprendes a cocinar con una receta larga escrita. Ahora imagina a alguien cocinando a tu lado que dice: «Mira, yo lo hago así». ¿Cuál es más fácil de seguir?"
   },
   "mainConcept": {
-    "arabic": "ولله المثل الأعلى.. القرآن هو 'الكتالوج المكتوب'. والنبي محمد ﷺ هو 'التطبيق العملي' أو العرض الحي للكتالوج ده.",
-    "english": "And to Allah belongs the highest example... The Quran is 'the written catalog'. And Prophet Muhammad ﷺ is 'the practical application' or the live demo of this catalog."
+    "arabic": "القرآن هو الهداية المكتوبة. والنبي محمد ﷺ هو الهداية وهي متطبقة: إنسان مشي الطريق قبلنا.",
+    "english": "The Quran is the written guidance. The Prophet Muhammad ﷺ is that guidance lived: a person who walked the road before us.",
+    "ur": "قرآن لکھی ہوئی رہنمائی ہے۔ حضرت محمد ﷺ وہی رہنمائی عمل میں ہیں: ایک انسان جو ہم سے پہلے اس راستے پر چلا۔",
+    "fr": "Le Coran est le guide écrit. Le Prophète Muhammad ﷺ est ce guide vécu : une personne qui a parcouru la route avant nous.",
+    "es": "El Corán es la guía escrita. El Profeta Muhammad ﷺ es esa guía vivida: una persona que recorrió el camino antes que nosotros."
   },
   "sections": [
     {
-      "id": "angel-argument",
+      "id": "why-not-angel",
       "title": {
-        "arabic": "حجة 'الملاك'",
-        "english": "The 'Angel' Argument"
+        "arabic": "ليه مش ملاك؟",
+        "english": "Why Not an Angel?",
+        "ur": "فرشتہ کیوں نہیں؟",
+        "fr": "Pourquoi pas un ange ?",
+        "es": "¿Por qué no un ángel?"
       },
       "content": {
-        "arabic": "في سؤال دايماً كان الكفار بيسألوه، وإحنا أحياناً بنسأله في سرنا: 'ليه ربنا مابعتش ملاك من السماء ينزل بالدين ويبقى دليل قاطع للناس كلها؟'\n\nلو المصمم كان بعت 'ملاك'، كان الإنسان هيقف يوم القيامة يقول حجة منطقية جداً:\n\n'يا رب، الملاك ده متبرمج على الطاعة، مابيجوعش، مابيتعبش، ماعندوش هرمونات، ماعندوش شهوة ولا غضب.. إزاي تطلب مني أنا (كإنسان من طين) أقلد كائن من نور؟ دي مقارنة مش عادلة!'\n\nعشان كدة، من قمة العدل والرحمة، إن الخالق يختار 'بشر' زيك بالظبط. عنده نفس الهاردوير بتاعك: بيجوع، بيعطش، بيمرض، بيتجرح في الحرب، بيزعل، وبيعيط لما ابنه بيموت.\n\nعشان لما تشوفه وهو بيمر بكل الضغوطات دي وقادر يطبق 'الكتالوج' ويفضل متزن، العقل الباطن بتاعك يقتنع ويقول: 'بما إن إنسان زيي قدر يعملها، يبقى أنا كمان أقدر.'",
-        "english": "There's a question the disbelievers always asked, and we sometimes ask it in secret: 'Why didn't Allah send an angel from heaven to bring the religion and be definitive proof for all people?'\n\nIf the Designer had sent an 'angel', humans would stand on Judgment Day and say a very logical argument:\n\n'O Lord, this angel is programmed for obedience, doesn't get hungry, doesn't get tired, has no hormones, has no desire or anger... how do You ask me (as a human from clay) to imitate a being of light? This is an unfair comparison!'\n\nThat's why, from the peak of justice and mercy, the Creator chooses a 'human' exactly like you. He has the same hardware as you: gets hungry, gets thirsty, gets sick, gets wounded in war, gets sad, and cries when his son dies.\n\nSo when you see him going through all these pressures and able to apply 'the catalog' and remain balanced, your subconscious is convinced and says: 'Since a human like me could do it, then I can too.'"
+        "arabic": "الملايكة مبتحسش بالجوع ولا التعب ولا الغضب ولا الحزن. لو كان ملاك هو القدوة، كنا نقول: سهل عليك، أنت مش زينا.\n\nربنا اختار إنسان بقلب إنسان. جاع، ومرض، وحزن، وبكى. يعني قدوته ممكنة لينا إحنا كمان.",
+        "english": "Angels do not feel hunger, tiredness, anger or grief. If an angel had been our example, we could say: it is easy for you, you are not like us.\n\nAllah chose a human being with a human heart. He got hungry. He got sick. He felt sad, and he cried. That means his example is possible for us too.",
+        "ur": "فرشتے بھوک، تھکن، غصہ یا غم محسوس نہیں کرتے۔ اگر فرشتہ ہماری مثال ہوتا تو ہم کہہ سکتے: آپ کے لیے آسان ہے، آپ ہم جیسے نہیں۔\n\nاللہ نے انسانی دل رکھنے والا ایک انسان چنا۔ انہیں بھوک لگی، وہ بیمار ہوئے، غمگین ہوئے اور روئے۔ یعنی ان کی مثال ہمارے لیے بھی ممکن ہے۔",
+        "fr": "Les anges ne ressentent ni la faim, ni la fatigue, ni la colère, ni le chagrin. Si un ange avait été notre modèle, nous aurions pu dire : c'est facile pour toi, tu n'es pas comme nous.\n\nAllah a choisi un être humain avec un cœur d'humain. Il a eu faim. Il est tombé malade. Il a été triste, et il a pleuré. Son exemple est donc possible pour nous aussi.",
+        "es": "Los ángeles no sienten hambre, cansancio, enojo ni dolor. Si un ángel hubiera sido nuestro ejemplo, podríamos decir: para ti es fácil, no eres como nosotros.\n\nAllah eligió a un ser humano con corazón humano. Tuvo hambre. Se enfermó. Sintió tristeza, y lloró. Por eso su ejemplo también es posible para nosotros."
       }
     },
     {
-      "id": "ultimate-role-model",
+      "id": "every-part-of-life",
       "title": {
-        "arabic": "نموذج قابل للتنفيذ",
-        "english": "Executable Role Model"
+        "arabic": "عاش كل مراحل الحياة",
+        "english": "Someone Who Lived Every Part of Life",
+        "ur": "جس نے زندگی کے ہر حصے کو جیا",
+        "fr": "Quelqu'un qui a vécu toutes les étapes de la vie",
+        "es": "Alguien que vivió todas las etapas de la vida"
       },
       "content": {
-        "arabic": "في علم النفس، فيه نظرية اسمها التعلم بالملاحظة. الإنسان كائن بيتعلم بالتقليد أكتر ما بيتعلم بالتلقين. إحنا محتاجين 'بطل' أو 'نموذج' نشوفه بعينينا عشان نصدق إن النجاح ممكن.\n\nالنبي ﷺ ماكانش مجرد راهب قاعد في صومعة بيصلي ليل نهار بعيد عن الناس. لو كان كدة، كان هيبقى قدوة للرهبان بس.\n\nبس هو كان:\n\n• شاب بيبدأ حياته: بيشتغل في التجارة وأمين فيها.\n\n• زوج وأب: بيهزر مع أهل بيته، وبيطبطب على بناته.\n\n• قائد أزمة: بيخطط، وبيعمل معاهدات، وبيقف في ظهر أصحابه في أصعب الأوقات.\n\n• إنسان بيتألم: فقد زوجته، وعمه، وأولاده، وطُرد من بلده، ومع ذلك فضل متفائل ومبتسم.\n\nهو عاش كل سيناريوهات الحياة اللي ممكن أي إنسان يمر بيها، عشان في أي موقف تقع فيه، تفتح 'سيرة النبي' تلاقي الحل متطبق عملي قدامك.",
-        "english": "In psychology, there's a theory called observational learning. Humans are creatures that learn by imitation more than by instruction. We need a 'hero' or 'model' we see with our eyes to believe that success is possible.\n\nThe Prophet ﷺ was not just a monk sitting in a monastery praying day and night away from people. If that were the case, he would only be a role model for monks.\n\nBut he was:\n\n• A young man starting his life: working in trade and trustworthy in it.\n\n• A husband and father: joking with his family, and comforting his daughters.\n\n• A crisis leader: planning, making treaties, and standing behind his companions in the hardest times.\n\n• A human in pain: lost his wife, his uncle, his children, and was expelled from his city, yet remained optimistic and smiling.\n\nHe lived all life scenarios that any human might go through, so in any situation you face, you open 'the Prophet's biography' and find the solution practically applied before you."
+        "arabic": "كان شاب شغّال معروف بأمانته. وزوج بيهزّر مع أهله. وأب بيطمّن بناته. وقائد ثابت في الأوقات الصعبة. وإنسان حزين فقد ناس بيحبهم وكمّل بصبر.\n\nأياً كان اللي بتمر بيه، فيه جزء من قصته مرّ بيه.",
+        "english": "He was a young worker known for his honesty. A husband who joked with his family. A father who comforted his daughters. A leader who stayed steady in hard times. And a person in grief, who lost people he loved and kept going with patience.\n\nWhatever you are facing, there is a part of his story that has been there.",
+        "ur": "وہ ایک نوجوان محنتی تھے جو اپنی دیانت کے لیے مشہور تھے۔ ایک شوہر جو گھر والوں سے ہنسی مذاق کرتے۔ ایک باپ جو اپنی بیٹیوں کو تسلی دیتے۔ ایک رہنما جو مشکل وقت میں ثابت قدم رہے۔ اور غم سے گزرنے والے انسان، جنہوں نے اپنے پیاروں کو کھویا اور صبر کے ساتھ آگے بڑھتے رہے۔\n\nآپ جس چیز کا بھی سامنا کر رہے ہیں، ان کی کہانی کا کوئی حصہ وہاں سے گزرا ہے۔",
+        "fr": "Il a été un jeune travailleur connu pour son honnêteté. Un époux qui plaisantait avec sa famille. Un père qui consolait ses filles. Un chef resté stable dans les moments difficiles. Et une personne en deuil, qui a perdu des êtres chers et a continué avec patience.\n\nQuoi que tu traverses, une partie de son histoire est passée par là.",
+        "es": "Fue un joven trabajador conocido por su honestidad. Un esposo que bromeaba con su familia. Un padre que consolaba a sus hijas. Un líder firme en los momentos difíciles. Y una persona en duelo, que perdió a seres queridos y siguió adelante con paciencia.\n\nSea lo que sea que estés viviendo, hay una parte de su historia que ya pasó por ahí."
       }
     },
     {
-      "id": "second-part-shahada",
+      "id": "seeing-believes",
       "title": {
-        "arabic": "'محمد رسول الله' - تكملة الشهادة",
-        "english": "'Muhammad is the Messenger of Allah' - Completing the Shahada"
+        "arabic": "لما نشوف بنصدّق",
+        "english": "Seeing Makes It Believable",
+        "ur": "دیکھنے سے یقین آتا ہے",
+        "fr": "Voir rend les choses crédibles",
+        "es": "Ver lo hace creíble"
       },
       "content": {
-        "arabic": "'محمد رسول الله' مش مجرد تكملة لـ 'لا إله إلا الله'.\n\nدي إعلان إن 'الكتالوج' ده مش مثالية خيالية مستحيلة التطبيق.\n\nده نظام حياة واقعي، جربه إنسان زينا، ونجح بيه في إنه يغير شكل العالم للأبد.",
-        "english": "'Muhammad is the Messenger of Allah' is not just a completion of 'There is no god but Allah'.\n\nIt's a declaration that 'the catalog' is not an imaginary idealism impossible to apply.\n\nIt's a realistic life system, tested by a human like us, and succeeded with it in changing the shape of the world forever."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "software-tutorial",
-      "title": {
-        "arabic": "الفيديو التعليمي",
-        "english": "Video Tutorial"
-      },
-      "description": {
-        "arabic": "تخيل إنك اشتريت برنامج معقد. ملف PDF فيه 600 صفحة هيتوهك. بس فيديو تعليمي أو خبير يورّيك عملي هيخلي الموضوع سهل.",
-        "english": "Imagine you bought complex software. A PDF file with 600 pages will confuse you. But a video tutorial or expert showing you practically will make it easy."
-      },
-      "example": {
-        "arabic": "القرآن هو 'الكتالوج المكتوب'. والنبي محمد ﷺ هو 'التطبيق العملي' أو العرض الحي للكتالوج ده.",
-        "english": "The Quran is 'the written catalog'. And Prophet Muhammad ﷺ is 'the practical application' or the live demo of this catalog."
+        "arabic": "بنتعلم أكتر بالمشاهدة. لما نشوف حد شبهنا عمل حاجة صعبة، بنبدأ نصدّق إننا نقدر إحنا كمان.",
+        "english": "We learn most by watching. When we see someone like us do something hard, we begin to believe we can too.",
+        "ur": "ہم سب سے زیادہ دیکھ کر سیکھتے ہیں۔ جب ہم اپنے جیسے کسی شخص کو کوئی مشکل کام کرتے دیکھتے ہیں تو ہمیں یقین آنے لگتا ہے کہ ہم بھی کر سکتے ہیں۔",
+        "fr": "Nous apprenons surtout en observant. Quand nous voyons quelqu'un comme nous réussir quelque chose de difficile, nous commençons à croire que nous le pouvons aussi.",
+        "es": "Aprendemos sobre todo observando. Cuando vemos a alguien como nosotros hacer algo difícil, empezamos a creer que nosotros también podemos."
       }
     },
     {
-      "id": "unfair-comparison",
+      "id": "completing-shahada",
       "title": {
-        "arabic": "المقارنة غير العادلة",
-        "english": "Unfair Comparison"
+        "arabic": "تكملة الشهادة",
+        "english": "Completing the Shahada",
+        "ur": "شہادت کی تکمیل",
+        "fr": "Compléter la Chahada",
+        "es": "Completar la Shahada"
       },
-      "description": {
-        "arabic": "لو ربنا بعت ملاك، كان الإنسان هيقول يوم القيامة: 'الملاك ده متبرمج على الطاعة، مابيجوعش، ماعندوش شهوة.. إزاي أقلد كائن من نور؟'",
-        "english": "If Allah had sent an angel, humans would say on Judgment Day: 'This angel is programmed for obedience, doesn't get hungry, has no desire... how do I imitate a being of light?'"
-      },
-      "example": {
-        "arabic": "عشان كدة، من قمة العدل، إن الخالق يختار 'بشر' زيك بالظبط. عنده نفس الهاردوير: بيجوع، بيمرض، بيزعل، بيعيط.",
-        "english": "That's why, from the peak of justice, the Creator chooses a 'human' exactly like you. He has the same hardware: gets hungry, gets sick, gets sad, cries."
-      }
-    },
-    {
-      "id": "observational-learning",
-      "title": {
-        "arabic": "التعلم بالملاحظة",
-        "english": "Observational Learning"
-      },
-      "description": {
-        "arabic": "في علم النفس، الإنسان كائن بيتعلم بالتقليد أكتر ما بيتعلم بالتلقين. إحنا محتاجين 'بطل' نشوفه بعينينا.",
-        "english": "In psychology, humans are creatures that learn by imitation more than by instruction. We need a 'hero' we see with our eyes."
-      },
-      "example": {
-        "arabic": "لما تشوف النبي بيمر بكل الضغوطات وقادر يطبق 'الكتالوج' ويفضل متزن، عقلك الباطن يقتنع: 'بما إن إنسان زيي قدر، يبقى أنا كمان أقدر.'",
-        "english": "When you see the Prophet going through all pressures and able to apply 'the catalog' and remain balanced, your subconscious is convinced: 'Since a human like me could, then I can too.'"
-      }
-    },
-    {
-      "id": "all-use-cases",
-      "title": {
-        "arabic": "كل السيناريوهات",
-        "english": "All Scenarios"
-      },
-      "description": {
-        "arabic": "النبي ماكانش راهب في صومعة. هو كان شاب، زوج، أب، قائد، إنسان بيتألم. عاش كل سيناريوهات الحياة.",
-        "english": "The Prophet was not a monk in a monastery. He was a young man, husband, father, leader, human in pain. He lived all life scenarios."
-      },
-      "example": {
-        "arabic": "في أي موقف تقع فيه، تفتح 'سيرة النبي' تلاقي الحل متطبق عملي قدامك.",
-        "english": "In any situation you face, you open 'the Prophet's biography' and find the solution practically applied before you."
+      "content": {
+        "arabic": "'محمد رسول الله' بتقول إن الهداية دي مش مجرد فكرة جميلة. إنسان حقيقي عاشها، وبتنفع في الحياة الحقيقية.",
+        "english": "'Muhammad is the Messenger of Allah' tells us that this guidance is not only a beautiful idea. A real person lived it, and it works in real life.",
+        "ur": "'محمد رسول اللہ' ہمیں بتاتا ہے کہ یہ رہنمائی صرف ایک خوبصورت خیال نہیں ہے۔ ایک حقیقی انسان نے اسے جیا، اور یہ حقیقی زندگی میں کام کرتی ہے۔",
+        "fr": "« Muhammad est le Messager d'Allah » nous dit que ce guide n'est pas seulement une belle idée. Une vraie personne l'a vécu, et cela fonctionne dans la vraie vie.",
+        "es": "«Muhammad es el Mensajero de Allah» nos dice que esta guía no es solo una idea hermosa. Una persona real la vivió, y funciona en la vida real."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "القرآن هو الكتالوج المكتوب، والنبي ﷺ هو العرض الحي للكتالوج",
-      "english": "The Quran is the written catalog, and the Prophet ﷺ is the live demo of the catalog"
+      "arabic": "القرآن هو الهداية، والنبي ﷺ هو الهداية متطبقة",
+      "english": "The Quran is the guidance, and the Prophet ﷺ is the guidance lived",
+      "ur": "قرآن رہنمائی ہے، اور نبی ﷺ وہ رہنمائی عمل میں ہیں",
+      "fr": "Le Coran est le guide, et le Prophète ﷺ est le guide vécu",
+      "es": "El Corán es la guía, y el Profeta ﷺ es la guía vivida"
     },
     {
-      "arabic": "لو ربنا بعت ملاك، كانت المقارنة غير عادلة - الملاك متبرمج على الطاعة",
-      "english": "If Allah had sent an angel, the comparison would be unfair - the angel is programmed for obedience"
+      "arabic": "كان إنسان زينا: تعب وحزن وجاع",
+      "english": "He was human like us: he got tired, sad and hungry",
+      "ur": "وہ ہماری طرح انسان تھے: تھکے، غمگین ہوئے اور بھوکے رہے",
+      "fr": "Il était humain comme nous : fatigué, triste, affamé",
+      "es": "Era humano como nosotros: se cansó, se entristeció y tuvo hambre"
     },
     {
-      "arabic": "النبي بشر زيك بالظبط: بيجوع، بيمرض، بيزعل، بيعيط - نفس الهاردوير",
-      "english": "The Prophet is human exactly like you: gets hungry, gets sick, gets sad, cries - same hardware"
-    },
-    {
-      "arabic": "التعلم بالملاحظة: لما تشوف إنسان زيك قدر، عقلك الباطن يقتنع إنك تقدر",
-      "english": "Observational learning: when you see a human like you could, your subconscious is convinced you can"
-    },
-    {
-      "arabic": "النبي عاش كل سيناريوهات الحياة: شاب، زوج، أب، قائد، إنسان بيتألم",
-      "english": "The Prophet lived all life scenarios: young man, husband, father, leader, human in pain"
-    },
-    {
-      "arabic": "في أي موقف تقع فيه، تفتح سيرة النبي تلاقي الحل متطبق عملي",
-      "english": "In any situation you face, open the Prophet's biography and find the solution practically applied"
-    },
-    {
-      "arabic": "'محمد رسول الله' إعلان إن الكتالوج مش مثالية خيالية - ده نظام واقعي مجرب",
-      "english": "'Muhammad is the Messenger of Allah' declares the catalog is not imaginary idealism - it's a realistic tested system"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "gratitude-salawat",
-      "title": {
-        "arabic": "الصلاة على النبي بنية الشكر",
-        "english": "Salawat with Gratitude Intention"
-      },
-      "action": {
-        "arabic": "لما تقول 'اللهم صلِ على محمد'، استحضر نية 'الشكر'. كأنك بتبعت رسالة شكر للمدرب اللي تعب واتأذى عشان يوصلك الكتالوج سليم.",
-        "english": "When you say 'O Allah, send blessings upon Muhammad', bring the intention of 'gratitude'. As if you're sending a thank you message to the trainer who struggled and was harmed to deliver the catalog to you intact."
-      },
-      "benefit": {
-        "arabic": "الصلاة على النبي بنية الامتنان بتعمل حالة من السلام النفسي والارتباط العاطفي بالقدوة",
-        "english": "Salawat with gratitude intention creates a state of psychological peace and emotional connection with the role model"
-      }
-    },
-    {
-      "id": "read-seerah",
-      "title": {
-        "arabic": "اقرأ السيرة بعين التطبيق",
-        "english": "Read Biography with Application Eye"
-      },
-      "action": {
-        "arabic": "لما تقرأ قصة من سيرة النبي، ماتقراهاش كتاريخ. اسأل نفسك: 'أنا في موقف شبيه إزاي؟ إيه اللي أقدر أطبقه النهاردة؟'",
-        "english": "When you read a story from the Prophet's biography, don't read it as history. Ask yourself: 'How am I in a similar situation? What can I apply today?'"
-      },
-      "benefit": {
-        "arabic": "قراءة السيرة بعين التطبيق تحول القصص من ماضي بعيد لحلول عملية حاضرة",
-        "english": "Reading biography with application eye transforms stories from distant past to present practical solutions"
-      }
-    },
-    {
-      "id": "imitate-one-trait",
-      "title": {
-        "arabic": "قلد صفة واحدة",
-        "english": "Imitate One Trait"
-      },
-      "action": {
-        "arabic": "اختار صفة واحدة من صفات النبي (الصبر، الابتسامة، الكرم، الرحمة) وحاول تطبقها النهاردة في موقف واحد",
-        "english": "Choose one trait from the Prophet's traits (patience, smile, generosity, mercy) and try to apply it today in one situation"
-      },
-      "benefit": {
-        "arabic": "تقليد صفة واحدة يومياً يبني شخصيتك تدريجياً على نموذج القدوة",
-        "english": "Imitating one trait daily gradually builds your character on the role model's pattern"
-      }
-    },
-    {
-      "id": "conviction-check",
-      "title": {
-        "arabic": "فحص الاقتناع",
-        "english": "Conviction Check"
-      },
-      "action": {
-        "arabic": "لما تحس إن حاجة صعبة، فكر: 'النبي كان بشر زيي وقدر. يبقى أنا كمان أقدر.' استحضر إنه كان بيجوع ويتعب ويصبر.",
-        "english": "When you feel something is difficult, think: 'The Prophet was human like me and could. Then I can too.' Remember he used to get hungry, tired, and patient."
-      },
-      "benefit": {
-        "arabic": "استحضار بشرية النبي يكسر حاجز 'المستحيل' ويقنع عقلك الباطن بالإمكانية",
-        "english": "Remembering the Prophet's humanity breaks the 'impossible' barrier and convinces your subconscious of possibility"
-      }
+      "arabic": "أياً كان اللي بتواجهه، في حياته درس ليه",
+      "english": "Whatever you face, his life has a lesson for it",
+      "ur": "آپ جس چیز کا بھی سامنا کریں، ان کی زندگی میں اس کا سبق ہے",
+      "fr": "Quoi que tu affrontes, sa vie contient une leçon pour cela",
+      "es": "Sea lo que sea que enfrentes, su vida tiene una lección para ello"
     }
   ],
   "dailyAction": {
-    "arabic": "طول عمرنا بنقول 'اللهم صلِ على محمد' كنوع من العبادة اللي بناخد عليها حسنات (وده حقيقي وعظيم). بس النهاردة، عايزين نغير النية وإحنا بنقولها.\n\nالتحدي: النهاردة وأنت بتصلي على النبي ﷺ، استحضر نية 'الشكر'.\n\nكأنك بتبعت رسالة شكر لـ 'المدرب' اللي تعب، واتأذى، وحارب، عشان يوصلك الكتالوج ده سليم، وورّاك إزاي تستخدمه عشان تعيش مرتاح.\n\nالصلاة على النبي بالنية دي (نية الامتنان والشوق) بتعمل حالة من السلام النفسي والارتباط العاطفي بالقدوة، هتخليك تحس إنك مش لوحدك في الرحلة دي.",
-    "english": "We've always said 'O Allah, send blessings upon Muhammad' as a type of worship we get rewards for (and this is true and great). But today, we want to change the intention when we say it.\n\nThe challenge: Today when you send blessings upon the Prophet ﷺ, bring the intention of 'gratitude'.\n\nAs if you're sending a thank you message to 'the trainer' who struggled, was harmed, and fought, to deliver this catalog to you intact, and showed you how to use it to live comfortably.\n\nSalawat with this intention (intention of gratitude and longing) creates a state of psychological peace and emotional connection with the role model, will make you feel you're not alone in this journey."
+    "arabic": "النهاردة لما تصلّي على النبي ﷺ، زوّد شكر في قلبك. اشكره إنه حمل الرسالة دي وسط الصعاب عشان توصلك. وبعدين لو حابب، اختار صفة من صفاته، زي الابتسامة أو الصبر أو اللطف، وجرّبها مرة النهاردة.",
+    "english": "Today, when you send blessings on the Prophet ﷺ, add a thank-you in your heart. Thank him for carrying this message through hardship, so that it could reach you. Then, if you like, pick one of his qualities, such as a smile, patience or kindness, and try it once today.",
+    "ur": "آج جب آپ نبی ﷺ پر درود بھیجیں تو دل میں شکر کا اضافہ کریں۔ ان کا شکریہ ادا کریں کہ انہوں نے یہ پیغام مشکلات کے باوجود پہنچایا تاکہ آپ تک آ سکے۔ پھر اگر چاہیں تو ان کی کوئی ایک صفت، جیسے مسکراہٹ، صبر یا مہربانی، چن لیں اور آج ایک بار آزما کر دیکھیں۔",
+    "fr": "Aujourd'hui, quand tu pries sur le Prophète ﷺ, ajoute un merci dans ton cœur. Remercie-le d'avoir porté ce message à travers les épreuves pour qu'il puisse t'atteindre. Puis, si tu veux, choisis une de ses qualités, comme le sourire, la patience ou la bonté, et essaie-la une fois aujourd'hui.",
+    "es": "Hoy, cuando pidas bendiciones para el Profeta ﷺ, añade un gracias en tu corazón. Agradécele que llevara este mensaje a través de las dificultades para que pudiera llegarte. Después, si quieres, elige una de sus cualidades, como la sonrisa, la paciencia o la bondad, y ponla en práctica una vez hoy."
   },
   "conclusion": {
-    "arabic": "الخلاصة: 'محمد رسول الله' مش مجرد تكملة لـ 'لا إله إلا الله'. دي إعلان إن 'الكتالوج' ده مش مثالية خيالية مستحيلة التطبيق. ده نظام حياة واقعي، جربه إنسان زينا، ونجح بيه في إنه يغير شكل العالم للأبد.",
-    "english": "Conclusion: 'Muhammad is the Messenger of Allah' is not just a completion of 'There is no god but Allah'. It's a declaration that 'the catalog' is not an imaginary idealism impossible to apply. It's a realistic life system, tested by a human like us, and succeeded with it in changing the shape of the world forever."
+    "arabic": "أنت مش بتتبع فكرة. أنت بتمشي في طريق حد مشاه قبلك، بقلب زي قلبك.",
+    "english": "You are not following an idea. You are following a path someone walked before you, with a heart like yours.",
+    "ur": "آپ کسی خیال کی پیروی نہیں کر رہے۔ آپ اس راستے پر چل رہے ہیں جس پر آپ جیسے دل والا کوئی پہلے چلا۔",
+    "fr": "Tu ne suis pas une idée. Tu suis un chemin que quelqu'un a parcouru avant toi, avec un cœur comme le tien.",
+    "es": "No sigues una idea. Sigues un camino que alguien recorrió antes que tú, con un corazón como el tuyo."
   },
   "prevEntry": "day-5-shahada-liberation",
   "nextEntry": "day-7-qadar-anxiety-antidote"
