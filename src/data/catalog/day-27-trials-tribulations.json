@@ -2,191 +2,170 @@
   "id": "day-27-trials-tribulations",
   "slug": "day-27-trials-tribulations",
   "day": 27,
+  "theme": "gentle",
+  "illustration": "rainbow",
   "title": {
-    "ar": "الابتلاء - فلسفة الألم",
-    "en": "Trials and Tribulations - The Philosophy of Pain"
+    "arabic": "ليه بتحصل حاجات صعبة؟",
+    "english": "Why Do Hard Things Happen?",
+    "ur": "مشکل باتیں کیوں ہوتی ہیں؟",
+    "fr": "Pourquoi des choses difficiles arrivent-elles ?",
+    "es": "¿Por qué ocurren cosas difíciles?"
   },
   "subtitle": {
-    "ar": "ليه بيحصلنا حاجات وحشة؟ (سر المشرط الرحيم)",
-    "en": "Why Do Bad Things Happen to Us? (The Secret of the Merciful Scalpel)"
+    "arabic": "إنت مش لوحدك في العاصفة",
+    "english": "You are not alone in the storm",
+    "ur": "آپ طوفان میں اکیلے نہیں ہیں",
+    "fr": "La tempête ne se traverse pas sans soutien",
+    "es": "No atraviesas la tormenta a solas"
   },
   "metadata": {
     "day": 27,
-    "type": "core",
-    "readTime": 13,
+    "type": "concept",
+    "readTime": 5,
     "tags": [
-      { "ar": "الابتلاء", "en": "trials" },
-      { "ar": "الألم", "en": "pain" },
-      { "ar": "الحكمة", "en": "wisdom" },
-      { "ar": "النمو-ما-بعد-الصدمة", "en": "post-traumatic-growth" }
+      {
+        "arabic": "الابتلاء",
+        "english": "hard times",
+        "ur": "آزمائش",
+        "fr": "épreuves",
+        "es": "pruebas"
+      },
+      {
+        "arabic": "الصبر",
+        "english": "patience",
+        "ur": "صبر",
+        "fr": "patience",
+        "es": "paciencia"
+      },
+      {
+        "arabic": "اليسر",
+        "english": "ease",
+        "ur": "آسانی",
+        "fr": "aisance",
+        "es": "alivio"
+      }
     ]
   },
   "hook": {
-    "ar": "كلنا من غير استثناء مرينا أو هنمر باللحظة دي: تكون ماشي صح، بتصلي، مابتأذيش حد، وفجأة.. الدنيا تتهد فوق دماغك. تخسر شغلك، تمرض بمرض صعب، تفقد إنسان غالي عليك، أو تتكسر في علاقة كنت باني عليها أحلامك.",
-    "en": "All of us without exception have experienced or will experience this moment: you're doing fine, you're praying, you're not hurting anyone, and suddenly the world collapses on your head. You lose your job, you get a serious illness, you lose someone dear to you, or a relationship you built your dreams on breaks."
+    "arabic": "أحياناً الحياة بتهزّنا: شغل بيضيع، مرض، حد بنحبه بيرحل، حلم بيتكسر. ممكن نحس إن الأرض اتحركت من تحتنا. لو بتمر بحاجة زي كده، أو مريت بيها، الصفحة دي ليك، بلطف.",
+    "english": "Sometimes life shakes us: a job lost, an illness, someone we love gone, a dream that breaks. It can feel as if the ground has moved. If you are going through something like this, or have been, this page is for you, gently.",
+    "ur": "کبھی زندگی ہمیں ہلا دیتی ہے: نوکری چلی جانا، بیماری، کسی پیارے کا چلے جانا، کوئی خواب ٹوٹ جانا۔ لگتا ہے جیسے زمین ہل گئی ہو۔ اگر آپ ایسی کسی چیز سے گزر رہے ہیں، یا گزرے ہیں، تو یہ صفحہ نرمی سے آپ کے لیے ہے۔",
+    "fr": "Parfois, la vie nous secoue : un emploi perdu, une maladie, un être cher disparu, un rêve qui se brise. On peut avoir l'impression que le sol a bougé. Si tu traverses quelque chose de ce genre, ou si tu l'as traversé, cette page est pour toi, tout doucement.",
+    "es": "A veces la vida nos sacude: un trabajo perdido, una enfermedad, alguien querido que se va, un sueño que se rompe. Puede parecer que el suelo se ha movido. Si estás pasando por algo así, o lo has pasado, esta página es para ti, con suavidad."
   },
   "mainConcept": {
-    "ar": "الابتلاء مش علامة طرد.. الابتلاء أحياناً بيكون أعظم علامة حب واهتمام. الألم مش عبثي، والدموع اللي نزلت منك ليها تاريخ صلاحية وهتنتهي، وليها ثمن غالي جداً بيتدفعلك في تشكيل شخصيتك في الدنيا، وفي رصيدك يوم القيامة.",
-    "en": "Trials are not a sign of rejection... trials are sometimes the greatest sign of love and care. Pain is not meaningless, and the tears that fell from you have an expiration date and will end, and they have a price that is paid to you in shaping your character in this world, and in your account on the Day of Judgment."
+    "arabic": "الأوقات الصعبة مش دايماً عقاب. أنبياء وناس طيبين مروا بألم كبير. القرآن بيقول إن ربنا قريب من اللي بيتألموا، وإن اليسر بيجي بعد العسر، وإنه مبيكلفش نفس فوق طاقتها.",
+    "english": "Hard times are not always a punishment. Prophets and good people have faced great pain. The Quran tells us that Allah is close to those who are hurting, that ease follows hardship, and that He never asks more of us than we can bear.",
+    "ur": "مشکل وقت ہمیشہ سزا نہیں ہوتے۔ انبیاء اور نیک لوگوں نے بڑی تکلیفیں دیکھی ہیں۔ قرآن ہمیں بتاتا ہے کہ اللہ تکلیف میں مبتلا لوگوں کے قریب ہے، کہ مشکل کے بعد آسانی آتی ہے، اور وہ ہم سے ہماری طاقت سے زیادہ نہیں مانگتا۔",
+    "fr": "Les moments difficiles ne sont pas toujours une punition. Des prophètes et des gens bons ont connu de grandes douleurs. Le Coran nous dit qu'Allah est proche de celles et ceux qui souffrent, que l'aisance suit la difficulté, et qu'Il ne nous demande jamais plus que ce que nous pouvons supporter.",
+    "es": "Los momentos difíciles no siempre son un castigo. Profetas y personas buenas han vivido grandes dolores. El Corán nos dice que Allah está cerca de quienes sufren, que el alivio sigue a la dificultad, y que nunca nos pide más de lo que podemos soportar."
   },
   "sections": [
     {
-      "id": "false-separation",
+      "id": "not-punishment",
       "title": {
-        "ar": "خرافة الانفصال (الوجع ليس غضب)",
-        "en": "The Myth of Separation (Pain is Not Anger)"
+        "arabic": "الألم مش دايماً عقاب",
+        "english": "Pain Is Not Always Punishment",
+        "ur": "درد ہمیشہ سزا نہیں",
+        "fr": "La douleur n'est pas toujours une punition",
+        "es": "El dolor no siempre es un castigo"
       },
       "content": {
-        "ar": "إحنا ورثنا فكرة قاسية جداً ومغلوطة بتقول إن الابتلاء دايماً عقاب على ذنب. الكتالوج بينسف الفكرة دي تماماً. لو كان الوجع دليل على غضب ربنا، كان أكتر ناس عاشوا مرتاحين هما الأنبياء! بس الحقيقة إن الأنبياء وهما أحب الخلق لله كانوا أكتر ناس اتعرضوا للوجع، والفقر، والمرض، والفقد. إذن المعادلة واضحة: الألم مش علامة طرد.. الألم أحياناً بيكون أعظم علامة حب واهتمام.",
-        "en": "We inherited a cruel and false idea that says trials are always punishment for sin. The Catalog completely refutes this idea. If pain were evidence of the Creator's anger, the most comfortable people would be the prophets! But the truth is that the prophets who are the most beloved of creation to the Creator were the most exposed to pain, poverty, illness, and loss. So the equation is clear: pain is not a sign of rejection... pain is sometimes the greatest sign of love and care."
+        "arabic": "في ناس بتقول إن الأوقات الصعبة معناها إن ربنا غضبان. القرآن وقصص الأنبياء بيبيّنوا حاجة تانية: ناس كتير من الأفضل مروا بفقد ومرض وخوف. الوقت الصعب مش معناه إنك مش محبوب.",
+        "english": "Some people say hard times mean Allah is angry. The Quran and the stories of the prophets show something different: many of the best people faced loss, illness and fear. A hard time does not mean you are unloved.",
+        "ur": "کچھ لوگ کہتے ہیں کہ مشکل وقت کا مطلب ہے اللہ ناراض ہے۔ قرآن اور انبیاء کے قصے کچھ اور دکھاتے ہیں: بہترین لوگوں میں سے بہت سوں نے نقصان، بیماری اور خوف دیکھا۔ مشکل وقت کا مطلب یہ نہیں کہ آپ سے محبت نہیں کی جاتی۔",
+        "fr": "Certaines personnes disent que les moments difficiles signifient qu'Allah est en colère. Le Coran et les récits des prophètes montrent autre chose : beaucoup parmi les meilleurs ont connu la perte, la maladie et la peur. Un moment difficile ne veut pas dire que personne ne t'aime.",
+        "es": "Algunas personas dicen que los momentos difíciles significan que Allah está enfadado. El Corán y las historias de los profetas muestran algo distinto: muchos de los mejores vivieron pérdida, enfermedad y miedo. Un momento difícil no significa que no te quieran."
       }
     },
     {
-      "id": "merciful-scalpel",
+      "id": "okay-to-cry",
       "title": {
-        "ar": "سر المشرط الرحيم",
-        "en": "The Secret of the Merciful Scalpel"
+        "arabic": "عادي تبكي",
+        "english": "It Is Okay to Cry",
+        "ur": "رونا ٹھیک ہے",
+        "fr": "C'est normal de pleurer",
+        "es": "Está bien llorar"
       },
       "content": {
-        "ar": "تخيل إنك دخلت غرفة عمليات، وشفت دكتور ماسك مشرط وبيفتح بطن مريض والمريض بيتألم. لو أنت متعرفش حاجة عن الطب، هتقول: الدكتور ده مجرم وبيأذي الراجل!. بس الحقيقة إن الدكتور بيجرحه جرح مؤقت، عشان يستأصل ورم خبيث كان هيموته. الجرح بيوجع؟ آه جداً. بس وراه نية إنقاذ وحياة. ولله المثل الأعلى.. المصمم العظيم أحياناً بيتدخل في حياتك بـ مشرط الابتلاء. بياخد منك حاجة كنت متعلق بيها لدرجة المرض، عشان يحرر قلبك ويقولك أنا السند الوحيد. بيقفل في وشك باب شغل كنت هتموت عليه، عشان عارف إنه كان هيدمر أخلاقك أو يبعدك عن طريقك الصح. بيكسرك في موقف، عشان يستأصل من قلبك ورم الغرور ويرجعك متواضع وحاسس بالناس. ظاهر الابتلاء منع ووجع، بس باطنه عطاء وحماية.",
-        "en": "Imagine you entered an operating room and saw a doctor holding a scalpel, opening a patient's abdomen, and the patient is in pain. If you didn't know about medicine, you'd say: This doctor is a criminal and hurting the man! But the truth is the doctor is making a temporary wound to remove a malignant tumour that would have killed him. Does the wound hurt? Yes, very much. But behind it is the intention to save and give life. And the highest example belongs to the Creator... The great Designer sometimes intervenes in your life with the scalpel of trials. He takes from you something you were attached to to the point of sickness, to free your heart and tell you I am your only support. He closes a job door in your face that you would have died for, because He knows it would have destroyed your character or taken you off the right path. He breaks you in a situation to remove the tumour of arrogance from your heart and return you humble and compassionate. The appearance of trials is prevention and pain, but their essence is giving and protection."
+        "arabic": "لما ابن النبي ﷺ الصغير إبراهيم مات، بكى وقال: 'إن العين تدمع، والقلب يحزن، ولا نقول إلا ما يرضي ربنا.' (البخاري ومسلم) الحزن إنساني. مش لازم تخبيه ولا تستعجله.",
+        "english": "When the Prophet ﷺ's young son Ibrahim died, he wept and said: 'The eyes shed tears, the heart is sad, and we say only what pleases our Lord.' (Bukhari and Muslim) Sadness is human. You do not have to hide it or hurry it.",
+        "ur": "جب نبی ﷺ کے چھوٹے بیٹے ابراہیم کا انتقال ہوا تو آپ ﷺ روئے اور فرمایا: 'آنکھ آنسو بہاتی ہے، دل غمگین ہوتا ہے، اور ہم وہی کہتے ہیں جس سے ہمارا رب راضی ہو۔' (بخاری اور مسلم) غم انسانی بات ہے۔ آپ کو اسے چھپانا یا جلدی ختم کرنا ضروری نہیں۔",
+        "fr": "Quand le jeune fils du Prophète ﷺ, Ibrahim, est mort, il a pleuré et a dit : « Les yeux versent des larmes, le cœur est triste, et nous ne disons que ce qui plaît à notre Seigneur. » (Boukhari et Mouslim) La tristesse est humaine. Tu n'as pas à la cacher ni à la presser.",
+        "es": "Cuando murió el pequeño hijo del Profeta ﷺ, Ibrahim, lloró y dijo: «Los ojos derraman lágrimas, el corazón se entristece, y solo decimos lo que agrada a nuestro Señor». (Bujari y Muslim) La tristeza es humana. No tienes que ocultarla ni apresurarla."
       }
     },
     {
-      "id": "post-traumatic-growth",
+      "id": "ease-comes",
       "title": {
-        "ar": "النمو ما بعد الصدمة",
-        "en": "Post-Traumatic Growth"
+        "arabic": "اليسر بيجي",
+        "english": "Ease Comes",
+        "ur": "آسانی آتی ہے",
+        "fr": "L'aisance vient",
+        "es": "El alivio llega"
       },
       "content": {
-        "ar": "في علم النفس، بيتكلموا كتير عن صدمة ما بعد الكرب PTSD، بس مؤخراً العلماء ركزوا على ظاهرة تانية أعظم بكتير اسمها النمو ما بعد الصدمة. اكتشفوا إن الإنسان اللي بيمر بأزمة طاحنة فقد، مرض، فشل وبيتقبلها، بيخرج منها إنسان تاني خالص. بيبقى أكثر تعاطفاً مع وجع غيره، أكثر نضجاً، وأكثر قدرة على ترتيب أولوياته. بالظبط زي العضلة في الجيم.. العضلة مستحيل تكبر وتبقى قوية إلا لو شالت وزن تقيل عمل تمزق بسيط في أنسجتها. الألم هو ضريبة النضج.",
-        "en": "In psychology, they talk a lot about post-traumatic stress disorder PTSD, but recently scientists have focused on a much greater phenomenon called post-traumatic growth. They discovered that a person who goes through a crushing crisis loss, illness, failure and accepts it, comes out as a completely different person. They become more empathetic to others' pain, more mature, and more able to prioritize. Exactly like a muscle in the gym... a muscle can't grow and become strong unless it lifts heavy weight that causes a slight tear in its tissue. Pain is the price of maturity."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "prophets-suffering",
-      "title": {
-        "ar": "الأنبياء والوجع",
-        "en": "The Prophets and Suffering"
-      },
-      "description": {
-        "ar": "الأنبياء أحب الخلق لله عانوا أكثر من غيرهم من الألم والفقر والمرض.",
-        "en": "The prophets the most beloved of creation to the Creator suffered more than others from pain, poverty, and illness."
-      },
-      "example": {
-        "ar": "إذن الألم ليس دليل على غضب الله، بل قد يكون أعظم دليل على حبه واهتمامه.",
-        "en": "So pain is not evidence of the Creator's anger, but may be the greatest evidence of His love and care."
+        "arabic": "'فإن مع العسر يسراً. إن مع العسر يسراً.' (القرآن ٩٤: ٥-٦) وكمان: 'لا يكلف الله نفساً إلا وسعها.' (القرآن ٢: ٢٨٦) الكلام ده مش بيقول إن الألم صغير. بيقول إنك مش متسيّب لوحدك معاه.",
+        "english": "'Indeed, with hardship comes ease. Indeed, with hardship comes ease.' (Quran 94:5-6) And: 'Allah does not burden a soul beyond what it can bear.' (Quran 2:286) These words do not say the pain is small. They say you are not left alone with it.",
+        "ur": "'بے شک مشکل کے ساتھ آسانی ہے۔ بے شک مشکل کے ساتھ آسانی ہے۔' (قرآن 94:5-6) اور: 'اللہ کسی جان کو اس کی طاقت سے زیادہ تکلیف نہیں دیتا۔' (قرآن 2:286) یہ الفاظ نہیں کہتے کہ درد چھوٹا ہے۔ یہ کہتے ہیں کہ آپ اس کے ساتھ اکیلے نہیں چھوڑے گئے۔",
+        "fr": "« Certes, avec la difficulté vient l'aisance. Certes, avec la difficulté vient l'aisance. » (Coran 94:5-6) Et : « Allah n'impose à aucune âme que ce qu'elle peut supporter. » (Coran 2:286) Ces paroles ne disent pas que la douleur est petite. Elles disent que tu as un soutien face à elle.",
+        "es": "«En verdad, con la dificultad viene el alivio. En verdad, con la dificultad viene el alivio». (Corán 94:5-6) Y: «Allah no impone a nadie más de lo que puede soportar». (Corán 2:286) Estas palabras no dicen que el dolor sea pequeño. Dicen que no te dejan a solas con él."
       }
     },
     {
-      "id": "surgical-scalpel",
+      "id": "no-rush",
       "title": {
-        "ar": "المشرط الجراحي",
-        "en": "The Surgical Scalpel"
+        "arabic": "مش لازم تلاقي الدرس دلوقتي",
+        "english": "No Need to Find the Lesson Yet",
+        "ur": "ابھی سبق ڈھونڈنا ضروری نہیں",
+        "fr": "Pas besoin de trouver la leçon tout de suite",
+        "es": "No hace falta encontrar la lección todavía"
       },
-      "description": {
-        "ar": "الدكتور يجرح المريض بنية الشفاء، وليس بنية الإيذاء.",
-        "en": "The doctor wounds the patient with the intention of healing, not harming."
-      },
-      "example": {
-        "ar": "كذلك الله يبتلي بنية الحماية والتطهير، لا بنية الإيذاء.",
-        "en": "Similarly, the Creator tests with the intention of protection and purification, not harm."
-      }
-    },
-    {
-      "id": "muscle-growth",
-      "title": {
-        "ar": "نمو العضلة",
-        "en": "Muscle Growth"
-      },
-      "description": {
-        "ar": "العضلة لا تنمو إلا بالضغط والتمزق البسيط.",
-        "en": "A muscle only grows through pressure and slight tearing."
-      },
-      "example": {
-        "ar": "الألم هو ضريبة النضج والقوة الحقيقية.",
-        "en": "Pain is the price of maturity and true strength."
+      "content": {
+        "arabic": "في أيام كفاية إنك تعدّي. مش لازم تلاقي درس أو سبب دلوقتي. مع الوقت، ناس كتير بتشوف حاجة مكانتش شايفاها في الأول، بس ده لبعدين. دلوقتي، كن لطيف مع نفسك، واتسند على ناس تثق فيهم، واطلب المساعدة. ولو الثقل مش بيخف، اتكلم مع دكتور أو مرشد نفسي.",
+        "english": "Some days, getting through is enough. You do not have to find a lesson or a reason right now. Over time, many people see something they could not see at first, but that is for later. For now, be kind to yourself, lean on people you trust, and ask for help. If the heaviness does not lift, please talk to a doctor or counsellor.",
+        "ur": "کچھ دن گزار لینا ہی کافی ہوتا ہے۔ ابھی کوئی سبق یا وجہ ڈھونڈنا ضروری نہیں۔ وقت کے ساتھ بہت سے لوگ وہ دیکھ لیتے ہیں جو شروع میں نہیں دیکھ سکتے تھے، مگر وہ بعد کی بات ہے۔ ابھی اپنے ساتھ نرم رہیں، بھروسے مند لوگوں کا سہارا لیں، اور مدد مانگیں۔ اگر بوجھ ہلکا نہ ہو تو براہِ کرم کسی ڈاکٹر یا کاؤنسلر سے بات کریں۔",
+        "fr": "Certains jours, tenir bon suffit. Tu n'as pas à trouver une leçon ou une raison tout de suite. Avec le temps, beaucoup de gens voient ce qu'ils ne pouvaient pas voir au début, mais c'est pour plus tard. Pour l'instant, prends soin de toi, appuie-toi sur des personnes de confiance, et demande de l'aide. Si le poids ne s'allège pas, parle à un médecin ou à un conseiller.",
+        "es": "Algunos días basta con aguantar. No tienes que encontrar una lección ni una razón ahora mismo. Con el tiempo, mucha gente ve algo que al principio no podía ver, pero eso es para más tarde. Por ahora, sé amable contigo, apóyate en personas de confianza y pide ayuda. Si el peso no se aligera, habla por favor con un médico o con un orientador."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "ar": "الابتلاء ليس علامة طرد - الابتلاء أحياناً أعظم علامة حب واهتمام",
-      "en": "Trials are not a sign of rejection - trials are sometimes the greatest sign of love and care"
+      "arabic": "الأوقات الصعبة مش دايماً عقاب",
+      "english": "Hard times are not always a punishment",
+      "ur": "مشکل وقت ہمیشہ سزا نہیں ہوتے",
+      "fr": "Les moments difficiles ne sont pas toujours une punition",
+      "es": "Los momentos difíciles no siempre son un castigo"
     },
     {
-      "ar": "الأنبياء أحب الخلق لله عانوا أكثر من غيرهم - فالألم ليس دليل على غضب الله",
-      "en": "The prophets the most beloved of creation suffered more than others - so pain is not evidence of the Creator's anger"
+      "arabic": "البكاء إنساني، والنبي ﷺ بكى كمان",
+      "english": "Crying is human, and the Prophet ﷺ wept too",
+      "ur": "رونا انسانی بات ہے، اور نبی ﷺ بھی روئے",
+      "fr": "Pleurer est humain, et le Prophète ﷺ a pleuré aussi",
+      "es": "Llorar es humano, y el Profeta ﷺ también lloró"
     },
     {
-      "ar": "المشرط الرحيم - الله يجرح بنية الشفاء والحماية، لا بنية الإيذاء",
-      "en": "The Merciful Scalpel - the Creator wounds with the intention of healing and protection, not harm"
-    },
-    {
-      "ar": "النمو ما بعد الصدمة - الإنسان الذي يقبل الأزمة يخرج منها إنساناً أقوى وأكثر نضجاً",
-      "en": "Post-Traumatic Growth - a person who accepts crisis emerges stronger and more mature"
-    },
-    {
-      "ar": "الألم هو ضريبة النضج - لا يمكن للعضلة أن تنمو بدون الضغط والتمزق البسيط",
-      "en": "Pain is the price of maturity - a muscle cannot grow without pressure and slight tearing"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "reframe-pain",
-      "title": {
-        "ar": "أعد تعريف الألم",
-        "en": "Reframe Your Pain"
-      },
-      "action": {
-        "ar": "عندما تمر بأزمة، لا تقل لماذا أنا؟ بل قل ماذا يريد الله أن أتعلمه من هذا؟",
-        "en": "When you go through a crisis, don't say Why me? but say What does the Creator want me to learn from this?"
-      },
-      "benefit": {
-        "ar": "تحويل الألم من عقاب إلى درس وفرصة للنمو",
-        "en": "Transform pain from punishment into a lesson and opportunity for growth"
-      }
-    },
-    {
-      "id": "look-back",
-      "title": {
-        "ar": "انظر للوراء",
-        "en": "Look Back"
-      },
-      "action": {
-        "ar": "تذكر أزمة قديمة عدت عليك - كيف كانت مؤلمة وقتها، وكيف أصبحت الآن؟ ما الخير الذي خرج منها؟",
-        "en": "Remember an old crisis you went through - how painful it was then, and how it is now? What good came from it?"
-      },
-      "benefit": {
-        "ar": "بناء الثقة بأن الله يدبر أحسن سيناريو لك",
-        "en": "Build trust that the Creator is orchestrating the best scenario for you"
-      }
-    },
-    {
-      "id": "accept-and-grow",
-      "title": {
-        "ar": "اقبل وانمُ",
-        "en": "Accept and Grow"
-      },
-      "action": {
-        "ar": "بدل من مقاومة الألم إلى قبوله - اسأل نفسك: كيف يمكنني أن أنمو من هذا؟",
-        "en": "Instead of resisting pain, accept it - ask yourself: How can I grow from this?"
-      },
-      "benefit": {
-        "ar": "تحويل الأزمة إلى فرصة للنمو الحقيقي والنضج",
-        "en": "Transform crisis into an opportunity for real growth and maturity"
-      }
+      "arabic": "اليسر بيتبع العسر، وإنت مش لوحدك",
+      "english": "Ease follows hardship, and you are not alone",
+      "ur": "مشکل کے بعد آسانی آتی ہے، اور آپ اکیلے نہیں",
+      "fr": "L'aisance suit la difficulté, et tu as du soutien",
+      "es": "El alivio sigue a la dificultad, y no lo atraviesas a solas"
     }
   ],
   "dailyAction": {
-    "ar": "⚡ تحدي اليوم (الروشتة العملية):\n\nوقت الوجع، الرؤية بتبقى ضبابية ومابنشوفش الحكمة. بس لما بنبص للماضي، الصورة بتوضح.\n\nالتحدي (نظرة للوراء):\n\nالنهاردة، خصص 5 دقايق بس عشان تفتكر أزمة قديمة عدت عليك من سنين. وقتها أنت كنت حاسس إن دي نهاية العالم وكنت زعلان جداً من ربنا.\n\nدلوقتي، وبعد ما السنين عدت.. اسأل نفسك:\nإيه الخير اللي طلعلي من ورا الأزمة دي؟\nإزاي المنع ده كان هو عين العطاء والرحمة؟\n\nهتلاقي نفسك بتبتسم وتكتشف إن ربنا كان بيدبرلك أحسن سيناريو، بس أنت اللي كنت مستعجل.\n\nالهدف من التمرين ده: إنك لما تتأكد إن ربنا كان رحيم وحكيم معاك في الماضي، قلبك هيطمن ويسلّم ليه في أي وجع بتمر بيه في الحاضر أو هيقابلك في المستقبل.",
-    "en": "⚡ Today's Challenge (The Prescription):\n\nWhen pain comes, vision becomes blurry and we don't see the wisdom. But when we look back, the picture becomes clear.\n\nThe Challenge (A Look Back):\n\nToday, spend just 5 minutes remembering an old crisis you went through years ago. Back then, you felt like it was the end of the world and you were very angry at the Creator.\n\nNow, after the years have passed... ask yourself:\nWhat good came from this crisis?\nHow was this prevention actually a gift and mercy?\n\nYou'll find yourself smiling and discovering that the Creator was orchestrating the best scenario for you, but you were just in a hurry.\n\nThe goal of this exercise: when you confirm that the Creator was merciful and wise with you in the past, your heart will find peace and surrender to Him in any pain you're going through now or will face in the future."
+    "arabic": "النهاردة، لو حاسس بأمان، افتكر وقت صعب من الماضي وحاجة واحدة ساعدتك تعدّي: شخص أو دعاء أو لطف صغير. اشكر ربنا على المساعدة دي. ولو التذكر بيوجع قوي، سيبه واعمل حاجة لطيفة، زي مشروب دافي أو مشي قصير.",
+    "english": "Today, if it feels safe, remember one hard time from the past and one thing that helped you through it: a person, a prayer, a small kindness. Thank Allah for that help. If remembering hurts too much, skip it and do something gentle instead, like a warm drink or a short walk.",
+    "ur": "آج اگر محفوظ لگے تو ماضی کا کوئی ایک مشکل وقت یاد کریں اور ایک ایسی چیز جس نے آپ کو گزارنے میں مدد دی: کوئی شخص، کوئی دعا، کوئی چھوٹی مہربانی۔ اس مدد پر اللہ کا شکر ادا کریں۔ اگر یاد کرنا بہت تکلیف دے تو اسے چھوڑ دیں اور کوئی نرم کام کریں، جیسے گرم مشروب یا ایک مختصر سیر۔",
+    "fr": "Aujourd'hui, si tu te sens en sécurité, souviens-toi d'un moment difficile du passé et d'une chose qui t'a aidé à le traverser : une personne, une prière, une petite gentillesse. Remercie Allah pour cette aide. Si te souvenir fait trop mal, passe et fais plutôt quelque chose de doux, comme une boisson chaude ou une courte promenade.",
+    "es": "Hoy, si te sientes a salvo, recuerda un momento difícil del pasado y una cosa que te ayudó a superarlo: una persona, una oración, una pequeña amabilidad. Da gracias a Allah por esa ayuda. Si recordar duele demasiado, déjalo y haz algo suave, como una bebida caliente o un paseo corto."
   },
   "conclusion": {
-    "ar": "الخلاصة: ربنا مش بيخلق ألم عبثي. كل دمعة نزلت منك، كل ليلة منمتهاش من القلق، كل كسرة خاطر.. ليها تاريخ صلاحية وهتنتهي، وليها ثمن غالي جداً بيتدفعلك في تشكيل شخصيتك في الدنيا، وفي رصيدك يوم القيامة. الابتلاء هو رسالة حب.. بس قاسية شوية، عشان تفوقك وتصنع منك أحسن نسخة ممكنة.\n\nموعدنا بكره مع أعظم زرار في الكتالوج.. زرار الأمل والميلاد الجديد: اليوم الثامن والعشرون: التوبة (البداية من الصفر).",
-    "en": "Conclusion: The Creator does not create meaningless pain. Every tear that fell from you, every sleepless night from worry, every broken heart... has an expiration date and will end, and has a price that is paid to you in shaping your character in this world, and in your account on the Day of Judgment. Trials are a message of love... but a harsh one, to elevate you and make you the best version possible.\n\nOur meeting tomorrow is with the greatest button in the Catalog... the button of hope and new birth: Day Twenty-Eight: Repentance (Starting from Zero)."
+    "arabic": "مش لازم تكون قوي طول الوقت. ربنا قريب من اللي بيتألموا.",
+    "english": "You do not have to be strong all the time. Allah is near to those who are hurting.",
+    "ur": "آپ کو ہر وقت مضبوط رہنا ضروری نہیں۔ اللہ تکلیف میں مبتلا لوگوں کے قریب ہے۔",
+    "fr": "Tu n'as pas à être fort tout le temps. Allah est proche de celles et ceux qui souffrent.",
+    "es": "No tienes que ser fuerte todo el tiempo. Allah está cerca de quienes sufren."
   },
   "prevEntry": "day-26-earth-stewardship",
   "nextEntry": "day-28-repentance"

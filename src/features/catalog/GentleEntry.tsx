@@ -52,6 +52,9 @@ import NightSkyIllustration from './illustrations/NightSkyIllustration';
 import ClothIllustration from './illustrations/ClothIllustration';
 import FenceIllustration from './illustrations/FenceIllustration';
 import LensIllustration from './illustrations/LensIllustration';
+import TeaIllustration from './illustrations/TeaIllustration';
+import SaplingIllustration from './illustrations/SaplingIllustration';
+import RainbowIllustration from './illustrations/RainbowIllustration';
 import MoonIllustration from './illustrations/MoonIllustration';
 
 type Lang = 'ar' | 'en' | 'ur' | 'fr' | 'es';
@@ -168,6 +171,9 @@ export default function GentleEntry({ entry }: { entry: CatalogEntry }) {
     cloth: ClothIllustration,
     fence: FenceIllustration,
     lens: LensIllustration,
+    tea: TeaIllustration,
+    sapling: SaplingIllustration,
+    rainbow: RainbowIllustration,
   } as const;
   const Illustration = ILLUSTRATIONS[entry.illustration ?? 'welcome'];
 
