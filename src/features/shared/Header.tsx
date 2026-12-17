@@ -16,16 +16,16 @@ export default function Header() {
     ar: 'الكتالوج',
     en: 'The Catalog',
     ur: 'کیٹلاگ',
-    fr: '',
-    es: '',
+    fr: 'The Catalog',
+    es: 'The Catalog',
   });
 
   const catalogLabel = useText({
     ar: 'الكتالوج',
     en: 'The Catalog',
     ur: 'کیٹلاگ',
-    fr: '',
-    es: '',
+    fr: 'The Catalog',
+    es: 'The Catalog',
   });
 
   return (
@@ -51,14 +51,14 @@ export default function Header() {
               to="/"
               className="px-4 py-2 rounded-lg text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors font-medium"
             >
-              {useText({ ar: 'الرئيسية', en: 'Home', ur: 'ہوم', fr: '', es: '' })}
+              {useText({ ar: 'الرئيسية', en: 'Home', ur: 'ہوم', fr: 'Accueil', es: 'Inicio' })}
             </Link>
             <Link
               to="/surahs"
               className="px-4 py-2 rounded-lg text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors font-medium flex items-center gap-2"
             >
               <span>💚</span>
-              {useText({ ar: 'النسيج القرآني', en: 'Quranic Fabric', ur: 'قرآنی تانا بانا', fr: '', es: '' })}
+              {useText({ ar: 'النسيج القرآني', en: 'Quranic Fabric', ur: 'قرآنی تانا بانا', fr: 'Tissu coranique', es: 'Tejido Coránico' })}
             </Link>
             <Link
               to="/catalog"
@@ -72,7 +72,7 @@ export default function Header() {
               className="px-4 py-2 rounded-lg text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors font-medium flex items-center gap-2"
             >
               <span>📚</span>
-              {useText({ ar: 'المصادر', en: 'Sources', ur: 'ذرائع', fr: '', es: '' })}
+              {useText({ ar: 'المصادر', en: 'Sources', ur: 'ذرائع', fr: 'Sources', es: 'Fuentes' })}
             </Link>
           </nav>
 

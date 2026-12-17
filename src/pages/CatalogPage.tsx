@@ -42,10 +42,10 @@ function CatalogEntryCard({ entry, index }: { entry: CatalogCard; index: number 
   // Only use the first 3 for display
   const displayTags = [tag0Text, tag1Text, tag2Text].slice(0, Math.min(3, tags.length));
 
-  const dayLabel = useText({ ar: 'اليوم', en: 'Day', ur: 'دن', fr: '', es: '' });
-  const teaserLabel = useText({ ar: 'تشويق', en: 'Teaser', ur: 'تعارف', fr: '', es: '' });
-  const minLabel = useText({ ar: 'دقيقة', en: 'min', ur: 'منٹ', fr: '', es: '' });
-  const startLabel = useText({ ar: 'ابدأ الرحلة', en: 'Start Journey', ur: 'سفر شروع کریں', fr: '', es: '' });
+  const dayLabel = useText({ ar: 'اليوم', en: 'Day', ur: 'دن', fr: 'Jour', es: 'Día' });
+  const teaserLabel = useText({ ar: 'تشويق', en: 'Teaser', ur: 'تعارف', fr: 'Introduction', es: 'Introducción' });
+  const minLabel = useText({ ar: 'دقيقة', en: 'min', ur: 'منٹ', fr: 'min', es: 'min' });
+  const startLabel = useText({ ar: 'ابدأ الرحلة', en: 'Start Journey', ur: 'سفر شروع کریں', fr: 'Commencer le parcours', es: 'Comenzar el camino' });
 
   return (
     <motion.div
@@ -154,24 +154,24 @@ export default function CatalogPage() {
     ar: 'الكتالوج للحياة',
     en: 'The Catalog for Life',
     ur: 'زندگی کا کیٹلاگ',
-    fr: '',
-    es: '',
+    fr: 'The Catalog pour la vie',
+    es: 'The Catalog para la vida',
   });
 
   const pageSubtitle = useText({
     ar: '٣٠ يوم تتعرّف فيهم على دينك، بالسرعة اللي تناسبك',
     en: '30 Days to Know Your Faith, at Your Own Pace',
     ur: '30 دن اپنے دین کو جاننے کے لیے، اپنی رفتار سے',
-    fr: '',
-    es: '',
+    fr: '30 jours pour connaître ta foi, à ton rythme',
+    es: '30 días para conocer tu fe, a tu propio ritmo',
   });
 
   const introText = useText({
     ar: 'فكّر في حد صنعك بعناية كبيرة، وبيحبك. تفتكر كان عايزك تعرف إيه؟ دي رحلة ٣٠ يوم، خطوة صغيرة كل يوم. مش امتحان، وأنت اللي بتحدد السرعة.',
     en: 'Think of someone who made you with great care, and who loves you. What would they want you to know? This is a 30-day walk, one small step a day. It is not a test, and you set the pace.',
     ur: 'ایسے شخص کے بارے میں سوچیں جس نے آپ کو بڑی توجہ سے بنایا اور جو آپ سے محبت کرتا ہے۔ وہ آپ کو کیا بتانا چاہے گا؟ یہ 30 دن کا سفر ہے، روزانہ ایک چھوٹا قدم۔ یہ امتحان نہیں، رفتار آپ طے کرتے ہیں۔',
-    fr: '',
-    es: '',
+    fr: 'Pense à quelqu\'un qui t\'a fait avec beaucoup de soin et qui t\'aime. Qu\'aimerait-il que tu saches ? C\'est une marche de 30 jours, un petit pas par jour. Ce n\'est pas un examen, et c\'est toi qui choisis le rythme.',
+    es: 'Piensa en alguien que te hizo con mucho cuidado y que te quiere. ¿Qué le gustaría que supieras? Este es un camino de 30 días, un pequeño paso cada día. No es un examen, y tú marcas el ritmo.',
   });
 
   return (

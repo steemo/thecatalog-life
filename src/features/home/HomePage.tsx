@@ -19,88 +19,88 @@ export default function HomePage() {
     ar: 'رحلة إيمان متكاملة',
     en: 'A Complete Journey of Faith',
     ur: 'ایمان کا مکمل سفر',
-    fr: '',
-    es: '',
+    fr: 'Un parcours de foi complet',
+    es: 'Un camino de fe completo',
   });
 
   const heroSubtitle = useText({
     ar: 'رحلتان متكاملتان لفهم دينك وشفاء نفسك',
     en: 'Two complementary journeys to understand your religion and heal your soul',
     ur: 'اپنے دین کو سمجھنے اور اپنی روح کو شفا دینے کے لیے دو مکمل سفر',
-    fr: '',
-    es: '',
+    fr: 'Deux parcours complémentaires pour comprendre ta religion et apaiser ton âme',
+    es: 'Dos caminos complementarios para entender tu religión y sanar tu alma',
   });
 
   const fabricTitle = useText({
     ar: 'النسيج القرآني',
     en: 'Quranic Fabric',
     ur: 'قرآنی تانا بانا',
-    fr: '',
-    es: '',
+    fr: 'Le Tissu coranique',
+    es: 'El Tejido Coránico',
   });
 
   const fabricTagline = useText({
     ar: 'الشفاء النفسي من خلال السور',
     en: 'Psychological Healing Through Surahs',
     ur: 'سورتوں کے ذریعے نفسیاتی شفا',
-    fr: '',
-    es: '',
+    fr: 'Guérison psychologique à travers les sourates',
+    es: 'Sanación psicológica a través de las suras',
   });
 
   const fabricDesc = useText({
     ar: 'كل سورة تعالج قضية نفسية محددة. غوص عميق في مشاكل الحياة مع حلول روحية مستهدفة.',
     en: 'Each Surah addresses a specific psychological issue. Deep dive into life problems with targeted spiritual solutions.',
     ur: 'ہر سورت ایک مخصوص نفسیاتی مسئلے کو حل کرتی ہے۔ زندگی کے مسائل میں گہرائی سے جائیں ہدف شدہ روحانی حل کے ساتھ۔',
-    fr: '',
-    es: '',
+    fr: 'Chaque sourate aborde un problème psychologique précis. Plonge dans les difficultés de la vie avec des solutions spirituelles ciblées.',
+    es: 'Cada sura aborda un problema psicológico concreto. Profundiza en los desafíos de la vida con soluciones espirituales específicas.',
   });
 
   const catalogTitle = useText({
     ar: 'الكتالوج',
     en: 'The Catalog',
     ur: 'کیٹلاگ',
-    fr: '',
-    es: '',
+    fr: 'The Catalog',
+    es: 'The Catalog',
   });
 
   const catalogTagline = useText({
     ar: '٣٠ يوم تتعرّف فيهم على دينك، بالسرعة اللي تناسبك',
     en: '30 Days to Know Your Faith, at Your Own Pace',
     ur: '30 دن اپنے دین کو جاننے کے لیے، اپنی رفتار سے',
-    fr: '',
-    es: '',
+    fr: '30 jours pour connaître ta foi, à ton rythme',
+    es: '30 días para conocer tu fe, a tu propio ritmo',
   });
 
   const catalogDesc = useText({
     ar: 'افهم دينك بلطف وبكلام واضح، بخطوة صغيرة كل يوم.',
     en: 'Understand your faith with kindness and clear words, one small step a day.',
     ur: 'اپنے دین کو نرمی اور آسان الفاظ میں سمجھیں، روزانہ ایک چھوٹے قدم کے ساتھ۔',
-    fr: '',
-    es: '',
+    fr: 'Comprends ta foi avec bienveillance et des mots clairs, un petit pas par jour.',
+    es: 'Comprende tu fe con amabilidad y palabras claras, un pequeño paso cada día.',
   });
 
   const whyBothTitle = useText({
     ar: 'لماذا الاثنان معاً؟',
     en: 'Why Both Together?',
     ur: 'دونوں ایک ساتھ کیوں؟',
-    fr: '',
-    es: '',
+    fr: 'Pourquoi les deux ensemble ?',
+    es: '¿Por qué los dos juntos?',
   });
 
   const exploreBtn = useText({
     ar: 'استكشف السور',
     en: 'Explore Surahs',
     ur: 'سورتیں دریافت کریں',
-    fr: '',
-    es: '',
+    fr: 'Explorer les sourates',
+    es: 'Explorar las suras',
   });
 
   const startJourneyBtn = useText({
     ar: 'ابدأ الرحلة',
     en: 'Start Journey',
     ur: 'سفر شروع کریں',
-    fr: '',
-    es: '',
+    fr: 'Commencer le parcours',
+    es: 'Comenzar el camino',
   });
 
   return (
@@ -220,8 +220,8 @@ export default function HomePage() {
                           ar: 'عمق عمودي - كل سورة تعالج مشكلة محددة',
                           en: 'Vertical Depth - Each Surah addresses a specific problem',
                           ur: 'عمودی گہرائی - ہر سورت ایک مخصوص مسئلے کو حل کرتی ہے',
-                          fr: '',
-                          es: '',
+                          fr: 'Profondeur verticale : chaque sourate aborde un problème précis',
+                          es: 'Profundidad vertical: cada sura aborda un problema concreto',
                         })}
                       </p>
                     </div>
@@ -234,8 +234,8 @@ export default function HomePage() {
                           ar: 'حلول روحية مستهدفة للقلق، الإحباط، الخوف، والمزيد',
                           en: 'Targeted spiritual solutions for anxiety, frustration, fear, and more',
                           ur: 'پریشانی، مایوسی، خوف اور مزید کے لیے ہدف شدہ روحانی حل',
-                          fr: '',
-                          es: '',
+                          fr: 'Des solutions spirituelles ciblées pour l\'anxiété, la frustration, la peur et plus encore',
+                          es: 'Soluciones espirituales específicas para la ansiedad, la frustración, el miedo y más',
                         })}
                       </p>
                     </div>
@@ -291,8 +291,8 @@ export default function HomePage() {
                           ar: 'اتساع أفقي - أساس شامل للدين',
                           en: 'Horizontal Breadth - Comprehensive foundation of religion',
                           ur: 'افقی وسعت - دین کی جامع بنیاد',
-                          fr: '',
-                          es: '',
+                          fr: 'Ampleur horizontale : une base complète de la religion',
+                          es: 'Amplitud horizontal: una base completa de la religión',
                         })}
                       </p>
                     </div>
@@ -305,8 +305,8 @@ export default function HomePage() {
                           ar: 'أمثلة تقنية عصرية - الصلاة كمحطة شحن، غض البصر كحماية الذاكرة',
                           en: 'Modern tech analogies - Prayer as charging station, lowering gaze as memory protection',
                           ur: 'جدید ٹیکنالوجی کی مثالیں - نماز چارجنگ سٹیشن کے طور پر، نظر نیچی رکھنا میموری کی حفاظت کے طور پر',
-                          fr: '',
-                          es: '',
+                          fr: 'Des analogies modernes : la prière comme borne de recharge, baisser le regard comme protection de la mémoire',
+                          es: 'Analogías modernas: la oración como estación de carga, bajar la mirada como protección de la memoria',
                         })}
                       </p>
                     </div>
@@ -339,8 +339,8 @@ export default function HomePage() {
                   ar: '🎯 النسيج القرآني = عمق عمودي (حلول مستهدفة لمشاكل محددة)',
                   en: '🎯 Quranic Fabric = Vertical Depth (targeted solutions for specific problems)',
                   ur: '🎯 قرآنی تانا بانا = عمودی گہرائی (مخصوص مسائل کے لیے ہدف شدہ حل)',
-                  fr: '',
-                  es: '',
+                  fr: '🎯 Tissu coranique = profondeur verticale (solutions ciblées pour des problèmes précis)',
+                  es: '🎯 Tejido Coránico = profundidad vertical (soluciones específicas para problemas concretos)',
                 })}
               </p>
               <p>
@@ -348,8 +348,8 @@ export default function HomePage() {
                   ar: '📚 الكتالوج = اتساع أفقي (أساس شامل للدين)',
                   en: '📚 The Catalog = Horizontal Breadth (comprehensive foundation of religion)',
                   ur: '📚 کیٹلاگ = افقی وسعت (دین کی جامع بنیاد)',
-                  fr: '',
-                  es: '',
+                  fr: '📚 The Catalog = ampleur horizontale (base complète de la religion)',
+                  es: '📚 The Catalog = amplitud horizontal (base completa de la religión)',
                 })}
               </p>
               <p className="text-xl font-bold text-primary-600 dark:text-primary-400 pt-4">
@@ -357,8 +357,8 @@ export default function HomePage() {
                   ar: 'معاً = رحلة إيمان متكاملة',
                   en: 'Together = A Complete Journey of Faith',
                   ur: 'ایک ساتھ = ایمان کا مکمل سفر',
-                  fr: '',
-                  es: '',
+                  fr: 'Ensemble = un parcours de foi complet',
+                  es: 'Juntos = un camino de fe completo',
                 })}
               </p>
             </div>
@@ -391,8 +391,8 @@ export default function HomePage() {
                     ar: 'مبني على أساس علمي',
                     en: 'Built on Scholarship',
                     ur: 'علمی بنیاد پر تعمیر شدہ',
-                    fr: '',
-                    es: '',
+                    fr: 'Fondé sur le savoir',
+                    es: 'Basado en el conocimiento académico',
                   })}
                 </h3>
               </div>
@@ -402,18 +402,18 @@ export default function HomePage() {
                   ar: 'الكتالوج ليس من اختراعنا - إنه مبني على أساس متين من العلماء والباحثين. كل يوم مدعوم بمصادر موثوقة من الدين الإسلامي، علم النفس، الطب، والاجتماع.',
                   en: 'The Catalog is not our invention - it\'s built on a solid foundation of scholars and researchers. Every day is backed by credible sources from Islamic theology, psychology, medicine, and sociology.',
                   ur: 'کیٹلاگ ہماری ایجاد نہیں ہے - یہ علماء اور محققین کی مضبوط بنیاد پر تعمیر شدہ ہے۔ ہر دن اسلامی الہیات، نفسیات، طب اور سماجیات سے قابل اعتماد ذرائع سے تائید یافتہ ہے۔',
-                  fr: '',
-                  es: '',
+                  fr: 'The Catalog n\'est pas notre invention : il repose sur de solides bases posées par des savants et des chercheurs. Chaque jour s\'appuie sur des sources fiables en théologie islamique, psychologie, médecine et sociologie.',
+                  es: 'The Catalog no es invento nuestro: se apoya en una base sólida de eruditos e investigadores. Cada día se respalda en fuentes fiables de teología islámica, psicología, medicina y sociología.',
                 })}
               </p>
 
               {/* Category Icons */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
                 {[
-                  { icon: '📖', label: useText({ ar: 'الدين', en: 'Islamic', ur: 'اسلامی', fr: '', es: '' }) },
-                  { icon: '🧠', label: useText({ ar: 'النفس', en: 'Psychology', ur: 'نفسیات', fr: '', es: '' }) },
-                  { icon: '⚕️', label: useText({ ar: 'الطب', en: 'Medical', ur: 'طبی', fr: '', es: '' }) },
-                  { icon: '👥', label: useText({ ar: 'الاجتماع', en: 'Sociology', ur: 'سماجیات', fr: '', es: '' }) },
+                  { icon: '📖', label: useText({ ar: 'الدين', en: 'Islamic', ur: 'اسلامی', fr: 'Islamique', es: 'Islámico' }) },
+                  { icon: '🧠', label: useText({ ar: 'النفس', en: 'Psychology', ur: 'نفسیات', fr: 'Psychologie', es: 'Psicología' }) },
+                  { icon: '⚕️', label: useText({ ar: 'الطب', en: 'Medical', ur: 'طبی', fr: 'Médical', es: 'Médico' }) },
+                  { icon: '👥', label: useText({ ar: 'الاجتماع', en: 'Sociology', ur: 'سماجیات', fr: 'Sociologie', es: 'Sociología' }) },
                 ].map((category, idx) => (
                   <div key={idx} className="bg-white/10 backdrop-blur-sm rounded-xl p-4 text-center">
                     <div className="text-3xl mb-2">{category.icon}</div>
@@ -428,7 +428,7 @@ export default function HomePage() {
                   to="/sources"
                   className="inline-flex items-center gap-2 px-8 py-3 rounded-xl bg-white text-primary-700 font-bold hover:bg-white/90 transition-colors shadow-lg"
                 >
-                  {useText({ ar: 'اطلع على المصادر', en: 'View Sources', ur: 'ذرائع دیکھیں', fr: '', es: '' })}
+                  {useText({ ar: 'اطلع على المصادر', en: 'View Sources', ur: 'ذرائع دیکھیں', fr: 'Voir les sources', es: 'Ver las fuentes' })}
                   <ArrowRight className="w-5 h-5" />
                 </Link>
               </div>

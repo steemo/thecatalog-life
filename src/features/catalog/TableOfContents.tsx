@@ -44,12 +44,12 @@ export default function TableOfContents() {
     }
   }, [slug, isCatalogEntryPage, catalogCards]);
 
-  const tocLabel = useText({ ar: 'جدول المحتويات', en: 'Table of Contents', ur: 'فہرست', fr: '', es: '' });
-  const backToTopLabel = useText({ ar: 'العودة للأعلى', en: 'Back to Top', ur: 'اوپر جائیں', fr: '', es: '' });
-  const homeLabel = useText({ ar: 'الرئيسية', en: 'Home', ur: 'ہوم', fr: '', es: '' });
-  const dayLabel = useText({ arabic: 'اليوم', english: 'Day' });
-  const teaserLabel = useText({ arabic: 'تشويق', english: 'Teaser' });
-  const ofLabel = useText({ arabic: 'من', english: 'of' });
+  const tocLabel = useText({ ar: 'جدول المحتويات', en: 'Table of Contents', ur: 'فہرست', fr: 'Table des matières', es: 'Índice' });
+  const backToTopLabel = useText({ ar: 'العودة للأعلى', en: 'Back to Top', ur: 'اوپر جائیں', fr: 'Retour en haut', es: 'Volver arriba' });
+  const homeLabel = useText({ ar: 'الرئيسية', en: 'Home', ur: 'ہوم', fr: 'Accueil', es: 'Inicio' });
+  const dayLabel = useText({ arabic: 'اليوم', english: 'Day', ur: 'دن', fr: 'Jour', es: 'Día' });
+  const teaserLabel = useText({ arabic: 'تشويق', english: 'Teaser', ur: 'تعارف', fr: 'Introduction', es: 'Introducción' });
+  const ofLabel = useText({ arabic: 'من', english: 'of', ur: 'از', fr: 'sur', es: 'de' });
 
   // Track scroll position to highlight current day (only on CatalogPage)
   useEffect(() => {

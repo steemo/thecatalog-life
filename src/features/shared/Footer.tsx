@@ -13,21 +13,33 @@ export default function Footer() {
   const copyright = useText({
     arabic: `© ${currentYear} الكتالوج. جميع الحقوق محفوظة.`,
     english: `© ${currentYear} The Catalog. All rights reserved.`,
+    ur: `© ${currentYear} کیٹلاگ۔ تمام حقوق محفوظ ہیں۔`,
+    fr: `© ${currentYear} The Catalog. Tous droits réservés.`,
+    es: `© ${currentYear} The Catalog. Todos los derechos reservados.`,
   });
 
   const madeWith = useText({
     arabic: 'صُنع بـ',
     english: 'Made with',
+    ur: 'محبت سے بنایا گیا',
+    fr: 'Fait avec',
+    es: 'Hecho con',
   });
 
   const toAllah = useText({
     arabic: 'لله',
     english: 'to Allah',
+    ur: 'اللہ کے لیے',
+    fr: 'pour Allah',
+    es: 'para Allah',
   });
 
   const sourcesLink = useText({
     arabic: 'المصادر الأكاديمية',
     english: 'Academic Sources',
+    ur: 'علمی ذرائع',
+    fr: 'Sources académiques',
+    es: 'Fuentes académicas',
   });
 
   return (

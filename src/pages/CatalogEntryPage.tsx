@@ -51,104 +51,104 @@ function StandardCatalogEntryPage() {
     ar: 'اليوم',
     en: 'Day',
     ur: 'دن',
-    fr: '',
-    es: '',
+    fr: 'Jour',
+    es: 'Día',
   });
 
   const teaserLabel = useText({
     ar: 'تشويق',
     en: 'Teaser',
     ur: 'تعارف',
-    fr: '',
-    es: '',
+    fr: 'Introduction',
+    es: 'Introducción',
   });
 
   const minLabel = useText({
     ar: 'دقيقة قراءة',
     en: 'min read',
     ur: 'منٹ پڑھیں',
-    fr: '',
-    es: '',
+    fr: 'min de lecture',
+    es: 'min de lectura',
   });
 
   const keyTakeawaysTitle = useText({
     ar: 'النقاط الرئيسية',
     en: 'Key Takeaways',
     ur: 'اہم نکات',
-    fr: '',
-    es: '',
+    fr: 'À retenir',
+    es: 'Para recordar',
   });
 
   const analogiesTitle = useText({
     ar: 'أمثلة وتشبيهات',
     en: 'Analogies & Examples',
     ur: 'مثالیں اور تشبیہات',
-    fr: '',
-    es: '',
+    fr: 'Analogies et exemples',
+    es: 'Analogías y ejemplos',
   });
 
   const practicalStepsTitle = useText({
     ar: 'خطوات عملية',
     en: 'Practical Steps',
     ur: 'عملی اقدامات',
-    fr: '',
-    es: '',
+    fr: 'Étapes pratiques',
+    es: 'Pasos prácticos',
   });
 
   const conclusionTitle = useText({
     ar: 'الخلاصة',
     en: 'Conclusion',
     ur: 'خلاصہ',
-    fr: '',
-    es: '',
+    fr: 'Conclusion',
+    es: 'Conclusión',
   });
 
   const dailyActionTitle = useText({
     ar: 'خطة العمل اليومية',
     en: 'Daily Action Plan',
     ur: 'روزانہ عمل کا منصوبہ',
-    fr: '',
-    es: '',
+    fr: 'Plan d\'action du jour',
+    es: 'Plan de acción del día',
   });
 
   const actionLabel = useText({
     ar: 'الإجراء:',
     en: 'Action:',
     ur: 'عمل:',
-    fr: '',
-    es: '',
+    fr: 'Action :',
+    es: 'Acción:',
   });
 
   const benefitLabel = useText({
     ar: 'الفائدة:',
     en: 'Benefit:',
     ur: 'فائدہ:',
-    fr: '',
-    es: '',
+    fr: 'Bénéfice :',
+    es: 'Beneficio:',
   });
 
   const backToCatalog = useText({
     ar: 'العودة إلى الكتالوج',
     en: 'Back to Catalog',
     ur: 'کیٹلاگ پر واپس',
-    fr: '',
-    es: '',
+    fr: 'Retour au catalogue',
+    es: 'Volver al catálogo',
   });
 
   const previousLabel = useText({
     ar: 'السابق',
     en: 'Previous',
     ur: 'پچھلا',
-    fr: '',
-    es: '',
+    fr: 'Précédent',
+    es: 'Anterior',
   });
 
   const nextLabel = useText({
     ar: 'التالي',
     en: 'Next',
     ur: 'اگلا',
-    fr: '',
-    es: '',
+    fr: 'Suivant',
+    es: 'Siguiente',
   });
 
   // Pre-render all text that might be conditional - ALWAYS call these hooks
