@@ -2,217 +2,170 @@
   "id": "day-18-zakat-detachment",
   "slug": "day-18-zakat-detachment",
   "day": 18,
+  "theme": "gentle",
+  "illustration": "wheat",
   "title": {
-    "arabic": "ليه 'الناقص' بيزوّد؟",
-    "english": "Why Does 'The Minus' Increase?"
+    "arabic": "إزاي العطاء ممكن يزيدنا؟",
+    "english": "How Can Giving Make Us Richer?",
+    "ur": "دینا ہمیں امیر کیسے کر سکتا ہے؟",
+    "fr": "Comment donner peut-il nous enrichir ?",
+    "es": "¿Cómo puede dar hacernos más ricos?"
   },
   "subtitle": {
-    "arabic": "الزكاة - فك التعلق",
-    "english": "Zakat - Detaching from Attachment"
+    "arabic": "الزكاة معناها نمو وتطهير",
+    "english": "Zakat means growth and cleansing",
+    "ur": "زکوٰۃ کا مطلب ہے بڑھوتری اور پاکیزگی",
+    "fr": "La zakat veut dire croissance et purification",
+    "es": "La zakat significa crecimiento y purificación"
   },
   "metadata": {
     "day": 18,
     "type": "concept",
-    "readTime": 11,
+    "readTime": 5,
     "tags": [
-      { "arabic": "الزكاة", "english": "zakat" },
-      { "arabic": "الصدقة", "english": "charity" },
-      { "arabic": "التخلي", "english": "detachment" },
-      { "arabic": "عقلية-الوفرة", "english": "abundance-mindset" },
-      { "arabic": "الندرة", "english": "scarcity" },
-      { "arabic": "المال", "english": "money" },
-      { "arabic": "التطهير", "english": "purification" }
+      {
+        "arabic": "الزكاة",
+        "english": "zakat",
+        "ur": "زکوٰۃ",
+        "fr": "zakat",
+        "es": "zakat"
+      },
+      {
+        "arabic": "العطاء",
+        "english": "giving",
+        "ur": "دینا",
+        "fr": "donner",
+        "es": "dar"
+      },
+      {
+        "arabic": "النمو",
+        "english": "growth",
+        "ur": "بڑھوتری",
+        "fr": "croissance",
+        "es": "crecimiento"
+      }
     ]
   },
   "hook": {
-    "arabic": "في علم الرياضيات، المعادلة واضحة ومبتكدبش: لو معاك 1000 جنيه، وطلعت منهم 25 جنيه.. الباقي هيكون 975 جنيه. يعني فلوسك 'نقصت'.\n\nلكن في 'الكتالوج'، المعادلة مختلفة تماماً وصادمة للمنطق المادي: (مانقص مال من صدقة).. بل تزده، بل تزده.\n\nإزاي؟ هل ده كلام 'تنمية بشرية' عشان يطيب خاطرنا؟ ولا دي حقيقة كونية إحنا مش شايفينها؟",
-    "english": "In mathematics, the equation is clear and doesn't lie: if you have 1000 pounds and take out 25... the remainder is 975. Your money 'decreased'.\n\nBut in the 'Catalog', the equation is completely different and shocking to material logic: (No wealth has ever decreased from charity)... rather it increases it, rather it increases it.\n\nHow? Is this 'self-help' talk to make us feel better? Or is it a cosmic truth we can't see?"
+    "arabic": "لو معاك ١٠٠٠ وإديت ٢٥، فباقي ٩٧٥. ده حساب بسيط. بس النبي ﷺ علّمنا إن الصدقة مبتنقّصش المال. يقصد إيه؟",
+    "english": "If you have 1000 and give away 25, you have 975. That is simple counting. But the Prophet ﷺ taught that charity does not make wealth smaller. What does he mean?",
+    "ur": "اگر آپ کے پاس 1000 ہوں اور آپ 25 دے دیں تو 975 بچتے ہیں۔ یہ سادہ حساب ہے۔ مگر نبی ﷺ نے سکھایا کہ صدقہ مال کو کم نہیں کرتا۔ اس کا مطلب کیا ہے؟",
+    "fr": "Si tu as 1000 et que tu en donnes 25, il te reste 975. C'est un calcul simple. Mais le Prophète ﷺ a enseigné que la charité ne diminue pas la richesse. Que veut-il dire ?",
+    "es": "Si tienes 1000 y das 25, te quedan 975. Es una cuenta sencilla. Pero el Profeta ﷺ enseñó que la caridad no reduce la riqueza. ¿Qué quiere decir?"
   },
   "mainConcept": {
-    "arabic": "عشان نفهم، لازم نعرف اسم الركن ده: 'الزكاة'.\n\nفي اللغة العربية، كلمة (زكاة) ليها معنيين: 'النماء' و'التطهير'.\n\nيعني إحنا بنسمي عملية 'الدفع' (نقص ظاهري) باسم 'النمو' (زيادة حقيقية)!",
-    "english": "To understand, we need to know the name of this pillar: 'Zakat'.\n\nIn Arabic, the word (Zakat) has two meanings: 'Growth' and 'Purification'.\n\nSo we're naming the act of 'paying' (apparent decrease) with the name 'Growth' (real increase)!"
+    "arabic": "كلمة الزكاة معناها النمو والتطهير. هي عطاء سنوي، للي عنده كفاية، بينضّف القلب من القلق الزايد على الفلوس وبيخليه يكبر في اللطف.",
+    "english": "The word zakat means both growth and purification. It is a yearly gift, for those who have enough, that cleans the heart of too much worry about money and helps it grow in kindness.",
+    "ur": "زکوٰۃ کا لفظ بڑھوتری اور پاکیزگی دونوں کا مطلب رکھتا ہے۔ یہ سالانہ عطیہ ہے، ان کے لیے جن کے پاس کافی ہو، جو دل کو مال کی ضرورت سے زیادہ فکر سے پاک کرتا ہے اور اسے مہربانی میں بڑھنے میں مدد دیتا ہے۔",
+    "fr": "Le mot zakat signifie à la fois croissance et purification. C'est un don annuel, pour celles et ceux qui ont de quoi, qui purifie le cœur d'un trop-plein de soucis d'argent et l'aide à grandir en bonté.",
+    "es": "La palabra zakat significa a la vez crecimiento y purificación. Es un regalo anual, para quienes tienen lo suficiente, que limpia el corazón de demasiada preocupación por el dinero y le ayuda a crecer en bondad."
   },
   "sections": [
     {
-      "id": "scarcity-vs-abundance",
+      "id": "seed-grows",
       "title": {
-        "arabic": "عقلية الندرة ضد عقلية الوفرة",
-        "english": "Scarcity Mindset vs Abundance Mindset"
+        "arabic": "حبة بتكبر",
+        "english": "A Grain That Grows",
+        "ur": "ایک دانہ جو بڑھتا ہے",
+        "fr": "Un grain qui grandit",
+        "es": "Un grano que crece"
       },
       "content": {
-        "arabic": "مشكلتنا النفسية الكبرى هي 'الخوف من الفقر'. الشيطان بيلعب على الوتر ده طول الوقت: (الشَّيْطَانُ يَعِدُكُمُ الْفَقْرَ). بيقولك: 'إمسك إيدك.. الأسعار بتغلى.. خبي القرش الأبيض.. لو طلعت فلوسك هتخلص وهتشحت'.\n\nدي اسمها عقلية الندرة. إنك عايش مرعوب إن الموارد محدودة وهتخلص.\n\n'الزكاة' بتيجي عشان تكسر العقلية دي وتزرع مكانها عقلية الوفرة.\n\nلما بتطلع جزء من مالك (اللي أنت تعبت فيه) بإرادتك، أنت بتبعت رسالة قوية جداً لعقلك الباطن وللكون: 'أنا مش خايف.. أنا واثق إن المصدر (الرزاق) لسه مليان، وإن اللي بعت ده هيبعت غيره وأحسن منه.'\n\nالثقة دي هي اللي بتفتح أبواب الرزق، لأنك بتتعامل مع 'خزائن لا تنفد'، مش مع 'محفظتك المحدودة'.",
-        "english": "Our biggest psychological problem is 'fear of poverty'. The devil plays on this string constantly: (Satan promises you poverty). He tells you: 'Hold your hand... prices are rising... save the white penny... if you give your money it'll run out and you'll beg'.\n\nThis is called scarcity mindset. Living terrified that resources are limited and will run out.\n\n'Zakat' comes to break this mindset and plant abundance mindset in its place.\n\nWhen you give away part of your money (that you worked hard for) by your own will, you send a very powerful message to your subconscious and the universe: 'I'm not scared... I trust that the Source (The Provider) is still full, and the One who sent this will send more and better.'\n\nThis confidence is what opens doors of provision, because you're dealing with 'treasuries that never deplete', not with 'your limited wallet'."
+        "arabic": "ربنا قال: 'مثل الذين ينفقون أموالهم في سبيل الله كمثل حبة أنبتت سبع سنابل في كل سنبلة مائة حبة والله يضاعف لمن يشاء.' العطية الصغيرة زي حبة واحدة: بتكبر بطرق مش دايماً بنشوفها.",
+        "english": "Allah says: 'The example of those who spend their wealth for Allah is like a grain that grows seven ears, and in each ear are a hundred grains. And Allah gives even more to whom He wills.' (Quran 2:261) A small gift is like one grain: it grows in ways we cannot always see.",
+        "ur": "اللہ فرماتا ہے: 'جو لوگ اپنا مال اللہ کی راہ میں خرچ کرتے ہیں ان کی مثال اس دانے جیسی ہے جس سے سات بالیاں اگیں، ہر بالی میں سو دانے ہوں۔ اور اللہ جسے چاہے اس سے بھی زیادہ دیتا ہے۔' (قرآن 2:261) ایک چھوٹا سا عطیہ ایک دانے کی طرح ہے: وہ ایسے طریقوں سے بڑھتا ہے جو ہمیں ہمیشہ نظر نہیں آتے۔",
+        "fr": "Allah dit : « Ceux qui dépensent leurs biens pour Allah ressemblent à un grain qui produit sept épis, dans chaque épi cent grains. Et Allah donne davantage à qui Il veut. » (Coran 2:261) Un petit don est comme un seul grain : il grandit de façons que nous ne voyons pas toujours.",
+        "es": "Allah dice: «El ejemplo de quienes gastan sus bienes por Allah es como un grano que da siete espigas, y en cada espiga hay cien granos. Y Allah da aún más a quien quiere». (Corán 2:261) Un pequeño regalo es como un grano: crece de maneras que no siempre vemos."
       }
     },
     {
-      "id": "detachment-blood-circulation",
+      "id": "holding-loosely",
       "title": {
-        "arabic": "فك التعلق - الدم والجلطة",
-        "english": "Detachment - Blood and Clots"
+        "arabic": "نمسك بخفة",
+        "english": "Holding Loosely",
+        "ur": "ہلکے ہاتھ سے تھامنا",
+        "fr": "Tenir avec légèreté",
+        "es": "Sostener con ligereza"
       },
       "content": {
-        "arabic": "في علم النفس، التعلق المرضي بأي شيء (فلوس، أشخاص، منصب) هو سبب المعاناة.\n\nالفلوس عاملة زي 'الدم' في الجسم.. وظيفتها إنها 'تجري'. لو الدم وقف وتخزن في مكان واحد، بيحصل 'جلطة' وموت.\n\nنفس الكلام في الفلوس.. لو خزنتها وتعلقت بيها، بتتحول لـ 'طاقة راكدة' وتعملك جلطة في حياتك (بخل، قلق، حسد).\n\nالزكاة هي عملية 'حجامة' للمال. بتسحب 'الدم الفاسد' (حب التملك والجشع) عشان الدم الجديد النضيف يجري.\n\nلما بتدفع الزكاة، أنت بتعمل إعلان استقلال: 'أنا أملك المال، ولكن المال لا يملكني.' أنا السيد، وهو الخادم. أنا مش عبد للورقة دي.",
-        "english": "In psychology, pathological attachment to anything (money, people, position) is the cause of suffering.\n\nMoney is like 'blood' in the body... its function is to 'flow'. If blood stops and pools in one place, a 'clot' forms and death follows.\n\nSame with money... if you hoard it and attach to it, it becomes 'stagnant energy' and creates a clot in your life (miserliness, anxiety, envy).\n\nZakat is a 'cupping therapy' for money. It draws out the 'bad blood' (love of possession and greed) so new clean blood can flow.\n\nWhen you pay zakat, you make a declaration of independence: 'I own the money, but the money doesn't own me.' I'm the master, and it's the servant. I'm not a slave to this piece of paper."
+        "arabic": "القلق من بكره ممكن يخلينا نمسك الفلوس جامد قوي. العطاء الصغير بيعلّم القلب يرتاح. الفلوس حاجة بنستخدمها، مش حاجة بتملكنا. ولما نسيب جزء منها، بنفتكر إن رزقنا من عند ربنا.",
+        "english": "Worry about the future can make us hold on to money very tightly. Giving a little teaches the heart to relax. Money is something we use, not something that owns us. When we let some go, we remember that our provision comes from Allah.",
+        "ur": "مستقبل کی فکر ہمیں مال کو بہت مضبوطی سے پکڑنے پر لگا سکتی ہے۔ تھوڑا سا دینا دل کو سکون سے رہنا سکھاتا ہے۔ مال ایسی چیز ہے جسے ہم استعمال کرتے ہیں، ایسی چیز نہیں جو ہم پر مالک بن جائے۔ جب ہم کچھ چھوڑتے ہیں تو یاد آتا ہے کہ ہمارا رزق اللہ کی طرف سے ہے۔",
+        "fr": "L'inquiétude pour l'avenir peut nous faire serrer l'argent très fort. Donner un peu apprend au cœur à se détendre. L'argent est quelque chose que nous utilisons, pas quelque chose qui nous possède. Quand nous en lâchons un peu, nous nous rappelons que notre subsistance vient d'Allah.",
+        "es": "La preocupación por el futuro puede hacernos agarrar el dinero con mucha fuerza. Dar un poco enseña al corazón a relajarse. El dinero es algo que usamos, no algo que nos posee. Cuando soltamos un poco, recordamos que nuestro sustento viene de Allah."
       }
     },
     {
-      "id": "why-only-2-5-percent",
+      "id": "gentle-amount",
       "title": {
-        "arabic": "ليه 2.5% بس؟",
-        "english": "Why Only 2.5%?"
+        "arabic": "مقدار لطيف",
+        "english": "A Gentle Amount",
+        "ur": "ایک نرم مقدار",
+        "fr": "Une part douce",
+        "es": "Una cantidad suave"
       },
       "content": {
-        "arabic": "لاحظ رحمة 'المصمم'.. هو طلب منك في الزكاة حد أدنى بسيط جداً (2.5% من المدخرات اللي مر عليها سنة).\n\nعشان مايحسسكش بالقهر، وفي نفس الوقت يعالجك من الشح.\n\nهو مش عايز فلوسك (هو الغني)، هو عايز 'قلبك' ينضف من التعلق.",
-        "english": "Notice the mercy of the 'Designer'... He asked you for a very simple minimum in zakat (2.5% of savings that have been held for a year).\n\nSo you don't feel oppressed, while simultaneously curing you of miserliness.\n\nHe doesn't want your money (He is The Rich), He wants your 'heart' to be cleansed of attachment."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "maths-vs-catalog",
-      "title": {
-        "arabic": "الرياضيات ضد الكتالوج",
-        "english": "Mathematics vs The Catalog"
-      },
-      "description": {
-        "arabic": "في الرياضيات: 1000 - 25 = 975 (نقص). في الكتالوج: 'مانقص مال من صدقة' (زيادة).",
-        "english": "In maths: 1000 - 25 = 975 (decrease). In the Catalog: 'No wealth decreased from charity' (increase)."
-      },
-      "example": {
-        "arabic": "كلمة 'زكاة' نفسها معناها 'نمو' و'تطهير'. بنسمي الدفع باسم النمو!",
-        "english": "The word 'Zakat' itself means 'growth' and 'purification'. We name paying with the name of growing!"
+        "arabic": "الزكاة ٢٫٥٪ من المدخرات اللي عدّى عليها سنة، لمن وصلت مدخراته للنصاب. صغيرة ولطيفة بالتصميم. ربنا مش محتاج فلوسنا. هي لقلوبنا ولجيراننا المحتاجين. ولو مش متأكد إن الزكاة عليك، اسأل حد تثق فيه.",
+        "english": "Zakat is 2.5% of savings that have been held for a year, for those whose savings reach a minimum amount (nisab). It is small and gentle by design. Allah does not need our money. It is for our hearts, and for neighbours who need help. If you are not sure whether zakat applies to you, ask someone you trust.",
+        "ur": "زکوٰۃ ان جمع شدہ رقموں کا ڈھائی فیصد ہے جن پر ایک سال گزر جائے، ان کے لیے جن کی بچت ایک کم از کم مقدار (نصاب) تک پہنچ جائے۔ یہ بنیادی طور پر چھوٹی اور نرم ہے۔ اللہ کو ہمارے مال کی ضرورت نہیں۔ یہ ہمارے دلوں کے لیے ہے، اور ان پڑوسیوں کے لیے جنہیں مدد چاہیے۔ اگر آپ کو یقین نہ ہو کہ زکوٰۃ آپ پر لاگو ہوتی ہے یا نہیں تو کسی بھروسے مند شخص سے پوچھ لیں۔",
+        "fr": "La zakat représente 2,5 % de l'épargne conservée pendant un an, pour celles et ceux dont l'épargne atteint un minimum (le nissab). Elle est petite et douce par nature. Allah n'a pas besoin de notre argent. Elle est pour notre cœur, et pour les voisins qui ont besoin d'aide. Si tu ne sais pas si la zakat te concerne, demande à une personne de confiance.",
+        "es": "La zakat es el 2,5 % de los ahorros mantenidos durante un año, para quienes sus ahorros alcanzan una cantidad mínima (el nisab). Es pequeña y suave por diseño. Allah no necesita nuestro dinero. Es para nuestro corazón, y para los vecinos que necesitan ayuda. Si no sabes si la zakat te corresponde, pregunta a alguien de confianza."
       }
     },
     {
-      "id": "blood-circulation-clot",
+      "id": "never-less",
       "title": {
-        "arabic": "الدم والجلطة",
-        "english": "Blood and Clots"
+        "arabic": "الصدقة مبتنقّصش مال",
+        "english": "Charity Does Not Make Wealth Smaller",
+        "ur": "صدقہ مال کو کم نہیں کرتا",
+        "fr": "La charité ne diminue pas la richesse",
+        "es": "La caridad no reduce la riqueza"
       },
-      "description": {
-        "arabic": "الفلوس زي الدم في الجسم. وظيفتها إنها تجري. لو وقفت وتخزنت، بتعمل 'جلطة'.",
-        "english": "Money is like blood in the body. Its function is to flow. If it stops and pools, it creates a 'clot'."
-      },
-      "example": {
-        "arabic": "الزكاة = حجامة للمال. بتسحب الدم الفاسد (الجشع) عشان الدم النضيف يجري. فلوسك بتتحرك وحياتك بتتحرك.",
-        "english": "Zakat = cupping therapy for money. Draws out bad blood (greed) so clean blood flows. Your money moves and your life moves."
-      }
-    },
-    {
-      "id": "scarcity-abundance",
-      "title": {
-        "arabic": "عقلية الندرة وعقلية الوفرة",
-        "english": "Scarcity vs Abundance Mindset"
-      },
-      "description": {
-        "arabic": "الشيطان يعدكم الفقر = عقلية الندرة. الزكاة بتكسرها وتزرع عقلية الوفرة.",
-        "english": "Satan promises you poverty = scarcity mindset. Zakat breaks it and plants abundance mindset."
-      },
-      "example": {
-        "arabic": "لما بتطلع فلوس بإرادتك، بتقول لعقلك الباطن: 'أنا واثق إن الرزاق لسه مليان'. الثقة دي بتفتح أبواب الرزق.",
-        "english": "When you give money by your will, you tell your subconscious: 'I trust The Provider is still full'. This confidence opens doors of provision."
-      }
-    },
-    {
-      "id": "independence-declaration",
-      "title": {
-        "arabic": "إعلان الاستقلال",
-        "english": "Declaration of Independence"
-      },
-      "description": {
-        "arabic": "لما بتدفع الزكاة: 'أنا أملك المال، ولكن المال لا يملكني.' أنا السيد وهو الخادم.",
-        "english": "When you pay zakat: 'I own the money, but the money doesn't own me.' I'm the master and it's the servant."
-      },
-      "example": {
-        "arabic": "ربنا مش عايز فلوسك (هو الغني). هو عايز 'قلبك' ينضف من التعلق. 2.5% بس عشان يعالجك من الشح.",
-        "english": "Allah doesn't want your money (He is The Rich). He wants your 'heart' cleansed of attachment. Just 2.5% to cure you of miserliness."
+      "content": {
+        "arabic": "النبي ﷺ قال: 'ما نقصت صدقة من مال.' (مسلم) البركة ممكن تيجي في شكل راحة وسلام ومحبة، مش في البنك بس. اعطي على قد طاقتك، ومتعطيش بحيث تقع في ضيق.",
+        "english": "The Prophet ﷺ said: 'Charity does not decrease wealth.' (Muslim) Blessing can come as ease, peace and love, not only in the bank. Give within your means, and never in a way that causes you hardship.",
+        "ur": "نبی ﷺ نے فرمایا: 'صدقہ مال کو کم نہیں کرتا۔' (مسلم) برکت آسانی، سکون اور محبت کی شکل میں بھی آ سکتی ہے، صرف بینک میں نہیں۔ اپنی استطاعت کے مطابق دیں، اور اس طرح کبھی نہ دیں کہ آپ خود تنگی میں پڑ جائیں۔",
+        "fr": "Le Prophète ﷺ a dit : « La charité ne diminue pas la richesse. » (Mouslim) La bénédiction peut venir sous forme d'aisance, de paix et d'amour, pas seulement à la banque. Donne selon tes moyens, et jamais au point de te mettre en difficulté.",
+        "es": "El Profeta ﷺ dijo: «La caridad no reduce la riqueza». (Muslim) La bendición puede llegar como alivio, paz y cariño, no solo en el banco. Da según tus posibilidades, y nunca de un modo que te cause apuro."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "كلمة 'زكاة' معناها 'نمو' و'تطهير' - بنسمي عملية الدفع (نقص ظاهري) باسم النمو (زيادة حقيقية)",
-      "english": "The word 'Zakat' means 'growth' and 'purification' — we name the act of paying (apparent decrease) with the name of growth (real increase)"
+      "arabic": "الزكاة معناها نمو وتطهير",
+      "english": "Zakat means growth and cleansing",
+      "ur": "زکوٰۃ کا مطلب ہے بڑھوتری اور پاکیزگی",
+      "fr": "La zakat veut dire croissance et purification",
+      "es": "La zakat significa crecimiento y purificación"
     },
     {
-      "arabic": "الشيطان يعدكم الفقر = عقلية الندرة - الزكاة بتكسرها وتزرع عقلية الوفرة والثقة في الرزاق",
-      "english": "Satan promises you poverty = scarcity mindset — Zakat breaks it and plants abundance mindset and trust in The Provider"
+      "arabic": "العطاء بيعلّم القلب يمسك المال بخفة",
+      "english": "Giving teaches the heart to hold money loosely",
+      "ur": "دینا دل کو مال ہلکے ہاتھ سے تھامنا سکھاتا ہے",
+      "fr": "Donner apprend au cœur à tenir l'argent avec légèreté",
+      "es": "Dar enseña al corazón a sostener el dinero con ligereza"
     },
     {
-      "arabic": "الفلوس زي الدم: وظيفتها تجري - لو تخزنت بتعمل جلطة (بخل، قلق، حسد)",
-      "english": "Money is like blood: its function is to flow — if hoarded it creates a clot (miserliness, anxiety, envy)"
-    },
-    {
-      "arabic": "الزكاة = حجامة للمال - بتسحب الدم الفاسد (الجشع) عشان الدم النضيف يجري",
-      "english": "Zakat = cupping therapy for money — draws out bad blood (greed) so clean blood flows"
-    },
-    {
-      "arabic": "إعلان استقلال: 'أنا أملك المال ولكن المال لا يملكني' - أنا السيد وهو الخادم",
-      "english": "Declaration of independence: 'I own money but money doesn't own me' — I'm the master and it's the servant"
-    },
-    {
-      "arabic": "2.5% بس - ربنا مش عايز فلوسك (هو الغني)، هو عايز قلبك ينضف من التعلق",
-      "english": "Just 2.5% — Allah doesn't want your money (He is The Rich), He wants your heart cleansed of attachment"
-    },
-    {
-      "arabic": "الزكاة مش ضريبة - دي بوليصة تأمين لثروتك ونفسيتك وبركة فلوسك",
-      "english": "Zakat isn't a tax — it's an insurance policy for your wealth, psychology, and the blessing in your money"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "instant-sadaqah",
-      "title": {
-        "arabic": "صدقة فورية",
-        "english": "Instant Sadaqah"
-      },
-      "action": {
-        "arabic": "افتح محفظتك أو تطبيق البنك بتاعك. طلع مبلغ (مهما كان بسيط) بنية 'تطهير المال وفك التعلق'.",
-        "english": "Open your wallet or banking app. Give an amount (however small) with the intention of 'purifying money and breaking attachment'."
-      },
-      "benefit": {
-        "arabic": "الفعل نفسه بيكسر عقلية الندرة وبيبعت رسالة للعقل الباطن: 'أنا واثق في الرزاق'",
-        "english": "The act itself breaks scarcity mindset and sends a message to the subconscious: 'I trust The Provider'"
-      }
-    },
-    {
-      "id": "give-with-purpose",
-      "title": {
-        "arabic": "ادي بهدف",
-        "english": "Give with Purpose"
-      },
-      "action": {
-        "arabic": "ماتديش الفلوس دي وخلاص.. حاول تطلعها لحد أنت عارف إنه محتاجها بجد، أو لمؤسسة بتعالج ناس غلابة.",
-        "english": "Don't just give the money randomly... try to give it to someone you know truly needs it, or to an organisation treating people in need."
-      },
-      "benefit": {
-        "arabic": "العطاء الموجه بيعمق الإحساس بالمسؤولية وبيخلي الصدقة أكتر تأثيراً على قلبك",
-        "english": "Purposeful giving deepens the sense of responsibility and makes the charity more impactful on your heart"
-      }
-    },
-    {
-      "id": "monitor-your-feeling",
-      "title": {
-        "arabic": "راقب إحساسك",
-        "english": "Monitor Your Feeling"
-      },
-      "action": {
-        "arabic": "راقب إحساسك وأنت بتضغط 'تحويل' أو بتمد إيدك. هل حسيت بوجع 'النقص'؟ ولا حسيت بقوة 'الاستغناء'؟",
-        "english": "Monitor your feeling as you press 'transfer' or extend your hand. Did you feel the pain of 'decrease'? Or the power of 'letting go'?"
-      },
-      "benefit": {
-        "arabic": "لو حسيت بوجع، يبقى أنت لسه محتاج تمرين.. كررها لحد ما تحس إنك 'أغنى' لما بتدي مش لما بتاخد",
-        "english": "If you felt pain, you still need training... repeat until you feel 'richer' when giving, not when taking"
-      }
+      "arabic": "اعطي بلطف وعلى قد طاقتك",
+      "english": "Give gently, within your means",
+      "ur": "نرمی سے دیں، اپنی استطاعت کے مطابق",
+      "fr": "Donne avec douceur, selon tes moyens",
+      "es": "Da con suavidad, según tus posibilidades"
     }
   ],
   "dailyAction": {
-    "arabic": "الزكاة فرض سنوي، بس إحنا عايزين نعيش المعنى ده النهاردة بـ 'صدقة' فورية.\n\nالتحدي: افتح محفظتك أو تطبيق البنك بتاعك. طلع مبلغ (مهما كان بسيط) بنية 'تطهير المال وفك التعلق'.\n\n• ماتديش الفلوس دي وخلاص.. حاول تطلعها لحد أنت عارف إنه محتاجها بجد، أو لمؤسسة بتعالج ناس غلابة.\n\n• والأهم: راقب إحساسك وأنت بتضغط 'تحويل' أو بتمد إيدك. هل حسيت بوجع 'النقص'؟ ولا حسيت بقوة 'الاستغناء'؟\n\n• لو حسيت بوجع، يبقى أنت لسه محتاج تمرين.. كررها لحد ما تحس إنك 'أغنى' لما بتدي، مش لما بتاخد.",
-    "english": "Zakat is an annual obligation, but we want to live this meaning today with an instant 'sadaqah'.\n\nThe challenge: Open your wallet or banking app. Give an amount (however small) with the intention of 'purifying money and breaking attachment'.\n\n• Don't just give randomly... try to give it to someone you know truly needs it, or to an organisation treating people in need.\n\n• Most importantly: monitor your feeling as you press 'transfer' or extend your hand. Did you feel the pain of 'decrease'? Or the power of 'letting go'?\n\n• If you felt pain, you still need training... repeat until you feel 'richer' when giving, not when taking."
+    "arabic": "النهاردة، اعطي عطية صغيرة لحد محتاج، بنفسك أو من خلال جمعية بتثق فيها. أي مبلغ يُحسب. وإنت بتعطي، لاحظ إحساسك. مفيش إحساس صح. بس لاحظ. واعطي بس اللي مريح لك.",
+    "english": "Today, give one small gift to someone who needs it, in person or through a charity you trust. Any amount counts. As you give, notice how it feels. There is no right feeling. Just notice. Give only what is comfortable for you.",
+    "ur": "آج کسی ضرورت مند کو ایک چھوٹا سا تحفہ دیں، خود یا کسی بھروسے مند ادارے کے ذریعے۔ کوئی بھی رقم شمار ہوتی ہے۔ دیتے وقت دیکھیں کہ کیسا لگ رہا ہے۔ کوئی صحیح احساس نہیں ہوتا۔ بس محسوس کریں۔ اتنا ہی دیں جتنا آپ کے لیے آسان ہو۔",
+    "fr": "Aujourd'hui, fais un petit don à quelqu'un qui en a besoin, en personne ou par une association de confiance. Toute somme compte. En donnant, remarque ce que tu ressens. Il n'y a pas de bon sentiment. Remarque, c'est tout. Ne donne que ce qui est confortable pour toi.",
+    "es": "Hoy, haz un pequeño regalo a alguien que lo necesite, en persona o a través de una organización de confianza. Cualquier cantidad cuenta. Mientras das, fíjate en cómo se siente. No hay un sentimiento correcto. Solo observa. Da únicamente lo que te resulte cómodo."
   },
   "conclusion": {
-    "arabic": "الخلاصة: الزكاة مش ضريبة بتدفعها للحكومة الإلهية. الزكاة عملية 'تأمين' شاملة لثروتك ونفسيتك. هي البوليصة اللي بتضمن إن فلوسك تفضل 'طيبة' وفيها بركة، وإن قلبك يفضل 'حر' مش مربوط بحبل الخوف من بكرة.",
-    "english": "Conclusion: Zakat isn't a tax you pay to the divine government. Zakat is a comprehensive 'insurance' operation for your wealth and psychology. It's the policy that guarantees your money stays 'wholesome' and blessed, and your heart stays 'free' not tied to the rope of fear of tomorrow."
+    "arabic": "الزكاة مش بس دفع. هي طريقة تخلي المال يكبر لطف، والقلب يخف.",
+    "english": "Zakat is not only a payment. It is a way for money to grow into kindness and for the heart to grow lighter.",
+    "ur": "زکوٰۃ صرف ادائیگی نہیں ہے۔ یہ اس کا ایک طریقہ ہے کہ مال مہربانی میں بدل جائے اور دل ہلکا ہو جائے۔",
+    "fr": "La zakat n'est pas seulement un paiement. C'est une manière de laisser l'argent grandir en bonté et le cœur s'alléger.",
+    "es": "La zakat no es solo un pago. Es una manera de que el dinero crezca en bondad y de que el corazón se aligere."
   },
   "prevEntry": "day-17-soul-detox-dopamine",
   "nextEntry": "day-19-giving-psychology"

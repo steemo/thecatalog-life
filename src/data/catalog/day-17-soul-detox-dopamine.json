@@ -2,217 +2,170 @@
   "id": "day-17-soul-detox-dopamine",
   "slug": "day-17-soul-detox-dopamine",
   "day": 17,
+  "theme": "gentle",
+  "illustration": "stream",
   "title": {
-    "arabic": "صايم عن الأكل.. بس فاطر على 'دوبامين'؟",
-    "english": "Fasting from Food... But Bingeing on Dopamine?"
+    "arabic": "إيه اللي بنأكّله لعينينا وودانا وقلوبنا؟",
+    "english": "What Do We Feed Our Eyes, Ears and Heart?",
+    "ur": "ہم اپنی آنکھوں، کانوں اور دل کو کیا کھلاتے ہیں؟",
+    "fr": "De quoi nourrissons-nous nos yeux, nos oreilles et notre cœur ?",
+    "es": "¿De qué alimentamos a nuestros ojos, oídos y corazón?"
   },
   "subtitle": {
-    "arabic": "ديتوكس الروح - إدارة المدخلات",
-    "english": "Soul Detox - Managing Your Inputs"
+    "arabic": "الصيام أكبر من الأكل",
+    "english": "Fasting is more than food",
+    "ur": "روزہ صرف کھانے پینے کا نام نہیں",
+    "fr": "Le jeûne, c'est plus que la nourriture",
+    "es": "El ayuno es más que comida"
   },
   "metadata": {
     "day": 17,
     "type": "concept",
-    "readTime": 11,
+    "readTime": 5,
     "tags": [
-      { "arabic": "الدوبامين", "english": "dopamine" },
-      { "arabic": "التخلص-من-السموم", "english": "detox" },
-      { "arabic": "وسائل-التواصل", "english": "social-media" },
-      { "arabic": "المدخلات", "english": "inputs" },
-      { "arabic": "الجدار-الناري", "english": "firewall" },
-      { "arabic": "صيام-الحواس", "english": "senses-fasting" },
-      { "arabic": "القمامة-تدخل-قمامة-تخرج", "english": "garbage-in-garbage-out" }
+      {
+        "arabic": "صفاء القلب",
+        "english": "a calm heart",
+        "ur": "دل کا سکون",
+        "fr": "un cœur calme",
+        "es": "un corazón en calma"
+      },
+      {
+        "arabic": "اللسان",
+        "english": "speech",
+        "ur": "زبان",
+        "fr": "paroles",
+        "es": "palabras"
+      },
+      {
+        "arabic": "الهدوء",
+        "english": "quiet",
+        "ur": "خاموشی",
+        "fr": "calme",
+        "es": "calma"
+      }
     ]
   },
   "hook": {
-    "arabic": "في عالم البرمجة، فيه قاعدة ذهبية بتقول: 'بيانات غلط تدخل، نتايج غلط تطلع'. يعني لو دخلت للكمبيوتر بيانات غلط، هيطلعلك نتايج غلط مهما كان المعالج قوي.\n\nولله المثل الأعلى.. تعال نطبق القاعدة دي على 'الماكينة البشرية' في رمضان.",
-    "english": "In the programming world, there's a golden rule: 'Garbage In, Garbage Out'. If you feed the computer wrong data, it'll give you wrong results no matter how powerful the processor.\n\nAnd to Allah belongs the highest example... let's apply this rule to the 'human machine' in Ramadan."
+    "arabic": "بنهتم بإيه بيدخل بطوننا. بس عينينا وودانا وقلوبنا كمان بتاخد حاجات طول اليوم: أخبار وخناقات ومقارنات ودوشة. وبعضها بيسيبنا تقال وتعبانين.",
+    "english": "We care about what goes into our stomachs. But our eyes, ears and hearts also take things in all day: news, arguments, comparisons, noise. Some of it leaves us feeling heavy and tired.",
+    "ur": "ہم دھیان رکھتے ہیں کہ ہمارے پیٹ میں کیا جا رہا ہے۔ مگر ہماری آنکھیں، کان اور دل بھی سارا دن کچھ نہ کچھ لے رہے ہوتے ہیں: خبریں، بحثیں، مقابلے، شور۔ ان میں سے کچھ ہمیں بوجھل اور تھکا ہوا چھوڑ جاتا ہے۔",
+    "fr": "Nous faisons attention à ce qui entre dans notre estomac. Mais nos yeux, nos oreilles et notre cœur reçoivent aussi toute la journée : des nouvelles, des disputes, des comparaisons, du bruit. Une partie de tout cela nous laisse lourds et fatigués.",
+    "es": "Cuidamos lo que entra en nuestro estómago. Pero nuestros ojos, oídos y corazón también reciben cosas todo el día: noticias, discusiones, comparaciones, ruido. Parte de todo eso nos deja pesados y cansados."
   },
   "mainConcept": {
-    "arabic": "أنت مانع عن جسمك الأكل والشرب (مدخلات المعدة). ممتاز. بس في نفس الوقت، سايب عينك وودنك ودماغك مفتوحين على البحري لـ 'مدخلات' تانية أخطر بكتير:\n\n• ساعات طويلة من التصفح العشوائي على السوشيال ميديا.\n• أخبار كوارث وحروب بتعلي التوتر.\n• نميمة، خوض في أعراض، وترندات تافهة (لغو).\n• مقارنات مستمرة بحياة ناس تانية (حياة مزيفة).\n\nالنتيجة؟ صيام جسدي.. وتخمة عقلية! بتحس إن دماغك 'تقيلة'، أعصابك محروقة، ومعندكش ذرة خشوع في الصلاة.\n\nليه؟ لأنك بتعمل صيام للمعدة، بس بتعمل شراهة للمخ بداتا مسممة.",
-    "english": "You're blocking food and drink from your body (stomach inputs). Excellent. But at the same time, you've left your eyes, ears, and brain wide open to 'inputs' far more dangerous:\n\n• Hours of doom scrolling on social media.\n• Disaster and war news raising your stress.\n• Gossip, backbiting, and trivial trends (idle talk).\n• Constant comparisons with other people's lives (fake lives).\n\nThe result? Physical fasting... and mental bingeing! Your brain feels 'heavy', nerves are fried, and you haven't got an atom of khushoo in prayer.\n\nWhy? Because you're fasting with your stomach, but binge-eating with your brain on poisoned data."
+    "arabic": "الصيام ممكن يكون أكتر من ترك الأكل. ممكن كمان يكون راحة لطيفة من اللي بيشوّش القلب: الكلام الجارح والتصفح اللي مبيخلصش والغيبة. لما نديّ القلب شوية هدوء، بيعرف يتنفس.",
+    "english": "Fasting can be more than leaving food. It can also be a gentle break from things that disturb the heart: harsh words, endless scrolling, gossip. When we give the heart some quiet, it can breathe.",
+    "ur": "روزہ کھانا چھوڑنے سے بڑھ کر بھی ہو سکتا ہے۔ یہ ان چیزوں سے ایک نرم وقفہ بھی ہو سکتا ہے جو دل کو بے چین کرتی ہیں: تلخ باتیں، نہ ختم ہونے والی اسکرولنگ، غیبت۔ جب ہم دل کو تھوڑی خاموشی دیتے ہیں تو وہ سانس لے پاتا ہے۔",
+    "fr": "Le jeûne peut être plus que renoncer à la nourriture. Il peut aussi être une pause douce loin de ce qui trouble le cœur : les paroles dures, le défilement sans fin, les médisances. Quand nous donnons un peu de calme au cœur, il peut respirer.",
+    "es": "El ayuno puede ser más que dejar la comida. También puede ser un descanso suave de lo que inquieta al corazón: palabras duras, desplazarse sin fin por las pantallas, los chismes. Cuando le damos un poco de calma al corazón, puede respirar."
   },
   "sections": [
     {
-      "id": "cheap-dopamine",
+      "id": "what-reaches",
       "title": {
-        "arabic": "الدوبامين الرخيص",
-        "english": "Cheap Dopamine"
+        "arabic": "اللي بيوصل للقلب",
+        "english": "What Reaches the Heart",
+        "ur": "جو دل تک پہنچتا ہے",
+        "fr": "Ce qui atteint le cœur",
+        "es": "Lo que llega al corazón"
       },
       "content": {
-        "arabic": "المشكلة البيولوجية هنا إن المخ بيتعود على 'الدوبامين الرخيص'.\n\nأي إعجاب، أي فيديو قصير، أي خناقة في التعليقات.. بتدي مخك 'جرعة دوبامين' سريعة وسهلة.\n\nمع الوقت، المخ بيكسل يبذل مجهود عشان ياخد 'دوبامين غالي' (زي اللي بييجي من الخشوع، أو قراءة القرآن، أو الإنجاز في الشغل).\n\nفبتبقى صايم عن الأكل، بس 'مدمن' للموبايل بشكل مرضي.",
-        "english": "The biological problem here is that the brain gets addicted to 'cheap dopamine'.\n\nAny like, any short video, any argument in the comments... gives your brain a quick and easy 'dopamine hit'.\n\nOver time, the brain becomes too lazy to put in effort for 'expensive dopamine' (like the kind from khushoo, reading Quran, or achieving at work).\n\nSo you're fasting from food, but pathologically 'addicted' to your phone."
+        "arabic": "الجدول بيفضل صافي طول ما مفيش طين بيتصب فيه. كده اللي بنشوفه وبنسمعه طول اليوم بيأثر على إحساسنا. لو بتحس بقلق بعد الموبايل، يمكن قلبك عايز شوية هدوء. ناس كتير بتلاحظ ده.",
+        "english": "A stream stays clear when nothing muddy is poured into it. In the same way, what we see and hear all day shapes how we feel. If you often feel restless after using your phone, your heart may be asking for some quiet. Many people notice this.",
+        "ur": "ندی اس وقت تک صاف رہتی ہے جب تک اس میں گدلا پانی نہ ڈالا جائے۔ اسی طرح جو ہم سارا دن دیکھتے اور سنتے ہیں وہ ہمارے احساسات کو بناتا ہے۔ اگر فون استعمال کرنے کے بعد آپ اکثر بے چین ہو جاتے ہیں تو شاید آپ کا دل کچھ خاموشی مانگ رہا ہے۔ بہت سے لوگ یہ محسوس کرتے ہیں۔",
+        "fr": "Un ruisseau reste clair tant qu'on n'y verse rien de boueux. De la même façon, ce que nous voyons et entendons toute la journée influence ce que nous ressentons. X ton cœur te demande peut-être un peu de calme. Beaucoup de gens le remarquent.",
+        "es": "Un arroyo se mantiene claro mientras no le echan nada de barro. Del mismo modo, lo que vemos y oímos todo el día influye en cómo nos sentimos. Si a menudo sientes inquietud tras usar el móvil, quizá tu corazón te pide algo de calma. Mucha gente lo nota."
       }
     },
     {
-      "id": "catalog-rule-falsehood",
+      "id": "shield",
       "title": {
-        "arabic": "الكتالوج: من لم يدع قول الزور",
-        "english": "The Catalog: Whoever Doesn't Leave False Speech"
+        "arabic": "درع لليوم",
+        "english": "A Shield for the Day",
+        "ur": "دن کی ایک ڈھال",
+        "fr": "Un bouclier pour la journée",
+        "es": "Un escudo para el día"
       },
       "content": {
-        "arabic": "عشان كدة النبي ﷺ حط قاعدة صارمة جداً في الكتالوج: 'مَن لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ... فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَن يَدَعَ طَعَامَهُ وَشَرَابَهُ'.\n\nالحديث ده مرعب. معناه إن الصيام مش 'جوع' وخلاص.\n\nالله مش عايز يعذبك بمنع الأكل.. الله عايز يعملك تحديث للنظام.\n\nلو أنت لسه بتكذب، وبتغتاب، وعينك بتشوف حرام، ولسانك بيقول كلام جارح.. يبقى أنت مافهمتش الهدف من الصيام.\n\nأنت مجرد واحد 'مضرب عن الطعام'، مش 'صائم'.",
-        "english": "That's why the Prophet ﷺ set a very strict rule in the catalog: 'Whoever does not leave false speech and acting upon it... Allah has no need for him to leave his food and drink'.\n\nThis hadith is terrifying. It means fasting isn't just 'hunger' and that's it.\n\nAllah doesn't want to torture you by banning food... Allah wants to give you a software update.\n\nIf you're still lying, backbiting, your eyes seeing what's forbidden, and your tongue saying hurtful words... then you haven't understood the purpose of fasting.\n\nYou're just someone 'on a hunger strike', not 'fasting'."
+        "arabic": "النبي ﷺ قال: 'الصيام جُنّة. فإذا كان يوم صوم أحدكم فلا يرفث ولا يصخب، فإن سابّه أحد أو قاتله فليقل: إني امرؤ صائم.' (البخاري ومسلم) الصيام ممكن يحمي لساننا وعينينا وأعصابنا كمان.",
+        "english": "The Prophet ﷺ said: 'Fasting is a shield. So on a day when one of you is fasting, let him not speak badly or shout. And if someone insults him or wants to fight him, let him say: I am fasting.' (Bukhari and Muslim) A fast can protect our tongue, our eyes and our temper too.",
+        "ur": "نبی ﷺ نے فرمایا: 'روزہ ڈھال ہے۔ جب تم میں سے کسی کے روزے کا دن ہو تو وہ بری بات نہ کرے اور شور نہ مچائے۔ اگر کوئی اسے برا بھلا کہے یا لڑنا چاہے تو وہ کہے: میں روزے سے ہوں۔' (بخاری اور مسلم) روزہ ہماری زبان، ہماری نظر اور ہمارے مزاج کی بھی حفاظت کر سکتا ہے۔",
+        "fr": "Le Prophète ﷺ a dit : « Le jeûne est un bouclier. Le jour où l'un de vous jeûne, qu'il ne tienne pas de propos grossiers et qu'il ne crie pas. Et si quelqu'un l'insulte ou veut se battre avec lui, qu'il dise : je jeûne. » (Boukhari et Mouslim) Un jeûne peut protéger aussi notre langue, nos yeux et notre humeur.",
+        "es": "El Profeta ﷺ dijo: «El ayuno es un escudo. El día en que uno de vosotros ayune, que no hable mal ni grite. Y si alguien lo insulta o quiere pelear con él, que diga: estoy ayunando». (Bujari y Muslim) Un ayuno puede proteger también nuestra lengua, nuestros ojos y nuestro carácter."
       }
     },
     {
-      "id": "senses-firewall",
+      "id": "gentle-fast-senses",
       "title": {
-        "arabic": "صيام الجوارح - جدار الحماية الحقيقي",
-        "english": "Fasting of the Senses - The Real Firewall"
+        "arabic": "صيام لطيف للحواس",
+        "english": "A Gentle Fast for the Senses",
+        "ur": "حواس کا نرم روزہ",
+        "fr": "Un jeûne tout doux pour les sens",
+        "es": "Un ayuno suave para los sentidos"
       },
       "content": {
-        "arabic": "الصيام الحقيقي في الكتالوج هو إنك تشغل جدار حماية على حواسك:\n\nالعين: بتصوم عن أي منظر يغضب ربنا أو يثير الشهوة.\nاللسان: بيصوم عن الغيبة، والشتيمة، والكلام اللي ملوش لازمة (اللغو).\nالقلب: بيصوم عن الحقد والحسد والغل.\n\nلما بتمنع 'المدخلات السامة' دي، الروح بتبدأ تتنفس. الذاكرة العشوائية بتفضى، فبتقدر تركز في الصلاة، وتقدر تحس بطعم القرآن.",
-        "english": "The real fasting in the catalog is activating a firewall on your senses:\n\nEyes: fast from any sight that angers Allah or arouses desire.\nTongue: fasts from backbiting, insults, and unnecessary talk (idle speech).\nHeart: fasts from grudges, envy, and malice.\n\nWhen you block these 'toxic inputs', the soul starts breathing. The RAM clears, so you can focus in prayer, and you can taste the flavour of the Quran."
-      }
-    }
-  ],
-  "analogies": [
-    {
-      "id": "garbage-in-garbage-out",
-      "title": {
-        "arabic": "بيانات غلط تدخل، نتايج غلط تطلع",
-        "english": "Garbage In, Garbage Out"
-      },
-      "description": {
-        "arabic": "في البرمجة، لو دخلت بيانات غلط للكمبيوتر، هيطلع نتايج غلط مهما كان المعالج قوي.",
-        "english": "In programming, if you feed wrong data to the computer, it gives wrong results no matter how powerful the processor."
-      },
-      "example": {
-        "arabic": "أنت صايم عن الأكل بس سايب عينك وودنك مفتوحين على مدخلات سامة. صيام جسدي وتخمة عقلية.",
-        "english": "You're fasting from food but leaving eyes and ears open to toxic inputs. Physical fasting and mental bingeing."
+        "arabic": "العينين: بصّ على اللي لطيف وحلو. اللسان: اتكلم بلطف، وسيب الغيبة. القلب: سيب ضغينة، شوية شوية. مش لازم تعمل الكل. حتى واحدة بس بداية حلوة.",
+        "english": "Eyes: look at what is kind and good. Tongue: speak gently, and leave out gossip. Heart: let go of a grudge, a little at a time. You do not need to do it all. Even one of these is a good start.",
+        "ur": "آنکھیں: اس پر نظر ڈالیں جو اچھا اور نرم ہو۔ زبان: نرمی سے بات کریں اور غیبت چھوڑ دیں۔ دل: کسی کینے کو تھوڑا تھوڑا کر کے جانے دیں۔ سب کچھ کرنا ضروری نہیں۔ ان میں سے ایک بھی اچھی شروعات ہے۔",
+        "fr": "Les yeux : regarde ce qui est bon et doux. La langue : parle avec douceur, et laisse de côté les médisances. Le cœur : lâche une rancune, petit à petit. Tu n'as pas besoin de tout faire. Une seule de ces choses est déjà un bon début.",
+        "es": "Los ojos: mira lo que es bueno y amable. La lengua: habla con suavidad y deja a un lado los chismes. El corazón: suelta un rencor, poco a poco. No hace falta hacerlo todo. Con una sola de estas cosas ya es un buen comienzo."
       }
     },
     {
-      "id": "cheap-vs-expensive-dopamine",
+      "id": "quiet-hour",
       "title": {
-        "arabic": "دوبامين رخيص ودوبامين غالي",
-        "english": "Cheap vs Expensive Dopamine"
+        "arabic": "ساعة هادية هدية",
+        "english": "A Quiet Hour Is a Gift",
+        "ur": "ایک پرسکون گھنٹہ تحفہ ہے",
+        "fr": "Une heure de calme est un cadeau",
+        "es": "Una hora tranquila es un regalo"
       },
-      "description": {
-        "arabic": "المخ بيتعود على الدوبامين الرخيص (إعجابات، فيديوهات قصيرة) وبيكسل عن الدوبامين الغالي (خشوع، قرآن، إنجاز).",
-        "english": "Brain gets addicted to cheap dopamine (likes, short videos) and becomes too lazy for expensive dopamine (khushoo, Quran, achievement)."
-      },
-      "example": {
-        "arabic": "صايم عن الأكل بس 'مدمن' للموبايل. المعدة فاضية والمخ متخم بداتا مسممة.",
-        "english": "Fasting from food but 'addicted' to phone. Stomach empty and brain stuffed with poisoned data."
-      }
-    },
-    {
-      "id": "hunger-strike-vs-fasting",
-      "title": {
-        "arabic": "مضرب عن الطعام ولا صائم؟",
-        "english": "Hunger Strike or Fasting?"
-      },
-      "description": {
-        "arabic": "لو لسه بتكذب وبتغتاب وعينك بتشوف حرام، أنت مجرد 'مضرب عن الطعام' مش 'صائم'.",
-        "english": "If you're still lying, backbiting, and eyes seeing forbidden things, you're just 'on a hunger strike' not 'fasting'."
-      },
-      "example": {
-        "arabic": "الله مش عايز يعذبك بمنع الأكل. الله عايز يعملك تحديث للنظام. الصيام فرصة مش عقوبة.",
-        "english": "Allah doesn't want to torture you by banning food. Allah wants to give you a software update. Fasting is an opportunity not punishment."
-      }
-    },
-    {
-      "id": "senses-firewall",
-      "title": {
-        "arabic": "جدار الحماية",
-        "english": "The Firewall"
-      },
-      "description": {
-        "arabic": "الصيام الحقيقي = تشغيل جدار حماية على العين واللسان والقلب.",
-        "english": "Real fasting = activating a firewall on eyes, tongue, and heart."
-      },
-      "example": {
-        "arabic": "لما بتمنع المدخلات السامة، الذاكرة العشوائية بتفضى، فبتقدر تركز في الصلاة وتحس بطعم القرآن.",
-        "english": "When you block toxic inputs, the RAM clears, so you can focus in prayer and taste the flavour of the Quran."
+      "content": {
+        "arabic": "كتير مننا بيقضي الساعة قبل المغرب على الموبايل، جعان وتعبان. الساعة دي ممكن تبقى وقت هادي: مشي قصير، قعدة مع الأهل، شوية قرآن أو دعاء. الهدوء مش فراغ. هو مليان سلام.",
+        "english": "Many of us spend the hour before sunset on our phones, hungry and tired. That hour can be quiet time instead: a short walk, sitting with family, reading a little Quran or making du'aa. Quiet is not emptiness. It is full of peace.",
+        "ur": "ہم میں سے بہت سے لوگ غروب سے پہلے کا گھنٹہ بھوکے اور تھکے ہوئے فون پر گزارتے ہیں۔ یہ گھنٹہ پرسکون وقت بھی بن سکتا ہے: ایک چھوٹی سی سیر، گھر والوں کے ساتھ بیٹھنا، تھوڑا قرآن پڑھنا یا دعا کرنا۔ خاموشی خالی پن نہیں ہے۔ یہ سکون سے بھری ہوتی ہے۔",
+        "fr": "Beaucoup d'entre nous passent l'heure avant le coucher du soleil sur leur téléphone, affamés et fatigués. Cette heure peut devenir un temps calme : une courte promenade, un moment en famille, un peu de Coran ou une du'aa. Le calme n'est pas du vide. Il est plein de paix.",
+        "es": "Muchos pasamos la hora antes de la puesta del sol con el móvil, con hambre y cansancio. Esa hora puede ser un tiempo tranquilo: un paseo corto, estar con la familia, leer un poco de Corán o hacer una du'a. La calma no es vacío. Está llena de paz."
       }
     }
   ],
   "keyTakeaways": [
     {
-      "arabic": "بيانات غلط تدخل، نتايج غلط تطلع - لو مدخلات حواسك سامة، مخرجات روحك هتكون سامة",
-      "english": "Garbage in, garbage out — if your senses' inputs are toxic, your soul's outputs will be toxic"
+      "arabic": "اللي بنشوفه وبنسمعه بيأثر على إحساسنا",
+      "english": "What we see and hear shapes how we feel",
+      "ur": "جو ہم دیکھتے اور سنتے ہیں وہ ہمارے احساسات کو بناتا ہے",
+      "fr": "Ce que nous voyons et entendons influence ce que nous ressentons",
+      "es": "Lo que vemos y oímos influye en cómo nos sentimos"
     },
     {
-      "arabic": "صيام جسدي + تخمة عقلية = صيام ناقص - المعدة فاضية والمخ متخم بداتا مسممة",
-      "english": "Physical fasting + mental bingeing = incomplete fasting — stomach empty and brain stuffed with poisoned data"
+      "arabic": "الصيام ممكن يحمي لساننا وعينينا وأعصابنا",
+      "english": "Fasting can protect our tongue, our eyes and our temper",
+      "ur": "روزہ ہماری زبان، نظر اور مزاج کی حفاظت کر سکتا ہے",
+      "fr": "Le jeûne peut protéger notre langue, nos yeux et notre humeur",
+      "es": "El ayuno puede proteger nuestra lengua, nuestros ojos y nuestro carácter"
     },
     {
-      "arabic": "المخ بيتعود على الدوبامين الرخيص وبيكسل عن الدوبامين الغالي (خشوع، قرآن، إنجاز)",
-      "english": "Brain gets addicted to cheap dopamine and becomes lazy about expensive dopamine (khushoo, Quran, achievement)"
-    },
-    {
-      "arabic": "'من لم يدع قول الزور' - لو لسه بتكذب وبتغتاب يبقى أنت 'مضرب عن الطعام' مش 'صائم'",
-      "english": "'Whoever doesn't leave false speech' — if still lying and backbiting you're 'on hunger strike' not 'fasting'"
-    },
-    {
-      "arabic": "الله مش عايز يعذبك بمنع الأكل - الله عايز يعملك تحديث للنظام",
-      "english": "Allah doesn't want to torture you by banning food — Allah wants to give you a software update"
-    },
-    {
-      "arabic": "صيام الجوارح = جدار حماية على العين واللسان والقلب - المدخلات السامة بتخنق الروح",
-      "english": "Fasting of senses = firewall on eyes, tongue, and heart — toxic inputs suffocate the soul"
-    },
-    {
-      "arabic": "مش منطقي تنظف الهاردوير (جسمك) وتسيب السوفتوير (روحك) مليان فيروسات",
-      "english": "It makes no sense to clean the hardware (body) and leave the software (soul) full of viruses"
-    }
-  ],
-  "practicalSteps": [
-    {
-      "id": "golden-hour",
-      "title": {
-        "arabic": "الساعة الذهبية",
-        "english": "The Golden Hour"
-      },
-      "action": {
-        "arabic": "الساعة اللي قبل المغرب هتكون منطقة ممنوع فيها الموبايل. ارمي الموبايل في أوضة تانية.",
-        "english": "The hour before Maghrib will be a no-phone zone. Throw the phone in another room."
-      },
-      "benefit": {
-        "arabic": "الساعة دي 'أخطر ساعة' - عادة بنضيعها على الموبايل عشان الجوع. تحويلها لعبادة بيغير كل حاجة",
-        "english": "This hour is the 'most critical hour' — usually wasted on phone due to hunger. Converting it to worship changes everything"
-      }
-    },
-    {
-      "id": "fill-the-void",
-      "title": {
-        "arabic": "املا الفراغ",
-        "english": "Fill the Void"
-      },
-      "action": {
-        "arabic": "اقعد الساعة دي مع نفسك، أو مع أهلك، أو اقرأ قرآن، أو ادعي.",
-        "english": "Spend this hour with yourself, with your family, reading Quran, or making du'aa."
-      },
-      "benefit": {
-        "arabic": "بتستبدل الدوبامين الرخيص بدوبامين غالي - وبتدرب مخك يرجع يستطعم العبادة",
-        "english": "You replace cheap dopamine with expensive dopamine — training your brain to taste worship again"
-      }
-    },
-    {
-      "id": "notice-the-calm",
-      "title": {
-        "arabic": "لاحظ الهدوء",
-        "english": "Notice the Calm"
-      },
-      "action": {
-        "arabic": "لاحظ الهدوء والسكينة اللي هتنزل عليك وأنت بتفطر، بدل التشتت والصداع المعتاد.",
-        "english": "Notice the calm and tranquility that descends on you while breaking fast, instead of the usual distraction and headache."
-      },
-      "benefit": {
-        "arabic": "الوعي بالفرق بيحفزك تكرر التجربة وبيثبت لمخك إن الهدوء أحلى من التشتت",
-        "english": "Awareness of the difference motivates you to repeat the experience and proves to your brain that calm is sweeter than distraction"
-      }
+      "arabic": "ساعة هادية هدية للقلب",
+      "english": "A quiet hour is a gift to the heart",
+      "ur": "ایک پرسکون گھنٹہ دل کے لیے تحفہ ہے",
+      "fr": "Une heure de calme est un cadeau pour le cœur",
+      "es": "Una hora tranquila es un regalo para el corazón"
     }
   ],
   "dailyAction": {
-    "arabic": "عارف إن صعب أقولك 'اقفل السوشيال ميديا' تماماً. بس النهاردة هنعمل تحدي 'الساعة الذهبية'.\n\nالتحدي: الساعة اللي قبل المغرب دي 'أخطر ساعة'. عادة بنقضيها ماسكين الموبايل بنضيع وقت عشان الجوع، أو بنتفرج على برامج مقالب.\n\n• النهاردة، الساعة دي هتكون منطقة ممنوع فيها الموبايل. ارمي الموبايل في أوضة تانية.\n\n• اقعد الساعة دي مع نفسك، أو مع أهلك، أو اقرأ قرآن، أو ادعي.\n\n• جرب تعمل 'صيام إلكتروني' لمدة 60 دقيقة بس قبل الفطار.\n\n• لاحظ الهدوء والسكينة اللي هتنزل عليك وأنت بتفطر، بدل التشتت والصداع المعتاد.",
-    "english": "I know it's hard to tell you 'close social media' completely. But today we'll do the 'Golden Hour' challenge.\n\nThe challenge: The hour before Maghrib is the 'most critical hour'. We usually spend it holding our phones wasting time because of hunger, or watching prank shows.\n\n• Today, this hour will be a no-phone zone. Throw the phone in another room.\n\n• Spend this hour with yourself, with your family, reading Quran, or making du'aa.\n\n• Try an 'electronic fast' for just 60 minutes before iftar.\n\n• Notice the calm and tranquility that descends on you while breaking fast, instead of the usual distraction and headache."
+    "arabic": "النهاردة اختار ساعة، ممكن الساعة قبل المغرب، وحط موبايلك في أوضة تانية. اقضيها مع أهلك، أو مع مصحف، أو مع دعاء، أو في هدوء بس. لاحظ إحساس قلبك بعدها. ولو صعب، حتى ٢٠ دقيقة بداية كويسة.",
+    "english": "Today, choose one hour, perhaps the hour before sunset, and put your phone in another room. Spend it with your family, with a Quran, with a du'aa, or simply in quiet. Notice how your heart feels afterwards. If it is hard, even twenty minutes is a good start.",
+    "ur": "آج ایک گھنٹہ چنیں، شاید غروب سے پہلے کا گھنٹہ، اور فون کسی دوسرے کمرے میں رکھ دیں۔ اسے گھر والوں کے ساتھ، قرآن کے ساتھ، دعا کے ساتھ، یا بس خاموشی میں گزاریں۔ بعد میں دیکھیں آپ کا دل کیسا محسوس کرتا ہے۔ اگر مشکل لگے تو بیس منٹ بھی اچھی شروعات ہیں۔",
+    "fr": "Aujourd'hui, choisis une heure, peut-être l'heure avant le coucher du soleil, et pose ton téléphone dans une autre pièce. Passe-la avec ta famille, avec un Coran, avec une du'aa, ou simplement dans le calme. Remarque comment ton cœur se sent ensuite. Si c'est difficile, même vingt minutes sont un bon début.",
+    "es": "Hoy elige una hora, quizá la hora antes de la puesta del sol, y deja el móvil en otra habitación. Pásala con tu familia, con un Corán, con una du'a, o simplemente en calma. Fíjate en cómo se siente tu corazón después. Si te cuesta, incluso veinte minutos son un buen comienzo."
   },
   "conclusion": {
-    "arabic": "الخلاصة: مش منطقي تنظف 'الهاردوير' (جسمك) من السموم، وتسيب 'السوفتوير' (روحك) مليان فيروسات. الصيام فرصة إنك تفطم نفسك عن 'الدوبامين الرخيص' وترجع تستطعم 'حلاوة الإيمان'.",
-    "english": "Conclusion: It makes no sense to clean the 'hardware' (your body) from toxins, and leave the 'software' (your soul) full of viruses. Fasting is an opportunity to wean yourself off 'cheap dopamine' and taste 'the sweetness of faith' again."
+    "arabic": "القلب اللي ياخد هدوء بيسمع نفسه، وبيسمع ربنا، بوضوح أكتر.",
+    "english": "A heart that is given quiet can hear itself, and Allah, more clearly.",
+    "ur": "جس دل کو خاموشی ملتی ہے وہ اپنی آواز اور اللہ کی طرف سے آنے والی بات زیادہ صاف سن پاتا ہے۔",
+    "fr": "Un cœur à qui l'on offre du calme s'entend lui-même, et entend Allah, plus clairement.",
+    "es": "Un corazón al que se le da calma se escucha a sí mismo, y escucha a Allah, con más claridad."
   },
   "prevEntry": "day-16-autophagy-maintenance",
   "nextEntry": "day-18-zakat-detachment"
