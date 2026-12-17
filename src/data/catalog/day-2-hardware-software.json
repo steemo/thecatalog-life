@@ -6,11 +6,17 @@
   "illustration": "roots",
   "title": {
     "arabic": "ليه حاسس إني مشدود في اتجاهين؟",
-    "english": "Why Do I Feel Pulled Two Ways?"
+    "english": "Why Do I Feel Pulled Two Ways?",
+    "ur": "مجھے دو طرف کھنچاؤ کیوں محسوس ہوتا ہے؟",
+    "fr": "Pourquoi deux voix s'opposent-elles en moi ?",
+    "es": "¿Por qué siento dos voces dentro de mí?"
   },
   "subtitle": {
     "arabic": "أنت مش مكسور، أنت متصمم بجانبين",
-    "english": "You are not broken. You are made with two sides"
+    "english": "You are not broken. You are made with two sides",
+    "ur": "آپ ٹوٹے ہوئے نہیں ہیں، آپ کے دو پہلو ہیں",
+    "fr": "Il n'y a rien de cassé en toi. Tu as deux côtés",
+    "es": "Nada en ti está roto. Tienes dos lados"
   },
   "metadata": {
     "day": 2,
@@ -19,104 +25,164 @@
     "tags": [
       {
         "arabic": "الجسد-والروح",
-        "english": "body-and-soul"
+        "english": "body-and-soul",
+        "ur": "جسم اور روح",
+        "fr": "corps et âme",
+        "es": "cuerpo y alma"
       },
       {
         "arabic": "التوازن",
-        "english": "balance"
+        "english": "balance",
+        "ur": "توازن",
+        "fr": "équilibre",
+        "es": "equilibrio"
       },
       {
         "arabic": "فهم-الذات",
-        "english": "knowing-yourself"
+        "english": "knowing-yourself",
+        "ur": "خود کو جاننا",
+        "fr": "se connaître",
+        "es": "conocerse"
       }
     ]
   },
   "hook": {
     "arabic": "في أيام بتحس إنك جاهز تعمل حاجة كبيرة. وفي أيام تانية عايز تفضل في السرير ومتعملش حاجة. ليه حاسس إن جواك صوتين؟",
-    "english": "Some days you feel ready to do something great. Other days you want to stay in bed and do nothing. Why does it feel like there are two voices inside you?"
+    "english": "Some days you feel ready to do something great. Other days you want to stay in bed and do nothing. Why does it feel like there are two voices inside you?",
+    "ur": "کچھ دن آپ کو لگتا ہے کہ آپ کچھ بڑا کرنے کے لیے تیار ہیں۔ کچھ دن بس بستر میں پڑے رہنے کو جی چاہتا ہے۔ ایسا کیوں لگتا ہے جیسے اندر دو آوازیں ہیں؟",
+    "fr": "Certains jours, l'envie de faire quelque chose de grand est là. D'autres jours, tu veux juste rester au lit sans rien faire. Pourquoi a-t-on l'impression d'avoir deux voix en soi ?",
+    "es": "Algunos días sientes ganas de hacer algo grande. Otros días solo quieres quedarte en la cama sin hacer nada. ¿Por qué parece que hay dos voces dentro de ti?"
   },
   "mainConcept": {
     "arabic": "مفيش حاجة غلط فيك. ربنا خلقك من حاجتين، وكل جانب عايز حاجة مختلفة.",
-    "english": "Nothing is wrong with you. Allah made you from two things, and each side wants something different."
+    "english": "Nothing is wrong with you. Allah made you from two things, and each side wants something different.",
+    "ur": "آپ میں کوئی خرابی نہیں ہے۔ اللہ نے آپ کو دو چیزوں سے بنایا ہے، اور ہر پہلو کچھ مختلف چاہتا ہے۔",
+    "fr": "Rien ne cloche en toi. Allah a réuni deux choses en toi, et chacune veut quelque chose de différent.",
+    "es": "Nada está mal en ti. Allah puso dos cosas en ti, y cada lado quiere algo diferente."
   },
   "sections": [
     {
       "id": "earth-side",
       "title": {
         "arabic": "الجانب الأرضي",
-        "english": "The Earth Side"
+        "english": "The Earth Side",
+        "ur": "مٹی کا پہلو",
+        "fr": "Le côté terre",
+        "es": "El lado de la tierra"
       },
       "content": {
         "arabic": "جسمك اتخلق من طين. بيحب الراحة والأكل والنوم. ودي حاجة سليمة، وهي اللي بتخليك عايش.",
-        "english": "Your body was made from clay. It likes comfort, food and sleep. That is healthy, and it is what keeps you alive."
+        "english": "Your body was made from clay. It likes comfort, food and sleep. That is healthy, and it is what keeps you alive.",
+        "ur": "آپ کا جسم مٹی سے بنا ہے۔ اسے آرام، کھانا اور نیند پسند ہے۔ یہ صحت مند بات ہے، اور اسی سے آپ زندہ رہتے ہیں۔",
+        "fr": "Ton corps a été fait d'argile. Il aime le confort, la nourriture et le sommeil. C'est sain, et c'est ce qui te garde en vie.",
+        "es": "Tu cuerpo fue hecho de barro. Le gusta la comodidad, la comida y el sueño. Eso es sano, y es lo que te mantiene con vida."
       }
     },
     {
       "id": "light-side",
       "title": {
         "arabic": "جانب النور",
-        "english": "The Light Side"
+        "english": "The Light Side",
+        "ur": "نور کا پہلو",
+        "fr": "Le côté lumière",
+        "es": "El lado de la luz"
       },
       "content": {
         "arabic": "وبعدين ربنا نفخ فيك من روحه (سورة الحجر، آية ٢٩). الجانب ده بيبص لفوق. بيدور على المعنى واللطف والقرب من ربنا.",
-        "english": "Then Allah breathed into you from His spirit (Quran 15:29). This side looks up. It looks for meaning, kindness and closeness to Allah."
+        "english": "Then Allah breathed into you from His spirit (Quran 15:29). This side looks up. It looks for meaning, kindness and closeness to Allah.",
+        "ur": "پھر اللہ نے آپ میں اپنی روح پھونکی (سورۃ الحجر، آیت 29)۔ یہ پہلو اوپر کی طرف دیکھتا ہے۔ یہ معنی، مہربانی اور اللہ کے قرب کو تلاش کرتا ہے۔",
+        "fr": "Ensuite, Allah a insufflé en toi de Son esprit (Coran 15:29). Ce côté regarde vers le haut. Il cherche le sens, la bonté et la proximité avec Allah.",
+        "es": "Luego Allah sopló en ti de Su espíritu (Corán 15:29). Este lado mira hacia arriba. Busca sentido, bondad y cercanía con Allah."
       }
     },
     {
       "id": "tug-of-war",
       "title": {
         "arabic": "ليه بنحس إننا مشدودين؟",
-        "english": "Why It Feels Like a Tug of War"
+        "english": "Why It Feels Like a Tug of War",
+        "ur": "یہ رسّہ کشی جیسا کیوں لگتا ہے؟",
+        "fr": "Pourquoi cela ressemble à un bras de fer",
+        "es": "Por qué parece un tira y afloja"
       },
       "content": {
         "arabic": "لو أطعمنا الجانب الأرضي بس، جانب النور بيجوع. ناس عندها كل حاجة وبرضه حاسة بفراغ جوّاها. الفراغ ده مش ضعف. ده قلبك بيطلب أكتر.",
-        "english": "If we only feed the earth side, the light side gets hungry. Some people have everything and still feel empty inside. That emptiness is not weakness. It is your heart asking for more."
+        "english": "If we only feed the earth side, the light side gets hungry. Some people have everything and still feel empty inside. That emptiness is not weakness. It is your heart asking for more.",
+        "ur": "اگر ہم صرف مٹی کے پہلو کو کھلائیں تو نور کا پہلو بھوکا رہ جاتا ہے۔ کچھ لوگوں کے پاس سب کچھ ہوتا ہے پھر بھی وہ اندر سے خالی محسوس کرتے ہیں۔ یہ خالی پن کمزوری نہیں ہے۔ یہ آپ کا دل ہے جو مزید مانگ رہا ہے۔",
+        "fr": "Si on ne nourrit que le côté terre, le côté lumière a faim. Certaines personnes ont tout et se sentent pourtant vides à l'intérieur. Ce vide n'est pas une faiblesse. C'est ton cœur qui en demande plus.",
+        "es": "Si solo alimentamos el lado de la tierra, el lado de la luz pasa hambre. Hay personas que lo tienen todo y aun así se sienten vacías por dentro. Ese vacío no es debilidad. Es tu corazón pidiendo más."
       }
     },
     {
       "id": "both-sides",
       "title": {
         "arabic": "الجانبين مهمين",
-        "english": "Both Sides Matter"
+        "english": "Both Sides Matter",
+        "ur": "دونوں پہلو اہم ہیں",
+        "fr": "Les deux côtés comptent",
+        "es": "Los dos lados importan"
       },
       "content": {
         "arabic": "النبتة جذورها في التراب وورقها في الشمس، وبتحتاج الاتنين. وأنت كمان.\n\nالإسلام مش بيطلب منك تتجاهل جسمك واحتياجاتك. كل، ارتاح، اضحك، واستمتع. وكمان صلّي، وادّي، واذكر ربنا. كل جانب ليه نصيبه.",
-        "english": "A plant needs both: roots in the soil and leaves in the sun. So do you.\n\nIslam does not ask you to ignore your body or your needs. Eat, rest, laugh and enjoy. And also pray, give and remember Allah. Each side gets its share."
+        "english": "A plant needs both: roots in the soil and leaves in the sun. So do you.\n\nIslam does not ask you to ignore your body or your needs. Eat, rest, laugh and enjoy. And also pray, give and remember Allah. Each side gets its share.",
+        "ur": "ایک پودے کو دونوں چیزیں چاہییں: مٹی میں جڑیں اور دھوپ میں پتے۔ آپ کو بھی۔\n\nاسلام آپ سے یہ نہیں کہتا کہ اپنے جسم اور ضروریات کو نظر انداز کریں۔ کھائیں، آرام کریں، ہنسیں اور لطف اٹھائیں۔ اور نماز بھی پڑھیں، دیں بھی، اور اللہ کو یاد بھی کریں۔ ہر پہلو کا اپنا حصہ ہے۔",
+        "fr": "Une plante a besoin des deux : des racines dans la terre et des feuilles au soleil. Toi aussi.\n\nL'islam ne te demande pas d'ignorer ton corps ni tes besoins. Mange, repose-toi, ris, profite. Et aussi prie, donne et pense à Allah. Chaque côté a sa part.",
+        "es": "Una planta necesita las dos cosas: raíces en la tierra y hojas al sol. Tú también.\n\nEl islam no te pide que ignores tu cuerpo ni tus necesidades. Come, descansa, ríe y disfruta. Y también reza, da y recuerda a Allah. Cada lado recibe su parte."
       }
     },
     {
       "id": "why-ramadan",
       "title": {
         "arabic": "ليه رمضان بيساعد؟",
-        "english": "Why Ramadan Helps"
+        "english": "Why Ramadan Helps",
+        "ur": "رمضان کیوں مدد کرتا ہے؟",
+        "fr": "Pourquoi le Ramadan aide",
+        "es": "Por qué ayuda el Ramadán"
       },
       "content": {
         "arabic": "في رمضان الجسم بيهدى شوية، فبيبقى أسهل تسمع صوت جانب النور الهادي. زي ما تقلل الدوشة عشان تسمع صوت واطي.",
-        "english": "In Ramadan the body quietens for a while, so it is easier to hear the soft voice of the light side. It is like turning down the noise to hear a gentle voice."
+        "english": "In Ramadan the body quietens for a while, so it is easier to hear the soft voice of the light side. It is like turning down the noise to hear a gentle voice.",
+        "ur": "رمضان میں جسم کچھ دیر کے لیے پرسکون ہو جاتا ہے، تو نور کے پہلو کی نرم آواز سننا آسان ہو جاتا ہے۔ یہ ایسے ہے جیسے شور کم کر دیا جائے تاکہ دھیمی آواز سنائی دے۔",
+        "fr": "Pendant le Ramadan, le corps se calme un peu, alors il est plus facile d'entendre la voix douce du côté lumière. C'est comme baisser le bruit pour entendre une voix tranquille.",
+        "es": "En el Ramadán el cuerpo se calma un poco, y es más fácil oír la voz suave del lado de la luz. Es como bajar el ruido para oír una voz tranquila."
       }
     }
   ],
   "keyTakeaways": [
     {
       "arabic": "الإحساس إنك مشدود في اتجاهين طبيعي",
-      "english": "Feeling pulled two ways is normal"
+      "english": "Feeling pulled two ways is normal",
+      "ur": "دو طرف کھنچاؤ محسوس کرنا عام بات ہے",
+      "fr": "Se sentir tiré dans deux directions est normal",
+      "es": "Sentir dos tirones opuestos es normal"
     },
     {
       "arabic": "غذّي الجانبين",
-      "english": "Feed both sides"
+      "english": "Feed both sides",
+      "ur": "دونوں پہلوؤں کو غذا دیں",
+      "fr": "Nourris les deux côtés",
+      "es": "Alimenta los dos lados"
     },
     {
       "arabic": "رمضان بيهدّي الدوشة",
-      "english": "Ramadan turns down the noise"
+      "english": "Ramadan turns down the noise",
+      "ur": "رمضان شور کو کم کر دیتا ہے",
+      "fr": "Le Ramadan baisse le bruit",
+      "es": "El Ramadán baja el ruido"
     }
   ],
   "dailyAction": {
     "arabic": "النهاردة اعمل حاجة واحدة هادية مفيش حد يشوفها غير ربنا. ادّي صدقة صغيرة، أو اقرأ صفحتين من القرآن ببطء عشان تفهم رسالة واحدة، أو طوّل في السجود دقيقة زيادة وقول: 'يا رب، أنا جاي أتملّي.'",
-    "english": "Today, do one quiet thing that only Allah sees. Give a little in charity, read two pages of Quran slowly to understand one message, or stay in sujood one minute longer and say: 'Allah, I am here to be filled up.'"
+    "english": "Today, do one quiet thing that only Allah sees. Give a little in charity, read two pages of Quran slowly to understand one message, or stay in sujood one minute longer and say: 'Allah, I am here to be filled up.'",
+    "ur": "آج ایک خاموش کام کریں جسے صرف اللہ دیکھے۔ تھوڑا سا صدقہ دیں، قرآن کے دو صفحے آہستہ پڑھیں تاکہ ایک پیغام سمجھ آئے، یا سجدے میں ایک منٹ زیادہ رکیں اور کہیں: 'اے اللہ، میں یہاں ہوں، مجھے سکون اور تازگی عطا فرما۔'",
+    "fr": "Aujourd'hui, fais une chose tranquille que seul Allah voit. Donne un peu en aumône, lis deux pages du Coran lentement pour comprendre un message, ou reste une minute de plus en sujûd en disant : « Allah, je viens me ressourcer. »",
+    "es": "Hoy haz una cosa tranquila que solo Allah vea. Da un poco de caridad, lee dos páginas del Corán despacio para entender un mensaje, o quédate un minuto más en sujud y di: «Allah, vengo a recargarme»."
   },
   "conclusion": {
     "arabic": "الشدّ اللي حاسه مش علامة إن فيك حاجة غلط. ده علامة إن الجانبين جواك عايشين.",
-    "english": "The pull you feel is not a sign that something is wrong. It is a sign that both sides of you are alive."
+    "english": "The pull you feel is not a sign that something is wrong. It is a sign that both sides of you are alive.",
+    "ur": "یہ کھنچاؤ اس بات کی نشانی نہیں کہ کچھ غلط ہے۔ یہ اس بات کی نشانی ہے کہ آپ کے دونوں پہلو زندہ ہیں۔",
+    "fr": "Ce tiraillement n'est pas le signe que quelque chose ne va pas. C'est le signe que tes deux côtés sont bien vivants.",
+    "es": "Ese tirón que sientes no es una señal de que algo vaya mal. Es la señal de que los dos lados de ti están vivos."
   },
   "prevEntry": "day-1-manifesto",
   "nextEntry": "day-3-does-allah-need-prayer"
