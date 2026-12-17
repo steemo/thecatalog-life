@@ -4,7 +4,8 @@
  * Date: 7 March 2026
  *
  * Description:
- *     Compact collapsible dropdown showing all 23 catalog days.
+ *     Compact collapsible dropdown showing all catalog days.
+ *     Only shown on the catalog pages, never on Quran, surah or other pages.
  *     Highlights current day based on scroll position.
  *     Sticky positioning that moves with scroll.
  *     Responsive: dropdown on desktop, drawer on mobile.
@@ -33,6 +34,12 @@ export default function TableOfContents() {
   // Determine if we're on CatalogPage or CatalogEntryPage
   const isCatalogPage = location.pathname === '/catalog';
   const isCatalogEntryPage = location.pathname.startsWith('/catalog/') && slug;
+  // The last day number, so "Day 27 of 30" stays correct as days are added.
+  const totalDays = Math.max(0, ...catalogCards.map((c) => c.day));
+  // Start fresh on the catalog list so a day from an earlier visit is not shown.
+  useEffect(() => {
+    if (isCatalogPage) setCurrentDay(null);
+  }, [isCatalogPage]);
 
   // Set current day based on page type
   useEffect(() => {
@@ -143,7 +150,7 @@ export default function TableOfContents() {
             </span>
             {currentDay && currentDay !== 0 && (
               <span className="text-xs bg-white/20 px-2 py-1 rounded-full">
-                {currentDay} {ofLabel} 23
+                {currentDay} {ofLabel} {totalDays}
               </span>
             )}
           </div>
@@ -346,6 +353,9 @@ export default function TableOfContents() {
     </>
   );
 
+  // The contents list belongs to the catalog only. Layout mounts this on every
+  // route, so it must hide itself elsewhere (for example on surah pages).
+  if (!isCatalogPage && !isCatalogEntryPage) return null;
   return (
     <>
       <DesktopDropdown />
