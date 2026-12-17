@@ -10,6 +10,7 @@ import { SpeedInsights } from '@vercel/speed-insights/react';
 import { useAppStore, useDirection } from './lib/store';
 import { usePerformance } from './hooks';
 import Layout from './features/shared/Layout';
+import ScrollToTop from './features/shared/ScrollToTop';
 import HomePage from './features/home/HomePage';
 import SurahsPage from './pages/SurahsPage';
 import SurahPage from './features/surah/SurahPage';
@@ -43,6 +44,7 @@ function App() {
 
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<HomePage />} />
